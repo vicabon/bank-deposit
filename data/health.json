@@ -1,0 +1,304 @@
+{
+  "updated_at": "2026-12-28",
+  "total_banks": 37,
+  "zero_token_runs": 1,
+  "total_llm_tokens_used": 0,
+  "banks": {
+    "bot": {
+      "status": "ok",
+      "tier": "B",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "目前無常態台幣優利定存專案（數位帳戶活動為活存）。"
+    },
+    "landbank": {
+      "status": "ok",
+      "tier": "B",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "無一般散戶台幣優利定存；大額門檻公告於 2027/02/15 起由 ≥300 萬調升至 ≥500 萬。"
+    },
+    "tcb": {
+      "status": "ok",
+      "tier": "A2",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "有臨櫃實體存單新臺幣優利定存專案（2026/12/01–2027/01/31），階梯利率洽分行。"
+    },
+    "firstbank": {
+      "status": "ok",
+      "tier": "B",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "1Y 定儲固定 1.890% 為公股最高；無常態台幣優利定存（iLEO 為活存）。"
+    },
+    "hncb": {
+      "status": "partial_spa",
+      "tier": "B",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "2026/12/21 足額升息 0.125%，1Y 定儲固定 1.885%（公股第 2）；無優利定存（SnY 為活儲）。"
+    },
+    "chb": {
+      "status": "ok",
+      "tier": "A2",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "有單筆 300 萬起「大額定期存款優惠加碼專案」（至 2027/03/31）。"
+    },
+    "megabank": {
+      "status": "ok",
+      "tier": "B",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "無常態台幣優利定存專案（MegaLite 為活存）。"
+    },
+    "tbb": {
+      "status": "ok",
+      "tier": "B",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "無一般散戶台幣優利定存（僅大額議價與 Hokii 活存）。"
+    },
+    "scsb": {
+      "status": "partial_spa",
+      "tier": "A2",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "推出「樂齡安穩存」6M 2.20%（限 55 歲+ 個人及直系血親，至 2026/12/31）。"
+    },
+    "fubon": {
+      "status": "ok",
+      "tier": "A2",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "推出「新臺幣便利定存專案」（12M 2.05%~2.20%，限臨櫃，至 2026/12/31）。"
+    },
+    "cathay": {
+      "status": "partial_spa",
+      "tier": "A1",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "CUBE App 主力：2M 2.50%（不限邀請，承作至 2027/01/15）與專屬禮遇 3M 2.80%（逼近額滿）。"
+    },
+    "bok": {
+      "status": "ok",
+      "tier": "A2",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "推出臨櫃按月領息專案「雄心聚利」（12M 2.00%）與「馬上享利」（3M/6M）。"
+    },
+    "citi": {
+      "status": "archived",
+      "tier": "C",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "2023/08/12 消費金融業務併入星展（台灣），僅保留企業金融，無個人台幣定存。"
+    },
+    "anz": {
+      "status": "archived",
+      "tier": "C",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "2017 年消費金融業務併入星展，僅保留企業金融（企金牌告參考 1–5M ~1.34%、1Y ~0.30%）。"
+    },
+    "obank": {
+      "status": "partial_spa",
+      "tier": "A1",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "優利主力皆採到期一次複利；提供 3M 3.00%（台中開幕慶）、6M/12M 2.55%（最多 99 筆利於拆單）及 2M 2.40% 免新資金。"
+    },
+    "hsbc": {
+      "status": "ok",
+      "tier": "A1",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "無新承作一般定儲；主打卓越/尊尚財管 3M 3.0%–5.0% 新資金優利。"
+    },
+    "cota": {
+      "status": "partial_spa",
+      "tier": "A2",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "起存 5,000 元；另有「馬利全開」等臨櫃新資金專案（細則需查官網 DM 或洽分行）。"
+    },
+    "scb": {
+      "status": "ok",
+      "tier": "A1",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "個人戶牌告僅提供固定利率；財管主打「富利滿滿」與「聚存續財」（3M 2.0%–3.5%）。"
+    },
+    "tcbbank": {
+      "status": "ok",
+      "tier": "A2",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "大額一（2,000 萬~2 億）固定利率不降息（1Y 1.825%），但機動驟降至 0.31%；「享吉利 2.0」已截止。"
+    },
+    "ktb": {
+      "status": "archived",
+      "tier": "C",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "2027/01/01 併入永豐銀行消滅；2026/12/31 15:00 網銀/App 永久停服，固定定存續用原約、機動改依永豐牌告。"
+    },
+    "ruixing": {
+      "status": "ok",
+      "tier": "A2",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "1,000 萬~4,999 萬為大額低息陷阱（0.84%），但 ≥5,000 萬逆勢超高牌告（1Y 定儲 2.78%、定存 2.70%）。"
+    },
+    "hwatai": {
+      "status": "ok",
+      "tier": "A2",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "提供 6M 2.00% 新資金優利及 10M 1.80% 限量定存。"
+    },
+    "skbank": {
+      "status": "archived",
+      "tier": "C",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "2027/01/01 併入台新銀行消滅；2026/12/31 18:00 官網/網銀/App 永久停服（ATM 15:20），自動續存改依台新牌告。"
+    },
+    "sunny": {
+      "status": "ok",
+      "tier": "A2",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "≥3,000 萬降息至 0.88%，但 ≥1 億固定逆勢 2.10%；數位 iSunny 推出「羊年享優利」1Y 2.35%。"
+    },
+    "bop": {
+      "status": "ok",
+      "tier": "B",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "1Y–3Y 定儲固定 1.890% 居前段班；無台幣優利定存專案（祿寶 i 存 3% 為新戶活存）。"
+    },
+    "ubot": {
+      "status": "ok",
+      "tier": "A1",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "1Y 定儲固定 1.910% 為實體銀行最高；New New Bank 13M 定儲 2.30% 僅限月領。"
+    },
+    "feib": {
+      "status": "partial_spa",
+      "tier": "A1",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "Bankee 12M 2.30% 不限筆數且按月領息；另有遠銀「新優利」12M 2.10%（12/31 截止）。"
+    },
+    "yuanta": {
+      "status": "ok",
+      "tier": "A1",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "同時提供新資金（12M 2.30%）與既有資金（12M 2.20%）月領優利，另設理專管理戶 3M 2.85%。"
+    },
+    "sinopac": {
+      "status": "ok",
+      "tier": "A1",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "2027/01/01 存續合併京城銀行；臨櫃「立馬豐收」12M 最高 2.35%（至 12/31）。"
+    },
+    "esun": {
+      "status": "ok",
+      "tier": "A1",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "臨櫃優利與網銀「台利多多」3–12M 固定 2.30%（至 12/31，網銀須先領序號）。"
+    },
+    "kgi": {
+      "status": "ok",
+      "tier": "A1",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "「年終錢進好利」3M 最高 2.60%（300 萬起，限臨櫃或電話客服，至 2027/01/31）。"
+    },
+    "dbs": {
+      "status": "ok",
+      "tier": "A1",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "承接花旗與澳盛消金；豐盛理財「星運利」12M 2.08% 每月付息（至 2027/01/08）。"
+    },
+    "taishin": {
+      "status": "partial_spa",
+      "tier": "A1",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "2027/01/01 存續合併新光銀行；Richart 6M 2.20% 與「金好利 2」皆採每月付息。"
+    },
+    "ctbc": {
+      "status": "ok",
+      "tier": "A1",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "「新臺幣新錢定存優利專案」總額 1,000 億（12M 最高 2.50%，至 2027/02/26）。"
+    },
+    "nextbank": {
+      "status": "ok",
+      "tier": "A1",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "純網銀；多天期優利（3M 2.60% / 6M 2.50% / 12M 2.33% / 24M 1.88% 免新資金），全行定存總開立限 50 筆。"
+    },
+    "linebank": {
+      "status": "ok",
+      "tier": "A1",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "純網銀；起存僅 100 元、1Y 定儲 1.935% 全台牌告最高，專案 12–13M 2.50% 免新資金且總額 520 億。"
+    },
+    "rakuten": {
+      "status": "ok",
+      "tier": "A1",
+      "last_checked": "2026-12-28",
+      "zero_token_runs": 1,
+      "llm_tokens_used": 0,
+      "note": "純網銀全面固定利率；免新資金王者 18M 2.60%、3M 2.50% 與 12/30 新上檔 6M 2.50% 全戶版，皆支援月領。"
+    }
+  }
+}

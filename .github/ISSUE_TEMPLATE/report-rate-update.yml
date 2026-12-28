@@ -1,0 +1,37 @@
+name: 回報台幣定存利率異動 / 額滿
+description: 通報銀行一般牌告或台幣優利定存新方案、額滿或截止（僅限新臺幣 TWD）
+title: "[定存回報] "
+labels: ["rate-update"]
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: 回報類型
+      options:
+        - 優利定存已額滿 / 提前結束（可使用 /mark-full <promo_id>）
+        - 新增台幣優利定存方案
+        - 利率或條件調整（天期／基準日／領息方式）
+        - 牌告利率或大額門檻調整
+    validations:
+      required: true
+  - type: input
+    id: bank
+    attributes:
+      label: 銀行名稱與專案 ID（選填）
+      placeholder: 例如：樂天銀行 / rakuten-18m-260
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 異動內容與條件說明（純台幣）
+      placeholder: 請貼上年利率(%)、天期、新資金基準日、領息方式（月領／到期）與活動截止日
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: 官方公告連結
+      placeholder: https://...
+    validations:
+      required: true

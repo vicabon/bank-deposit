@@ -1,0 +1,164 @@
+name: Update Deposit Data (Zero-Token First)
+
+on:
+  schedule:
+    # 每日 00:15 (UTC+8) 執行 0-Token 過期專案清理
+    - cron: "15 16 * * *"
+    # 每週一、四 09:30 (UTC+8) 同步牌告 + Tier A1 高頻優利行
+    - cron: "30 1 * * 1,4"
+    # 每月 1、2 日 10:00 (UTC+8) 月初換檔高峰檢查 Tier A1
+    - cron: "0 2 1,2 * *"
+    # 每週一 10:15 (UTC+8) 檢查 Tier A2 中頻優利行
+    - cron: "15 2 * * 1"
+    # 每月 1、15 日 10:30 (UTC+8) Tier B 零 Token 關鍵字快掃
+    - cron: "30 2 1,15 * *"
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: "更新範圍"
+        required: true
+        type: choice
+        default: "all_active"
+        options:
+          - board_rates
+          - expiry_sweep
+          - tier_a1
+          - tier_a2
+          - tier_b_scan
+          - single_bank
+          - all_active
+          - validate_only
+      bank_id:
+        description: "指定銀行 ID（當 scope=single_bank 時必填，例如 rakuten、linebank、esun）"
+        required: false
+        type: string
+        default: ""
+      llm_mode:
+        description: "LLM 模式（預設零 Token 優先）"
+        required: true
+        type: choice
+        default: "auto_free"
+        options:
+          - auto_free
+          - deterministic_only
+          - force_reparse
+      publish_mode:
+        description: "異動發布方式"
+        required: true
+        type: choice
+        default: "auto_commit"
+        options:
+          - auto_commit
+          - create_pr
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: "data-update"
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: gemini
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install optional parser accelerators
+        run: pip install -r scraper/requirements.txt
+
+      - name: Determine scheduled or manual scope
+        id: pick_scope
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "scope=${{ inputs.scope }}" >> "$GITHUB_OUTPUT"
+            echo "llm_mode=${{ inputs.llm_mode }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "15 16 * * *" ]; then
+            echo "scope=expiry_sweep" >> "$GITHUB_OUTPUT"
+            echo "llm_mode=deterministic_only" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "15 2 * * 1" ]; then
+            echo "scope=tier_a2" >> "$GITHUB_OUTPUT"
+            echo "llm_mode=auto_free" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "30 2 1,15 * *" ]; then
+            echo "scope=tier_b_scan" >> "$GITHUB_OUTPUT"
+            echo "llm_mode=deterministic_only" >> "$GITHUB_OUTPUT"
+          else
+            echo "scope=board_rates" >> "$GITHUB_OUTPUT"
+            echo "llm_mode=auto_free" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Run dual-track zero-token-first update pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          SCOPE="${{ steps.pick_scope.outputs.scope }}"
+          LLM_MODE="${{ steps.pick_scope.outputs.llm_mode }}"
+          BANK_ARG=""
+          if [ "$SCOPE" = "single_bank" ] && [ -n "${{ inputs.bank_id }}" ]; then
+            BANK_ARG="--bank ${{ inputs.bank_id }}"
+          fi
+          python3 scraper/run_update.py --scope "$SCOPE" $BANK_ARG --llm-mode "$LLM_MODE"
+          # On scheduled Mon/Thu or 1st/2nd triggers, also run Tier A1 promo scan
+          if [ "${{ github.event_name }}" = "schedule" ] && { [ "${{ github.event.schedule }}" = "30 1 * * 1,4" ] || [ "${{ github.event.schedule }}" = "0 2 1,2 * *" ]; }; then
+            python3 scraper/run_update.py --scope tier_a1 --llm-mode "$LLM_MODE"
+          fi
+
+      - name: Validate updated JSON datasets
+        run: python3 scraper/validator.py
+
+      - name: Create Zero-API-Key IssueOps alert if diff pending
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f scraper/out/pending_diff_issue.md ]; then
+            TITLE="🔔 台幣定存官網異動待確認 ($(date +%Y-%m-%d))"
+            gh issue create --title "$TITLE" --body-file scraper/out/pending_diff_issue.md || true
+          fi
+
+      - name: Commit changes (auto_commit)
+        if: ${{ (inputs.publish_mode || 'auto_commit') == 'auto_commit' }}
+        run: |
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/
+            git commit -m "chore(data): periodic zero-token-first TWD deposit sync"
+            git push origin HEAD:gemini
+          else
+            echo "No data changes to commit."
+          fi
+
+      - name: Create review PR (create_pr)
+        if: ${{ inputs.publish_mode == 'create_pr' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -n "$(git status --porcelain data/)" ]; then
+            BRANCH="chore/deposit-sync-$(date +%Y%m%d%H%M%S)"
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git checkout -b "$BRANCH"
+            git add data/
+            git commit -m "chore(data): automated TWD deposit sync review"
+            git push origin "$BRANCH"
+            gh pr create --title "chore(data): 台幣定存更新審查 ($(date +%Y-%m-%d))" \
+              --body "本 PR 由 GitHub Actions 雙軌零 Token 優先引擎產生，請核對數據後合併至 gemini 分支。" \
+              --base gemini --head "$BRANCH"
+          else
+            echo "No data changes for PR."
+          fi

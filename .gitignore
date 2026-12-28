@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+web/node_modules/
+
+# Build outputs & synced public data
+web/dist/
+web/public/data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+scraper/out/
+
+# OS & editor
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.local
+.env.*.local

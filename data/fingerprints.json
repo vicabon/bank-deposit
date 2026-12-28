@@ -1,0 +1,264 @@
+{
+  "updated_at": "2026-12-28",
+  "banks": {
+    "bot": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "landbank": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "tcb": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "firstbank": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "hncb": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "chb": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "megabank": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "tbb": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "scsb": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "fubon": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "cathay": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "bok": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "citi": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "anz": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "obank": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "hsbc": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "cota": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "scb": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "tcbbank": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "ktb": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "ruixing": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "hwatai": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "skbank": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "sunny": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "bop": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "ubot": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "feib": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "yuanta": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "sinopac": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "esun": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "kgi": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "dbs": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "taishin": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "ctbc": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "nextbank": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "linebank": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    },
+    "rakuten": {
+      "board_etag": null,
+      "board_hash": null,
+      "promo_etag": null,
+      "promo_hash": null,
+      "last_checked": "2026-12-28"
+    }
+  }
+}

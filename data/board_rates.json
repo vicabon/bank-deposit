@@ -1,0 +1,890 @@
+{
+  "currency": "TWD",
+  "verified_at": "2026-12-28",
+  "note": "所有利率單位為年利率 %（固定/機動）。null 代表該銀行無提供或動態 SPA 待實地爬取補齊，絕不偽造。",
+  "rates": [
+    {
+      "bank_id": "bot",
+      "effective_date": "2026-12-21",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 5000000,
+      "large_deposit_note": "≥500 萬適用大額牌告（1Y 定存 0.895%、定儲 0.960%）",
+      "time_deposit": {
+        "1m": { "fixed": 1.350, "floating": 1.350 },
+        "3m": { "fixed": 1.415, "floating": 1.410 },
+        "6m": { "fixed": 1.590, "floating": 1.585 },
+        "9m": { "fixed": 1.705, "floating": 1.700 },
+        "1y": { "fixed": 1.825, "floating": 1.815 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.850, "floating": 1.840 },
+        "2y": { "fixed": 1.875, "floating": 1.875 },
+        "3y": { "fixed": 1.910, "floating": 1.910 }
+      },
+      "large_deposit_1y": { "time_fixed": 0.895, "savings_fixed": 0.960, "special_high_tiers": [] },
+      "source_url": "https://rate.bot.com.tw/twd",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "landbank",
+      "effective_date": "2026-12-21",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 3000000,
+      "large_deposit_note": "現行 ≥300 萬；公告 2027/02/15 起調升為 ≥500 萬",
+      "time_deposit": {
+        "1m": { "fixed": 1.350, "floating": 1.350 },
+        "3m": { "fixed": 1.415, "floating": 1.410 },
+        "6m": { "fixed": 1.590, "floating": 1.585 },
+        "9m": { "fixed": 1.705, "floating": 1.700 },
+        "1y": { "fixed": 1.825, "floating": 1.815 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.850, "floating": 1.840 },
+        "2y": { "fixed": 1.885, "floating": 1.885 },
+        "3y": { "fixed": 1.895, "floating": 1.895 }
+      },
+      "large_deposit_1y": { "time_fixed": 0.955, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://rate.landbank.com.tw/",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "tcb",
+      "effective_date": "2026-12-21",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 5000000,
+      "large_deposit_note": "≥500 萬適用大額牌告（1Y 定存 0.940%、定儲 0.955%）",
+      "time_deposit": {
+        "1m": { "fixed": 1.350, "floating": 1.350 },
+        "3m": { "fixed": 1.410, "floating": 1.410 },
+        "6m": { "fixed": 1.590, "floating": 1.585 },
+        "9m": { "fixed": 1.705, "floating": 1.700 },
+        "1y": { "fixed": 1.825, "floating": 1.815 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.850, "floating": 1.840 },
+        "2y": { "fixed": 1.855, "floating": 1.855 },
+        "3y": { "fixed": 1.870, "floating": 1.870 }
+      },
+      "large_deposit_1y": { "time_fixed": 0.940, "savings_fixed": 0.955, "special_high_tiers": [] },
+      "source_url": "https://www.tcb-bank.com.tw/",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "firstbank",
+      "effective_date": "2026-12-21",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 3000000,
+      "large_deposit_note": "≥300 萬適用大額牌告；1Y 定儲固定 1.890% 為公股最高",
+      "time_deposit": {
+        "1m": { "fixed": 1.350, "floating": 1.350 },
+        "3m": { "fixed": 1.410, "floating": 1.410 },
+        "6m": { "fixed": 1.560, "floating": 1.560 },
+        "9m": { "fixed": 1.670, "floating": 1.670 },
+        "1y": { "fixed": 1.825, "floating": 1.815 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.890, "floating": 1.840 },
+        "2y": { "fixed": 1.885, "floating": 2.020 },
+        "3y": { "fixed": 1.895, "floating": 2.020 }
+      },
+      "large_deposit_1y": { "time_fixed": 1.000, "savings_fixed": 0.990, "special_high_tiers": [] },
+      "source_url": "https://www.firstbank.com.tw/",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "hncb",
+      "effective_date": "2026-12-21",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 3000000,
+      "large_deposit_note": "≥300 萬適用大額牌告；動態頁其餘天期待央行 OpenData 同步",
+      "time_deposit": {
+        "1m": null,
+        "3m": null,
+        "6m": null,
+        "9m": null,
+        "1y": null,
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.885, "floating": null },
+        "2y": null,
+        "3y": null
+      },
+      "large_deposit_1y": { "time_fixed": null, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.hncb.com.tw/",
+      "needs_live_sync": true
+    },
+    {
+      "bank_id": "chb",
+      "effective_date": "2026-12-21",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 3000000,
+      "large_deposit_note": "≥300 萬適用大額牌告（另有 300 萬+ 大額優惠加碼專案最高 1.80%）",
+      "time_deposit": {
+        "1m": { "fixed": 1.350, "floating": 1.350 },
+        "3m": { "fixed": 1.410, "floating": 1.410 },
+        "6m": { "fixed": 1.560, "floating": 1.560 },
+        "9m": { "fixed": 1.670, "floating": 1.670 },
+        "1y": { "fixed": 1.825, "floating": 1.815 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.880, "floating": 1.840 },
+        "2y": { "fixed": 1.885, "floating": 1.920 },
+        "3y": { "fixed": 1.895, "floating": 2.020 }
+      },
+      "large_deposit_1y": { "time_fixed": 0.925, "savings_fixed": 0.985, "special_high_tiers": [] },
+      "source_url": "https://www.bankchb.com/",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "megabank",
+      "effective_date": "2026-12-21",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 3000001,
+      "large_deposit_note": ">300 萬（不含）適用大額牌告（1Y 定存 0.810%、定儲 0.930%）",
+      "time_deposit": {
+        "1m": { "fixed": 1.350, "floating": 1.350 },
+        "3m": { "fixed": 1.410, "floating": 1.410 },
+        "6m": { "fixed": 1.570, "floating": 1.570 },
+        "9m": { "fixed": 1.690, "floating": 1.690 },
+        "1y": { "fixed": 1.825, "floating": 1.815 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.850, "floating": 1.840 },
+        "2y": { "fixed": 1.850, "floating": 1.850 },
+        "3y": { "fixed": 1.850, "floating": 1.855 }
+      },
+      "large_deposit_1y": { "time_fixed": 0.810, "savings_fixed": 0.930, "special_high_tiers": [] },
+      "source_url": "https://www.megabank.com.tw/personal/deposit/twd-rate",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "tbb",
+      "effective_date": "2026-12-21",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 3000001,
+      "large_deposit_note": ">300 萬（不含）適用大額牌告（1Y 定存 0.950%、定儲 0.970%）",
+      "time_deposit": {
+        "1m": { "fixed": 1.350, "floating": 1.350 },
+        "3m": { "fixed": 1.410, "floating": 1.410 },
+        "6m": { "fixed": 1.560, "floating": 1.560 },
+        "9m": { "fixed": 1.680, "floating": 1.680 },
+        "1y": { "fixed": 1.825, "floating": 1.815 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.850, "floating": 1.840 },
+        "2y": { "fixed": 1.885, "floating": 1.870 },
+        "3y": { "fixed": 1.890, "floating": 1.945 }
+      },
+      "large_deposit_1y": { "time_fixed": 0.950, "savings_fixed": 0.970, "special_high_tiers": [] },
+      "source_url": "https://www.tbb.com.tw/zh-tw/personal/deposit/rate/ntd-rate",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "scsb",
+      "effective_date": "2026-12-22",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 5000001,
+      "large_deposit_note": ">500 萬 / ≥4,000 萬 / ≥2 億分級大額牌告",
+      "time_deposit": {
+        "1m": { "fixed": 1.350, "floating": 1.350 },
+        "3m": { "fixed": 1.415, "floating": 1.410 },
+        "6m": { "fixed": 1.590, "floating": 1.585 },
+        "9m": null,
+        "1y": { "fixed": 1.825, "floating": 1.815 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.850, "floating": 1.840 },
+        "2y": null,
+        "3y": null
+      },
+      "large_deposit_1y": { "time_fixed": null, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.scsb.com.tw/content/html/285.html",
+      "needs_live_sync": true
+    },
+    {
+      "bank_id": "fubon",
+      "effective_date": "2026-12-23",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 3000000,
+      "large_deposit_note": "≥300 萬適用大額牌告（1Y 驟降至 0.665%）",
+      "time_deposit": {
+        "1m": { "fixed": 1.320, "floating": 1.350 },
+        "3m": { "fixed": 1.380, "floating": 1.410 },
+        "6m": { "fixed": 1.540, "floating": 1.580 },
+        "9m": { "fixed": 1.670, "floating": 1.710 },
+        "1y": { "fixed": 1.775, "floating": 1.815 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.800, "floating": 1.840 },
+        "2y": { "fixed": 1.805, "floating": 1.845 },
+        "3y": { "fixed": 1.805, "floating": 1.845 }
+      },
+      "large_deposit_1y": { "time_fixed": 0.665, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.taipeifubon.com.tw/html/rate/deposit/index.html",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "cathay",
+      "effective_date": "2026-12-23",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 3000000,
+      "large_deposit_note": "≥300 萬大額（網銀/App/ATM 一般定存月限 <300 萬）",
+      "time_deposit": {
+        "1m": { "fixed": 1.350, "floating": 1.350 },
+        "3m": { "fixed": 1.405, "floating": 1.410 },
+        "6m": { "fixed": 1.570, "floating": 1.550 },
+        "9m": null,
+        "1y": { "fixed": 1.830, "floating": 1.815 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.860, "floating": 1.840 },
+        "2y": { "fixed": 1.860, "floating": 1.840 },
+        "3y": { "fixed": 1.860, "floating": 1.840 }
+      },
+      "large_deposit_1y": { "time_fixed": null, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.cathaybk.com.tw/",
+      "needs_live_sync": true
+    },
+    {
+      "bank_id": "bok",
+      "effective_date": "2026-12-22",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 3000000,
+      "large_deposit_note": "≥300 萬適用大額牌告",
+      "time_deposit": {
+        "1m": { "fixed": 1.340, "floating": 1.310 },
+        "3m": { "fixed": 1.370, "floating": 1.340 },
+        "6m": { "fixed": 1.520, "floating": 1.490 },
+        "9m": { "fixed": 1.630, "floating": 1.600 },
+        "1y": { "fixed": 1.765, "floating": 1.735 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.880, "floating": 1.800 },
+        "2y": { "fixed": 1.880, "floating": 1.800 },
+        "3y": { "fixed": 1.880, "floating": 1.800 }
+      },
+      "large_deposit_1y": { "time_fixed": null, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.bok.com.tw/",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "citi",
+      "effective_date": "2023-08-12",
+      "min_deposit_twd": null,
+      "large_deposit_threshold_twd": null,
+      "large_deposit_note": "消金已併入星展，無個人台幣定存牌告",
+      "time_deposit": { "1m": null, "3m": null, "6m": null, "9m": null, "1y": null, "2y": null, "3y": null },
+      "savings_deposit": { "1y": null, "2y": null, "3y": null },
+      "large_deposit_1y": { "time_fixed": null, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.citigroup.com/global/about-us/global-presence/taiwan",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "anz",
+      "effective_date": "2017-12-11",
+      "min_deposit_twd": null,
+      "large_deposit_threshold_twd": null,
+      "large_deposit_note": "消金已併入星展，僅企金牌告（1–5M ~1.34%、1Y ~0.30%）",
+      "time_deposit": { "1m": null, "3m": null, "6m": null, "9m": null, "1y": null, "2y": null, "3y": null },
+      "savings_deposit": { "1y": null, "2y": null, "3y": null },
+      "large_deposit_1y": { "time_fixed": null, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.anz.com.tw/",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "obank",
+      "effective_date": "2026-12-23",
+      "min_deposit_twd": 3000,
+      "large_deposit_threshold_twd": 3000000,
+      "large_deposit_note": "≥300 萬多級大額牌告（1Y 約 0.795%）",
+      "time_deposit": {
+        "1m": { "fixed": 1.225, "floating": null },
+        "3m": { "fixed": 1.255, "floating": null },
+        "6m": { "fixed": 1.455, "floating": null },
+        "9m": { "fixed": 1.515, "floating": null },
+        "1y": { "fixed": 1.675, "floating": null },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.715, "floating": null },
+        "2y": null,
+        "3y": { "fixed": 1.725, "floating": null }
+      },
+      "large_deposit_1y": { "time_fixed": 0.795, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.o-bank.com/",
+      "needs_live_sync": true
+    },
+    {
+      "bank_id": "hsbc",
+      "effective_date": "2026-12-24",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 3000000,
+      "large_deposit_note": "≥300 萬適用大額牌告（1–3Y 1.220%）；無新承作定期儲蓄存款",
+      "time_deposit": {
+        "1m": { "fixed": 1.350, "floating": 1.350 },
+        "3m": { "fixed": 1.390, "floating": 1.390 },
+        "6m": { "fixed": 1.520, "floating": 1.520 },
+        "9m": { "fixed": 1.570, "floating": 1.570 },
+        "1y": { "fixed": 1.800, "floating": 1.800 },
+        "2y": { "fixed": 1.800, "floating": 1.800 },
+        "3y": { "fixed": 1.800, "floating": 1.800 }
+      },
+      "savings_deposit": { "1y": null, "2y": null, "3y": null },
+      "large_deposit_1y": { "time_fixed": 1.220, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.hsbc.com.tw/",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "cota",
+      "effective_date": "2026-12-23",
+      "min_deposit_twd": 5000,
+      "large_deposit_threshold_twd": null,
+      "large_deposit_note": "起存 5,000 元；大額門檻待實地爬取確認",
+      "time_deposit": {
+        "1m": { "fixed": 1.350, "floating": 1.350 },
+        "3m": { "fixed": 1.400, "floating": 1.400 },
+        "6m": { "fixed": 1.565, "floating": 1.555 },
+        "9m": { "fixed": 1.680, "floating": 1.670 },
+        "1y": { "fixed": 1.825, "floating": 1.815 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.825, "floating": 1.815 },
+        "2y": null,
+        "3y": { "fixed": 1.850, "floating": 1.840 }
+      },
+      "large_deposit_1y": { "time_fixed": null, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.cotabank.com.tw/",
+      "needs_live_sync": true
+    },
+    {
+      "bank_id": "scb",
+      "effective_date": "2026-12-23",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 5000000,
+      "large_deposit_note": "個人戶僅提供固定利率；≥500 萬大額驟降至 0.330%",
+      "time_deposit": {
+        "1m": { "fixed": 1.250, "floating": null },
+        "3m": { "fixed": 1.100, "floating": null },
+        "6m": { "fixed": 1.250, "floating": null },
+        "9m": { "fixed": 1.120, "floating": null },
+        "1y": { "fixed": 1.150, "floating": null },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.420, "floating": null },
+        "2y": { "fixed": 1.490, "floating": null },
+        "3y": { "fixed": 1.580, "floating": null }
+      },
+      "large_deposit_1y": { "time_fixed": 0.330, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.sc.com/tw/",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "tcbbank",
+      "effective_date": "2026-12-26",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 20000000,
+      "large_deposit_note": "大額一（2,000 萬~2 億）固定 6M 1.77% / 1Y 1.825% 不降息（但機動僅 0.31%–0.50%）；大額二 ≥2 億",
+      "time_deposit": {
+        "1m": { "fixed": 1.350, "floating": 1.350 },
+        "3m": { "fixed": 1.415, "floating": 1.410 },
+        "6m": { "fixed": 1.590, "floating": 1.585 },
+        "9m": { "fixed": 1.705, "floating": 1.700 },
+        "1y": { "fixed": 1.825, "floating": 1.815 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.880, "floating": 1.840 },
+        "2y": { "fixed": 1.880, "floating": 1.850 },
+        "3y": { "fixed": 1.880, "floating": 1.850 }
+      },
+      "large_deposit_1y": {
+        "time_fixed": 1.825,
+        "savings_fixed": null,
+        "special_high_tiers": [
+          { "min_twd": 20000000, "term_months": 6, "rate": 1.770, "label": "大額一固定 6M（機動僅 0.31%–0.50%）" },
+          { "min_twd": 20000000, "term_months": 12, "rate": 1.825, "label": "大額一固定 1Y 不降息" }
+        ]
+      },
+      "source_url": "https://www.tcbbank.com.tw/",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "ktb",
+      "effective_date": "2026-12-23",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 4000000,
+      "large_deposit_note": "合併前最終牌告；≥400 萬 1Y 0.905%。2027/01/01 併入永豐消滅",
+      "time_deposit": {
+        "1m": null,
+        "3m": null,
+        "6m": null,
+        "9m": null,
+        "1y": { "fixed": 1.805, "floating": 1.780 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.845, "floating": 1.820 },
+        "2y": null,
+        "3y": null
+      },
+      "large_deposit_1y": { "time_fixed": 0.905, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.ktb.com.tw/",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "ruixing",
+      "effective_date": "2026-12-23",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 10000000,
+      "large_deposit_note": "⚠️ 1,000 萬~4,999 萬降息至 0.840%；但 ≥5,000 萬逆勢超高牌告：2M 2.30%、6M 2.20%、12M 定存 2.70%、12M 定儲 2.78%",
+      "time_deposit": {
+        "1m": { "fixed": 1.350, "floating": 1.350 },
+        "3m": { "fixed": 1.410, "floating": 1.410 },
+        "6m": { "fixed": 1.560, "floating": 1.560 },
+        "9m": { "fixed": 1.670, "floating": 1.670 },
+        "1y": { "fixed": 1.810, "floating": 1.800 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.850, "floating": 1.840 },
+        "2y": null,
+        "3y": null
+      },
+      "large_deposit_1y": {
+        "time_fixed": 0.840,
+        "savings_fixed": null,
+        "special_high_tiers": [
+          { "min_twd": 50000000, "term_months": 2, "rate": 2.300, "label": "≥5,000 萬逆勢牌告 2M" },
+          { "min_twd": 50000000, "term_months": 6, "rate": 2.200, "label": "≥5,000 萬逆勢牌告 6M" },
+          { "min_twd": 50000000, "term_months": 12, "rate": 2.700, "label": "≥5,000 萬逆勢牌告 1Y 定存" },
+          { "min_twd": 50000000, "term_months": 12, "rate": 2.780, "label": "≥5,000 萬逆勢牌告 1Y 定儲" }
+        ]
+      },
+      "source_url": "https://www.taipeistarbank.com.tw/",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "hwatai",
+      "effective_date": "2026-12-23",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 10000000,
+      "large_deposit_note": "≥1,000 萬適用大額牌告（1Y 0.875%）",
+      "time_deposit": {
+        "1m": { "fixed": 1.350, "floating": 1.350 },
+        "3m": { "fixed": 1.400, "floating": 1.400 },
+        "6m": { "fixed": 1.550, "floating": 1.550 },
+        "9m": { "fixed": 1.670, "floating": 1.670 },
+        "1y": { "fixed": 1.825, "floating": 1.815 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.850, "floating": 1.840 },
+        "2y": null,
+        "3y": { "fixed": 1.860, "floating": null }
+      },
+      "large_deposit_1y": { "time_fixed": 0.875, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.hwataibank.com.tw/",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "skbank",
+      "effective_date": "2026-12-22",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": null,
+      "large_deposit_note": "合併前最終牌告；2027/01/01 併入台新消滅，自動續存改依台新牌告",
+      "time_deposit": {
+        "1m": null,
+        "3m": null,
+        "6m": null,
+        "9m": null,
+        "1y": { "fixed": 1.700, "floating": 1.690 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.725, "floating": 1.715 },
+        "2y": null,
+        "3y": null
+      },
+      "large_deposit_1y": { "time_fixed": null, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.skbank.com.tw/",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "sunny",
+      "effective_date": "2026-12-24",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 30000000,
+      "large_deposit_note": "≥3,000 萬降息至 0.880%；但 ≥1 億固定逆勢加碼 6M/1Y 皆 2.100%",
+      "time_deposit": {
+        "1m": { "fixed": 1.350, "floating": 1.350 },
+        "3m": { "fixed": 1.410, "floating": 1.410 },
+        "6m": { "fixed": 1.590, "floating": 1.585 },
+        "9m": { "fixed": 1.705, "floating": 1.700 },
+        "1y": { "fixed": 1.825, "floating": 1.815 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.850, "floating": null },
+        "2y": { "fixed": 1.885, "floating": null },
+        "3y": { "fixed": 1.895, "floating": null }
+      },
+      "large_deposit_1y": {
+        "time_fixed": 0.880,
+        "savings_fixed": null,
+        "special_high_tiers": [
+          { "min_twd": 100000000, "term_months": 6, "rate": 2.100, "label": "≥1 億固定逆勢加碼 6M" },
+          { "min_twd": 100000000, "term_months": 12, "rate": 2.100, "label": "≥1 億固定逆勢加碼 1Y" }
+        ]
+      },
+      "source_url": "https://www.sunnybank.com.tw/",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "bop",
+      "effective_date": "2026-12-23",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 30000000,
+      "large_deposit_note": "≥3,000 萬適用大額牌告（1Y 0.925%）；1–3Y 定儲固定 1.890%",
+      "time_deposit": {
+        "1m": { "fixed": 1.350, "floating": 1.350 },
+        "3m": { "fixed": 1.400, "floating": 1.400 },
+        "6m": { "fixed": 1.550, "floating": 1.540 },
+        "9m": { "fixed": 1.670, "floating": 1.660 },
+        "1y": { "fixed": 1.805, "floating": 1.785 },
+        "2y": { "fixed": 1.805, "floating": 1.785 },
+        "3y": { "fixed": 1.805, "floating": 1.785 }
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.890, "floating": 1.820 },
+        "2y": { "fixed": 1.890, "floating": 1.820 },
+        "3y": { "fixed": 1.890, "floating": 1.820 }
+      },
+      "large_deposit_1y": { "time_fixed": 0.925, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.bop.com.tw/",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "ubot",
+      "effective_date": "2026-12-23",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 5000000,
+      "large_deposit_note": "≥500 萬適用大額牌告；1Y 定儲固定 1.910% 為實體銀行最高",
+      "time_deposit": {
+        "1m": { "fixed": 1.350, "floating": 1.340 },
+        "3m": { "fixed": 1.415, "floating": 1.380 },
+        "6m": { "fixed": 1.590, "floating": 1.530 },
+        "9m": { "fixed": 1.710, "floating": 1.630 },
+        "1y": { "fixed": 1.830, "floating": 1.800 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.910, "floating": 1.880 },
+        "2y": { "fixed": 1.830, "floating": 1.920 },
+        "3y": { "fixed": 1.860, "floating": 2.020 }
+      },
+      "large_deposit_1y": { "time_fixed": null, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.ubot.com.tw/",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "feib",
+      "effective_date": "2026-12-23",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 5000000,
+      "large_deposit_note": "≥500 萬適用大額牌告（1Y 定存 0.900%/0.850%）",
+      "time_deposit": {
+        "1m": null,
+        "3m": null,
+        "6m": null,
+        "9m": null,
+        "1y": null,
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.850, "floating": 1.840 },
+        "2y": { "fixed": 1.865, "floating": 1.840 },
+        "3y": { "fixed": 1.885, "floating": 1.860 }
+      },
+      "large_deposit_1y": { "time_fixed": 0.900, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.feib.com.tw/",
+      "needs_live_sync": true
+    },
+    {
+      "bank_id": "yuanta",
+      "effective_date": "2026-12-28",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 10000000,
+      "large_deposit_note": "≥1,000 萬適用大額牌告（1Y 定存 0.805%、定儲 0.860%）",
+      "time_deposit": {
+        "1m": { "fixed": 1.350, "floating": 1.350 },
+        "3m": { "fixed": 1.410, "floating": 1.380 },
+        "6m": { "fixed": 1.560, "floating": 1.510 },
+        "9m": { "fixed": 1.660, "floating": 1.630 },
+        "1y": { "fixed": 1.825, "floating": 1.780 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.850, "floating": 1.800 },
+        "2y": { "fixed": 1.855, "floating": 1.805 },
+        "3y": { "fixed": 1.855, "floating": 1.805 }
+      },
+      "large_deposit_1y": { "time_fixed": 0.805, "savings_fixed": 0.860, "special_high_tiers": [] },
+      "source_url": "https://www.yuantabank.com.tw/",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "sinopac",
+      "effective_date": "2026-12-23",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 10000000,
+      "large_deposit_note": "≥1,000 萬 / ≥1 億分級大額牌告（1,000 萬 1Y 定存 0.795%/定儲 0.825%）",
+      "time_deposit": {
+        "1m": { "fixed": 1.330, "floating": 1.350 },
+        "3m": { "fixed": 1.380, "floating": 1.410 },
+        "6m": { "fixed": 1.540, "floating": 1.570 },
+        "9m": { "fixed": 1.670, "floating": 1.700 },
+        "1y": { "fixed": 1.775, "floating": 1.815 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.845, "floating": 1.840 },
+        "2y": { "fixed": 1.845, "floating": 1.840 },
+        "3y": { "fixed": 1.845, "floating": 1.840 }
+      },
+      "large_deposit_1y": { "time_fixed": 0.795, "savings_fixed": 0.825, "special_high_tiers": [] },
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/deposit/ntd-interest-rate.html",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "esun",
+      "effective_date": "2026-12-28",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 3000000,
+      "large_deposit_note": "≥300 萬適用大額牌告（1Y 定存 0.785%、定儲 0.855%）",
+      "time_deposit": {
+        "1m": { "fixed": 1.350, "floating": 1.350 },
+        "3m": { "fixed": 1.405, "floating": 1.405 },
+        "6m": { "fixed": 1.570, "floating": 1.550 },
+        "9m": { "fixed": 1.710, "floating": 1.690 },
+        "1y": { "fixed": 1.830, "floating": 1.810 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.860, "floating": 1.840 },
+        "2y": { "fixed": 1.860, "floating": 1.840 },
+        "3y": { "fixed": 1.860, "floating": 1.840 }
+      },
+      "large_deposit_1y": { "time_fixed": 0.785, "savings_fixed": 0.855, "special_high_tiers": [] },
+      "source_url": "https://www.esunbank.com/zh-tw/personal/deposit/rate/ntd-rate",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "kgi",
+      "effective_date": "2026-12-23",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 3000000,
+      "large_deposit_note": "≥300 萬適用大額牌告",
+      "time_deposit": {
+        "1m": { "fixed": 1.350, "floating": 1.350 },
+        "3m": { "fixed": 1.410, "floating": 1.410 },
+        "6m": { "fixed": 1.565, "floating": 1.560 },
+        "9m": { "fixed": 1.680, "floating": 1.670 },
+        "1y": { "fixed": 1.825, "floating": 1.815 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.850, "floating": 1.840 },
+        "2y": { "fixed": 1.855, "floating": 1.860 },
+        "3y": { "fixed": 1.855, "floating": 1.860 }
+      },
+      "large_deposit_1y": { "time_fixed": null, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.kgibank.com.tw/zh-tw/personal/deposit/interest-rate/twd",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "dbs",
+      "effective_date": "2026-12-23",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 15000000,
+      "large_deposit_note": "≥1,500 萬適用大額牌告",
+      "time_deposit": {
+        "1m": { "fixed": 1.350, "floating": 1.350 },
+        "3m": { "fixed": 1.410, "floating": 1.350 },
+        "6m": { "fixed": 1.520, "floating": 1.460 },
+        "9m": { "fixed": 1.550, "floating": 1.590 },
+        "1y": { "fixed": 1.775, "floating": 1.710 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.830, "floating": null },
+        "2y": { "fixed": 1.810, "floating": null },
+        "3y": { "fixed": 1.810, "floating": null }
+      },
+      "large_deposit_1y": { "time_fixed": null, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.dbs.com.tw/personal-zh/rates",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "taishin",
+      "effective_date": "2026-12-23",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 3000000,
+      "large_deposit_note": "≥300 萬多級大額牌告；短天期與 2–3Y 待由友善金融靜態頁補齊",
+      "time_deposit": {
+        "1m": null,
+        "3m": null,
+        "6m": null,
+        "9m": null,
+        "1y": { "fixed": 1.815, "floating": 1.810 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.850, "floating": null },
+        "2y": null,
+        "3y": null
+      },
+      "large_deposit_1y": { "time_fixed": null, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.taishinbank.com.tw/TSB/accessibility/rates/index.html",
+      "needs_live_sync": true
+    },
+    {
+      "bank_id": "ctbc",
+      "effective_date": "2026-12-23",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": 5000000,
+      "large_deposit_note": "500–999 萬 / ≥1,000 萬分級大額（≥1,000 萬 1Y 驟降至 0.665%）",
+      "time_deposit": {
+        "1m": { "fixed": 1.215, "floating": 1.225 },
+        "3m": { "fixed": 1.245, "floating": 1.285 },
+        "6m": { "fixed": 1.375, "floating": 1.435 },
+        "9m": { "fixed": 1.495, "floating": 1.545 },
+        "1y": { "fixed": 1.650, "floating": 1.690 },
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.675, "floating": 1.715 },
+        "2y": { "fixed": 1.680, "floating": 1.720 },
+        "3y": { "fixed": 1.680, "floating": 1.720 }
+      },
+      "large_deposit_1y": { "time_fixed": 0.665, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.ctbcbank.com/twrbo/zh_tw/dep_index/dep_rate/rate_01.html",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "nextbank",
+      "effective_date": "2026-12-23",
+      "min_deposit_twd": 1000,
+      "large_deposit_threshold_twd": 3000000,
+      "large_deposit_note": "起存 1,000 元；≥300 萬大額 1Y 約 0.900%",
+      "time_deposit": {
+        "1m": { "fixed": 1.235, "floating": null },
+        "3m": { "fixed": 1.300, "floating": null },
+        "6m": { "fixed": 1.475, "floating": null },
+        "9m": { "fixed": 1.600, "floating": null },
+        "1y": { "fixed": 1.810, "floating": null },
+        "2y": { "fixed": 1.810, "floating": null },
+        "3y": { "fixed": 1.810, "floating": null }
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.810, "floating": null },
+        "2y": { "fixed": 1.810, "floating": null },
+        "3y": { "fixed": 1.810, "floating": null }
+      },
+      "large_deposit_1y": { "time_fixed": 0.900, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.nextbank.com.tw/rates",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "linebank",
+      "effective_date": "2026-12-23",
+      "min_deposit_twd": 100,
+      "large_deposit_threshold_twd": null,
+      "large_deposit_note": "無大額降息斷崖（單筆上限 300 萬）；1Y 定儲 1.935% 為全台牌告最高",
+      "time_deposit": {
+        "1m": { "fixed": 1.350, "floating": 1.350 },
+        "3m": { "fixed": 1.415, "floating": 1.410 },
+        "6m": { "fixed": 1.610, "floating": 1.605 },
+        "9m": { "fixed": 1.725, "floating": 1.730 },
+        "1y": null,
+        "2y": null,
+        "3y": null
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.935, "floating": 1.895 },
+        "2y": { "fixed": 1.945, "floating": 1.905 },
+        "3y": { "fixed": 1.945, "floating": 1.905 }
+      },
+      "large_deposit_1y": { "time_fixed": null, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.linebank.com.tw/rates",
+      "needs_live_sync": false
+    },
+    {
+      "bank_id": "rakuten",
+      "effective_date": "2026-12-17",
+      "min_deposit_twd": 10000,
+      "large_deposit_threshold_twd": null,
+      "large_deposit_note": "全面固定利率；無大額降息斷崖（單筆上限 300 萬）",
+      "time_deposit": {
+        "1m": { "fixed": 1.250, "floating": null },
+        "3m": { "fixed": 1.375, "floating": null },
+        "6m": { "fixed": 1.475, "floating": null },
+        "9m": { "fixed": 1.475, "floating": null },
+        "1y": { "fixed": 1.775, "floating": null },
+        "2y": { "fixed": 1.785, "floating": null },
+        "3y": { "fixed": 1.805, "floating": null }
+      },
+      "savings_deposit": {
+        "1y": { "fixed": 1.775, "floating": null },
+        "2y": { "fixed": 1.785, "floating": null },
+        "3y": { "fixed": 1.805, "floating": null }
+      },
+      "large_deposit_1y": { "time_fixed": null, "savings_fixed": null, "special_high_tiers": [] },
+      "source_url": "https://www.rakuten-bank.com.tw/portal/product",
+      "needs_live_sync": false
+    }
+  ]
+}

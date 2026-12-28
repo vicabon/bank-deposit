@@ -1,0 +1,50 @@
+{
+  "currency": "TWD",
+  "source": "中華民國中央銀行（CBC）",
+  "source_url": "https://www.cbc.gov.tw/",
+  "opendata_api_url": "https://cpx.cbc.gov.tw/API/DataAPI/Get",
+  "current": {
+    "discount_rate_pct": 2.125,
+    "change_pct": 0.125,
+    "announced_date": "2026-12-17",
+    "effective_date": "2026-12-18",
+    "summary": "結束連續 10 次按兵不動，升息半碼（+0.125%），重貼現率來到 2.125%（18 年新高），各銀行於 2026/12/21–12/28 陸續調升新臺幣牌告利率。"
+  },
+  "history": [
+    {
+      "effective_date": "2026-12-18",
+      "announced_date": "2026-12-17",
+      "discount_rate_pct": 2.125,
+      "change_pct": 0.125,
+      "note": "升息半碼（+0.125%），結束連十凍"
+    },
+    {
+      "effective_date": "2024-03-22",
+      "announced_date": "2024-03-21",
+      "discount_rate_pct": 2.0,
+      "change_pct": 0.125,
+      "note": "因應電價調漲與通膨預期升息半碼（此後連 10 次維持 2.000%）"
+    },
+    {
+      "effective_date": "2023-03-24",
+      "announced_date": "2023-03-23",
+      "discount_rate_pct": 1.875,
+      "change_pct": 0.125,
+      "note": "升息半碼"
+    },
+    {
+      "effective_date": "2022-12-16",
+      "announced_date": "2022-12-15",
+      "discount_rate_pct": 1.75,
+      "change_pct": 0.125,
+      "note": "升息半碼"
+    },
+    {
+      "effective_date": "2022-03-18",
+      "announced_date": "2022-03-17",
+      "discount_rate_pct": 1.375,
+      "change_pct": 0.25,
+      "note": "啟動升息循環，升息一碼"
+    }
+  ]
+}
