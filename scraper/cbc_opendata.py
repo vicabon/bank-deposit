@@ -101,7 +101,7 @@ def _http_get_text(url: str, timeout: int = 15) -> str:
     req = urllib.request.Request(
         url,
         headers={
-            "User-Agent": "tw-bank-deposit-zero-token/1.0 (+https://github.com/vicabon/bank-deposite)",
+            "User-Agent": "tw-bank-deposit-zero-token/1.0 (+https://github.com/vicabon/bank-deposit)",
             "Accept": "application/json, text/csv, text/plain, */*",
         },
     )

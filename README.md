@@ -2,7 +2,7 @@
 
 專注於**純新臺幣（TWD）**之台灣 37 家銀行定存資訊瀏覽程式，搭配「**雙軌零 Token 優先**」自動化更新引擎，完整託管於 GitHub Pages（全免費、無後端伺服器、僅使用 `gemini` 分支）。
 
-- **線上瀏覽網址**：<https://vicabon.github.io/bank-deposite/>
+- **線上瀏覽網址**：<https://vicabon.github.io/bank-deposit/>
 - **基準總經事件**：台灣央行 2026-12-17 升息半碼（`+0.125%`），重貼現率 `2.125%`（2026-12-18 生效）
 - **資料範圍**：37 家台灣銀行純台幣一般牌告利率、大額門檻斷崖／逆勢加碼、現行優利定存專案全條件（不含外幣定存）
 
@@ -72,7 +72,7 @@ npm install
 npm run dev
 
 # 3. 建置 GitHub Pages 版本
-VITE_BASE_PATH="/bank-deposite/" npm run build
+VITE_BASE_PATH="/bank-deposit/" npm run build
 ```
 
 > **合規聲明**：更新引擎僅存取公開資訊與開放資料 API，絕不繞過 CAPTCHA、Cloudflare Turnstile、WAF 或登入牆；遇 `403 / 429` 或動態 SPA 阻擋時，會標記為 `blocked_manual_required` 並保留最後一次有效資料。實際利率與承作資格請以各銀行官方網站及當下 App／臨櫃公告為準。

@@ -46,7 +46,7 @@ def save_json(name: str, payload: dict[str, Any]) -> None:
 def fetch_page_conditional(url: str, etag: str | None = None, timeout: int = 12) -> tuple[int, str, str | None]:
     """Fetch public HTML with ETag conditional request. Never bypasses WAF/CAPTCHA."""
     headers = {
-        "User-Agent": "tw-bank-deposit-zero-token/1.0 (+https://github.com/vicabon/bank-deposite)",
+        "User-Agent": "tw-bank-deposit-zero-token/1.0 (+https://github.com/vicabon/bank-deposit)",
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     }
     if etag:

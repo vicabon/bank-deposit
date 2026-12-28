@@ -17,7 +17,7 @@ interface Props {
   changelog: ChangelogDoc;
 }
 
-const REPO = "vicabon/bank-deposite";
+const REPO = "vicabon/bank-deposit";
 const TIER_META: Record<BankTier, { title: string; desc: string; badge: string }> = {
   A1: {
     title: "Tier A1 高頻優利行（16 家）",
@@ -44,7 +44,7 @@ const TIER_META: Record<BankTier, { title: string; desc: string; badge: string }
 export function CoverageAndUpdateCenter({ banks, macro, health, changelog }: Props) {
   const [pat, setPat] = useState(() => {
     try {
-      return localStorage.getItem("bank_deposite_pat") ?? "";
+      return localStorage.getItem("bank_deposit_pat") ?? "";
     } catch {
       return "";
     }
@@ -57,9 +57,9 @@ export function CoverageAndUpdateCenter({ banks, macro, health, changelog }: Pro
     setPat(value);
     try {
       if (value) {
-        localStorage.setItem("bank_deposite_pat", value);
+        localStorage.setItem("bank_deposit_pat", value);
       } else {
-        localStorage.removeItem("bank_deposite_pat");
+        localStorage.removeItem("bank_deposit_pat");
       }
     } catch {
       // ignore storage errors
