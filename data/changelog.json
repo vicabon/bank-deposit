@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "date": "2026-12-30",
+      "scope": "expiry_sweep",
+      "tokens_used": 0,
+      "summary": "rakuten-6m-250-all: upcoming -> active (launched 2026-12-30)"
+    },
+    {
       "date": "2026-12-28",
       "scope": "initial_baseline",
       "tokens_used": 0,

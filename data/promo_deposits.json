@@ -1,23 +1,52 @@
 {
   "currency": "TWD",
-  "verified_at": "2026-12-28",
+  "verified_at": "2026-12-30",
   "promos": [
     {
       "id": "rakuten-18m-260",
       "bank_id": "rakuten",
       "name": "樂天 18 個月優利定存（免新資金）",
       "status": "active",
-      "headline_rate_pct": 2.60,
+      "headline_rate_pct": 2.6,
       "headline_term_months": 18,
       "rate_tiers": [
-        { "term_months": 18, "term_label": "18 個月", "rate_pct": 2.60, "rate_type": "fixed", "min_amount_twd": 10000, "max_amount_twd": 3000000, "tier_condition": "不限新舊資金、不限筆數" }
+        {
+          "term_months": 18,
+          "term_label": "18 個月",
+          "rate_pct": 2.6,
+          "rate_type": "fixed",
+          "min_amount_twd": 10000,
+          "max_amount_twd": 3000000,
+          "tier_condition": "不限新舊資金、不限筆數"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": true, "summary": "不限新舊戶，樂天國際銀行 App 皆可承作" },
-      "funding": { "new_fund_required": false, "new_fund_base_date": null, "new_fund_note": "不限新舊資金（既有行內資金即可）" },
-      "limits": { "min_amount_twd": 10000, "max_per_cert_twd": 3000000, "max_per_person_twd": null, "max_certs": null, "total_quota_twd": 4000000000, "quota_note": "總額 40 億元（未額滿）" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": true,
+        "summary": "不限新舊戶，樂天國際銀行 App 皆可承作"
+      },
+      "funding": {
+        "new_fund_required": false,
+        "new_fund_base_date": null,
+        "new_fund_note": "不限新舊資金（既有行內資金即可）"
+      },
+      "limits": {
+        "min_amount_twd": 10000,
+        "max_per_cert_twd": 3000000,
+        "max_per_person_twd": null,
+        "max_certs": null,
+        "total_quota_twd": 4000000000,
+        "quota_note": "總額 40 億元（未額滿）"
+      },
       "interest_payout": "both",
       "compound_at_maturity": false,
-      "channels": ["App"],
+      "channels": [
+        "App"
+      ],
       "start_date": "2026-12-03",
       "end_date": "2027-03-31",
       "cutoff_time": null,
@@ -33,17 +62,46 @@
       "bank_id": "rakuten",
       "name": "樂天 3 個月優利定存（免新資金）",
       "status": "active",
-      "headline_rate_pct": 2.50,
+      "headline_rate_pct": 2.5,
       "headline_term_months": 3,
       "rate_tiers": [
-        { "term_months": 3, "term_label": "3 個月", "rate_pct": 2.50, "rate_type": "fixed", "min_amount_twd": 10000, "max_amount_twd": 3000000, "tier_condition": "不限新舊資金、不限筆數" }
+        {
+          "term_months": 3,
+          "term_label": "3 個月",
+          "rate_pct": 2.5,
+          "rate_type": "fixed",
+          "min_amount_twd": 10000,
+          "max_amount_twd": 3000000,
+          "tier_condition": "不限新舊資金、不限筆數"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": true, "summary": "不限新舊戶，樂天國際銀行 App 皆可承作" },
-      "funding": { "new_fund_required": false, "new_fund_base_date": null, "new_fund_note": "不限新舊資金" },
-      "limits": { "min_amount_twd": 10000, "max_per_cert_twd": 3000000, "max_per_person_twd": null, "max_certs": null, "total_quota_twd": 4000000000, "quota_note": "總額 40 億元（未額滿）" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": true,
+        "summary": "不限新舊戶，樂天國際銀行 App 皆可承作"
+      },
+      "funding": {
+        "new_fund_required": false,
+        "new_fund_base_date": null,
+        "new_fund_note": "不限新舊資金"
+      },
+      "limits": {
+        "min_amount_twd": 10000,
+        "max_per_cert_twd": 3000000,
+        "max_per_person_twd": null,
+        "max_certs": null,
+        "total_quota_twd": 4000000000,
+        "quota_note": "總額 40 億元（未額滿）"
+      },
       "interest_payout": "both",
       "compound_at_maturity": false,
-      "channels": ["App"],
+      "channels": [
+        "App"
+      ],
       "start_date": "2026-12-03",
       "end_date": "2027-03-31",
       "cutoff_time": null,
@@ -58,18 +116,47 @@
       "id": "rakuten-6m-250-all",
       "bank_id": "rakuten",
       "name": "樂天 6 個月優利定存（全戶版・12/30 新上檔）",
-      "status": "upcoming",
-      "headline_rate_pct": 2.50,
+      "status": "active",
+      "headline_rate_pct": 2.5,
       "headline_term_months": 6,
       "rate_tiers": [
-        { "term_months": 6, "term_label": "6 個月", "rate_pct": 2.50, "rate_type": "fixed", "min_amount_twd": 10000, "max_amount_twd": 3000000, "tier_condition": "2026/12/30 起開放全戶免新資金承作" }
+        {
+          "term_months": 6,
+          "term_label": "6 個月",
+          "rate_pct": 2.5,
+          "rate_type": "fixed",
+          "min_amount_twd": 10000,
+          "max_amount_twd": 3000000,
+          "tier_condition": "2026/12/30 起開放全戶免新資金承作"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": true, "summary": "不限新舊戶，2026/12/30 正式開跑" },
-      "funding": { "new_fund_required": false, "new_fund_base_date": null, "new_fund_note": "不限新舊資金" },
-      "limits": { "min_amount_twd": 10000, "max_per_cert_twd": 3000000, "max_per_person_twd": null, "max_certs": null, "total_quota_twd": 4000000000, "quota_note": "總額 40 億元" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": true,
+        "summary": "不限新舊戶，2026/12/30 正式開跑"
+      },
+      "funding": {
+        "new_fund_required": false,
+        "new_fund_base_date": null,
+        "new_fund_note": "不限新舊資金"
+      },
+      "limits": {
+        "min_amount_twd": 10000,
+        "max_per_cert_twd": 3000000,
+        "max_per_person_twd": null,
+        "max_certs": null,
+        "total_quota_twd": 4000000000,
+        "quota_note": "總額 40 億元"
+      },
       "interest_payout": "both",
       "compound_at_maturity": false,
-      "channels": ["App"],
+      "channels": [
+        "App"
+      ],
       "start_date": "2026-12-30",
       "end_date": "2027-03-31",
       "cutoff_time": null,
@@ -85,18 +172,55 @@
       "bank_id": "rakuten",
       "name": "樂天 7 天 / 14 天極短天期優利",
       "status": "active",
-      "headline_rate_pct": 0.90,
+      "headline_rate_pct": 0.9,
       "headline_term_months": 0.5,
       "rate_tiers": [
-        { "term_months": 0.25, "term_label": "7 天", "rate_pct": 0.86, "rate_type": "fixed", "min_amount_twd": 10000, "max_amount_twd": 3000000, "tier_condition": "不限新舊資金" },
-        { "term_months": 0.5, "term_label": "14 天", "rate_pct": 0.90, "rate_type": "fixed", "min_amount_twd": 10000, "max_amount_twd": 3000000, "tier_condition": "不限新舊資金" }
+        {
+          "term_months": 0.25,
+          "term_label": "7 天",
+          "rate_pct": 0.86,
+          "rate_type": "fixed",
+          "min_amount_twd": 10000,
+          "max_amount_twd": 3000000,
+          "tier_condition": "不限新舊資金"
+        },
+        {
+          "term_months": 0.5,
+          "term_label": "14 天",
+          "rate_pct": 0.9,
+          "rate_type": "fixed",
+          "min_amount_twd": 10000,
+          "max_amount_twd": 3000000,
+          "tier_condition": "不限新舊資金"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": true, "summary": "不限新舊戶短天期資金停泊" },
-      "funding": { "new_fund_required": false, "new_fund_base_date": null, "new_fund_note": "不限新舊資金" },
-      "limits": { "min_amount_twd": 10000, "max_per_cert_twd": 3000000, "max_per_person_twd": null, "max_certs": null, "total_quota_twd": null, "quota_note": "至 2026/12/31 截止" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": true,
+        "summary": "不限新舊戶短天期資金停泊"
+      },
+      "funding": {
+        "new_fund_required": false,
+        "new_fund_base_date": null,
+        "new_fund_note": "不限新舊資金"
+      },
+      "limits": {
+        "min_amount_twd": 10000,
+        "max_per_cert_twd": 3000000,
+        "max_per_person_twd": null,
+        "max_certs": null,
+        "total_quota_twd": null,
+        "quota_note": "至 2026/12/31 截止"
+      },
       "interest_payout": "maturity",
       "compound_at_maturity": false,
-      "channels": ["App"],
+      "channels": [
+        "App"
+      ],
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "cutoff_time": null,
@@ -112,17 +236,46 @@
       "bank_id": "rakuten",
       "name": "樂天新戶專屬 6 個月 2.50%（無總額上限）",
       "status": "active",
-      "headline_rate_pct": 2.50,
+      "headline_rate_pct": 2.5,
       "headline_term_months": 6,
       "rate_tiers": [
-        { "term_months": 6, "term_label": "6 個月", "rate_pct": 2.50, "rate_type": "fixed", "min_amount_twd": 10000, "max_amount_twd": 3000000, "tier_condition": "限新開戶專屬" }
+        {
+          "term_months": 6,
+          "term_label": "6 個月",
+          "rate_pct": 2.5,
+          "rate_type": "fixed",
+          "min_amount_twd": 10000,
+          "max_amount_twd": 3000000,
+          "tier_condition": "限新開戶專屬"
+        }
       ],
-      "eligibility": { "new_customer_only": true, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": true, "summary": "限新戶專屬（12/30 起全戶版上檔後舊戶亦可承作）" },
-      "funding": { "new_fund_required": false, "new_fund_base_date": null, "new_fund_note": "限新戶資金" },
-      "limits": { "min_amount_twd": 10000, "max_per_cert_twd": 3000000, "max_per_person_twd": null, "max_certs": null, "total_quota_twd": null, "quota_note": "無總額上限" },
+      "eligibility": {
+        "new_customer_only": true,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": true,
+        "summary": "限新戶專屬（12/30 起全戶版上檔後舊戶亦可承作）"
+      },
+      "funding": {
+        "new_fund_required": false,
+        "new_fund_base_date": null,
+        "new_fund_note": "限新戶資金"
+      },
+      "limits": {
+        "min_amount_twd": 10000,
+        "max_per_cert_twd": 3000000,
+        "max_per_person_twd": null,
+        "max_certs": null,
+        "total_quota_twd": null,
+        "quota_note": "無總額上限"
+      },
       "interest_payout": "both",
       "compound_at_maturity": false,
-      "channels": ["App"],
+      "channels": [
+        "App"
+      ],
       "start_date": "2026-12-01",
       "end_date": "2027-03-31",
       "cutoff_time": null,
@@ -138,18 +291,55 @@
       "bank_id": "linebank",
       "name": "LINE Bank 專案定期存款（免新資金）",
       "status": "active",
-      "headline_rate_pct": 2.50,
+      "headline_rate_pct": 2.5,
       "headline_term_months": 12,
       "rate_tiers": [
-        { "term_months": 12, "term_label": "12–13 個月", "rate_pct": 2.50, "rate_type": "fixed", "min_amount_twd": 100, "max_amount_twd": 3000000, "tier_condition": "不限新戶、不限新資金" },
-        { "term_months": 6, "term_label": "6–11 個月", "rate_pct": 1.88, "rate_type": "fixed", "min_amount_twd": 100, "max_amount_twd": 3000000, "tier_condition": "不限新戶、不限新資金" }
+        {
+          "term_months": 12,
+          "term_label": "12–13 個月",
+          "rate_pct": 2.5,
+          "rate_type": "fixed",
+          "min_amount_twd": 100,
+          "max_amount_twd": 3000000,
+          "tier_condition": "不限新戶、不限新資金"
+        },
+        {
+          "term_months": 6,
+          "term_label": "6–11 個月",
+          "rate_pct": 1.88,
+          "rate_type": "fixed",
+          "min_amount_twd": 100,
+          "max_amount_twd": 3000000,
+          "tier_condition": "不限新戶、不限新資金"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": true, "summary": "不限新舊戶，最低 100 元起存" },
-      "funding": { "new_fund_required": false, "new_fund_base_date": null, "new_fund_note": "不限新舊資金（既有帳戶資金可直接承作）" },
-      "limits": { "min_amount_twd": 100, "max_per_cert_twd": 3000000, "max_per_person_twd": 60000000, "max_certs": 20, "total_quota_twd": 52000000000, "quota_note": "總額 520 億元（未額滿）；每人最多 20 筆＝6,000 萬" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": true,
+        "summary": "不限新舊戶，最低 100 元起存"
+      },
+      "funding": {
+        "new_fund_required": false,
+        "new_fund_base_date": null,
+        "new_fund_note": "不限新舊資金（既有帳戶資金可直接承作）"
+      },
+      "limits": {
+        "min_amount_twd": 100,
+        "max_per_cert_twd": 3000000,
+        "max_per_person_twd": 60000000,
+        "max_certs": 20,
+        "total_quota_twd": 52000000000,
+        "quota_note": "總額 520 億元（未額滿）；每人最多 20 筆＝6,000 萬"
+      },
       "interest_payout": "both",
       "compound_at_maturity": false,
-      "channels": ["App"],
+      "channels": [
+        "App"
+      ],
       "start_date": "2026-10-01",
       "end_date": "2027-03-04",
       "cutoff_time": null,
@@ -165,17 +355,47 @@
       "bank_id": "obank",
       "name": "王道 2 個月優利定存（免新資金）",
       "status": "active",
-      "headline_rate_pct": 2.40,
+      "headline_rate_pct": 2.4,
       "headline_term_months": 2,
       "rate_tiers": [
-        { "term_months": 2, "term_label": "2 個月", "rate_pct": 2.40, "rate_type": "fixed", "min_amount_twd": 20000, "max_amount_twd": 10000000, "tier_condition": "不限新舊資金，最多 99 筆" }
+        {
+          "term_months": 2,
+          "term_label": "2 個月",
+          "rate_pct": 2.4,
+          "rate_type": "fixed",
+          "min_amount_twd": 20000,
+          "max_amount_twd": 10000000,
+          "tier_condition": "不限新舊資金，最多 99 筆"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": true, "summary": "不限新舊戶，適合年底短期免新資金停泊" },
-      "funding": { "new_fund_required": false, "new_fund_base_date": null, "new_fund_note": "不限新舊資金" },
-      "limits": { "min_amount_twd": 20000, "max_per_cert_twd": 10000000, "max_per_person_twd": null, "max_certs": 99, "total_quota_twd": null, "quota_note": "單筆 2 萬–1,000 萬，最多 99 筆" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": true,
+        "summary": "不限新舊戶，適合年底短期免新資金停泊"
+      },
+      "funding": {
+        "new_fund_required": false,
+        "new_fund_base_date": null,
+        "new_fund_note": "不限新舊資金"
+      },
+      "limits": {
+        "min_amount_twd": 20000,
+        "max_per_cert_twd": 10000000,
+        "max_per_person_twd": null,
+        "max_certs": 99,
+        "total_quota_twd": null,
+        "quota_note": "單筆 2 萬–1,000 萬，最多 99 筆"
+      },
       "interest_payout": "maturity",
       "compound_at_maturity": true,
-      "channels": ["App", "網銀"],
+      "channels": [
+        "App",
+        "網銀"
+      ],
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "cutoff_time": "15:30",
@@ -191,17 +411,47 @@
       "bank_id": "obank",
       "name": "王道台中分行開幕慶 3 個月 3.00%",
       "status": "active",
-      "headline_rate_pct": 3.00,
+      "headline_rate_pct": 3.0,
       "headline_term_months": 3,
       "rate_tiers": [
-        { "term_months": 3, "term_label": "3 個月", "rate_pct": 3.00, "rate_type": "fixed", "min_amount_twd": 20000, "max_amount_twd": 100000, "tier_condition": "12/17 基準日新資金，每人限 1 筆" }
+        {
+          "term_months": 3,
+          "term_label": "3 個月",
+          "rate_pct": 3.0,
+          "rate_type": "fixed",
+          "min_amount_twd": 20000,
+          "max_amount_twd": 100000,
+          "tier_condition": "12/17 基準日新資金，每人限 1 筆"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": true, "summary": "不限新舊戶小額高息（每人限 1 筆、上限 10 萬）" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": "2026-12-17", "new_fund_note": "12/17 基準日新資金" },
-      "limits": { "min_amount_twd": 20000, "max_per_cert_twd": 100000, "max_per_person_twd": 100000, "max_certs": 1, "total_quota_twd": null, "quota_note": "2 萬–10 萬，每人限 1 筆" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": true,
+        "summary": "不限新舊戶小額高息（每人限 1 筆、上限 10 萬）"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": "2026-12-17",
+        "new_fund_note": "12/17 基準日新資金"
+      },
+      "limits": {
+        "min_amount_twd": 20000,
+        "max_per_cert_twd": 100000,
+        "max_per_person_twd": 100000,
+        "max_certs": 1,
+        "total_quota_twd": null,
+        "quota_note": "2 萬–10 萬，每人限 1 筆"
+      },
       "interest_payout": "maturity",
       "compound_at_maturity": true,
-      "channels": ["App", "網銀"],
+      "channels": [
+        "App",
+        "網銀"
+      ],
       "start_date": "2026-12-21",
       "end_date": "2027-03-31",
       "cutoff_time": "15:30",
@@ -220,15 +470,53 @@
       "headline_rate_pct": 2.55,
       "headline_term_months": 12,
       "rate_tiers": [
-        { "term_months": 12, "term_label": "12 個月定儲", "rate_pct": 2.55, "rate_type": "fixed", "min_amount_twd": 20000, "max_amount_twd": 10000000, "tier_condition": "11/25 基準日新資金，到期一次複利" },
-        { "term_months": 6, "term_label": "6 個月定存", "rate_pct": 2.55, "rate_type": "fixed", "min_amount_twd": 20000, "max_amount_twd": 10000000, "tier_condition": "11/25 基準日新資金，到期一次複利" }
+        {
+          "term_months": 12,
+          "term_label": "12 個月定儲",
+          "rate_pct": 2.55,
+          "rate_type": "fixed",
+          "min_amount_twd": 20000,
+          "max_amount_twd": 10000000,
+          "tier_condition": "11/25 基準日新資金，到期一次複利"
+        },
+        {
+          "term_months": 6,
+          "term_label": "6 個月定存",
+          "rate_pct": 2.55,
+          "rate_type": "fixed",
+          "min_amount_twd": 20000,
+          "max_amount_twd": 10000000,
+          "tier_condition": "11/25 基準日新資金，到期一次複利"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": true, "summary": "不限新舊戶，最多可拆 99 筆避開二代健保" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": "2026-11-25", "new_fund_note": "11/25 基準日新資金" },
-      "limits": { "min_amount_twd": 20000, "max_per_cert_twd": 10000000, "max_per_person_twd": null, "max_certs": 99, "total_quota_twd": null, "quota_note": "單筆 2 萬–1,000 萬，最多 99 筆" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": true,
+        "summary": "不限新舊戶，最多可拆 99 筆避開二代健保"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": "2026-11-25",
+        "new_fund_note": "11/25 基準日新資金"
+      },
+      "limits": {
+        "min_amount_twd": 20000,
+        "max_per_cert_twd": 10000000,
+        "max_per_person_twd": null,
+        "max_certs": 99,
+        "total_quota_twd": null,
+        "quota_note": "單筆 2 萬–1,000 萬，最多 99 筆"
+      },
       "interest_payout": "maturity",
       "compound_at_maturity": true,
-      "channels": ["App", "網銀"],
+      "channels": [
+        "App",
+        "網銀"
+      ],
       "start_date": "2026-12-01",
       "end_date": "2027-01-29",
       "cutoff_time": "15:30",
@@ -244,17 +532,46 @@
       "bank_id": "nextbank",
       "name": "將來銀行 3 個月優利定存 2.60%",
       "status": "active",
-      "headline_rate_pct": 2.60,
+      "headline_rate_pct": 2.6,
       "headline_term_months": 3,
       "rate_tiers": [
-        { "term_months": 3, "term_label": "3 個月", "rate_pct": 2.60, "rate_type": "fixed", "min_amount_twd": 10000, "max_amount_twd": 3000000, "tier_condition": "12/17 基準日新資金" }
+        {
+          "term_months": 3,
+          "term_label": "3 個月",
+          "rate_pct": 2.6,
+          "rate_type": "fixed",
+          "min_amount_twd": 10000,
+          "max_amount_twd": 3000000,
+          "tier_condition": "12/17 基準日新資金"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": true, "summary": "不限新舊戶（全行台幣定存總開立上限 50 筆）" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": "2026-12-17", "new_fund_note": "12/17 基準日新資金" },
-      "limits": { "min_amount_twd": 10000, "max_per_cert_twd": 3000000, "max_per_person_twd": 3000000, "max_certs": 50, "total_quota_twd": 2000000000, "quota_note": "總額 20 億元（額滿即止，依 App 即時額度為準）" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": true,
+        "summary": "不限新舊戶（全行台幣定存總開立上限 50 筆）"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": "2026-12-17",
+        "new_fund_note": "12/17 基準日新資金"
+      },
+      "limits": {
+        "min_amount_twd": 10000,
+        "max_per_cert_twd": 3000000,
+        "max_per_person_twd": 3000000,
+        "max_certs": 50,
+        "total_quota_twd": 2000000000,
+        "quota_note": "總額 20 億元（額滿即止，依 App 即時額度為準）"
+      },
       "interest_payout": "maturity",
       "compound_at_maturity": false,
-      "channels": ["App"],
+      "channels": [
+        "App"
+      ],
       "start_date": "2026-12-18",
       "end_date": "2027-01-31",
       "cutoff_time": null,
@@ -270,17 +587,46 @@
       "bank_id": "nextbank",
       "name": "將來銀行 6 個月優利定存 2.50%",
       "status": "active",
-      "headline_rate_pct": 2.50,
+      "headline_rate_pct": 2.5,
       "headline_term_months": 6,
       "rate_tiers": [
-        { "term_months": 6, "term_label": "6 個月", "rate_pct": 2.50, "rate_type": "fixed", "min_amount_twd": 10000, "max_amount_twd": 3000000, "tier_condition": "11/19 基準日新資金" }
+        {
+          "term_months": 6,
+          "term_label": "6 個月",
+          "rate_pct": 2.5,
+          "rate_type": "fixed",
+          "min_amount_twd": 10000,
+          "max_amount_twd": 3000000,
+          "tier_condition": "11/19 基準日新資金"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": true, "summary": "不限新舊戶，2026/12/31 即將截止" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": "2026-11-19", "new_fund_note": "11/19 基準日新資金" },
-      "limits": { "min_amount_twd": 10000, "max_per_cert_twd": 3000000, "max_per_person_twd": 3000000, "max_certs": 50, "total_quota_twd": 3000000000, "quota_note": "總額 30 億元（額滿即止）" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": true,
+        "summary": "不限新舊戶，2026/12/31 即將截止"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": "2026-11-19",
+        "new_fund_note": "11/19 基準日新資金"
+      },
+      "limits": {
+        "min_amount_twd": 10000,
+        "max_per_cert_twd": 3000000,
+        "max_per_person_twd": 3000000,
+        "max_certs": 50,
+        "total_quota_twd": 3000000000,
+        "quota_note": "總額 30 億元（額滿即止）"
+      },
       "interest_payout": "maturity",
       "compound_at_maturity": false,
-      "channels": ["App"],
+      "channels": [
+        "App"
+      ],
       "start_date": "2026-11-20",
       "end_date": "2026-12-31",
       "cutoff_time": null,
@@ -299,14 +645,43 @@
       "headline_rate_pct": 2.33,
       "headline_term_months": 12,
       "rate_tiers": [
-        { "term_months": 12, "term_label": "12 個月", "rate_pct": 2.33, "rate_type": "fixed", "min_amount_twd": 1000, "max_amount_twd": 3000000, "tier_condition": "12/10 基準日新資金，支援月領息" }
+        {
+          "term_months": 12,
+          "term_label": "12 個月",
+          "rate_pct": 2.33,
+          "rate_type": "fixed",
+          "min_amount_twd": 1000,
+          "max_amount_twd": 3000000,
+          "tier_condition": "12/10 基準日新資金，支援月領息"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": true, "summary": "不限新舊戶，1,000 元即可起存" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": "2026-12-10", "new_fund_note": "12/10 基準日新資金" },
-      "limits": { "min_amount_twd": 1000, "max_per_cert_twd": 3000000, "max_per_person_twd": 3000000, "max_certs": 50, "total_quota_twd": 2000000000, "quota_note": "總額 20 億元（額滿即止）" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": true,
+        "summary": "不限新舊戶，1,000 元即可起存"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": "2026-12-10",
+        "new_fund_note": "12/10 基準日新資金"
+      },
+      "limits": {
+        "min_amount_twd": 1000,
+        "max_per_cert_twd": 3000000,
+        "max_per_person_twd": 3000000,
+        "max_certs": 50,
+        "total_quota_twd": 2000000000,
+        "quota_note": "總額 20 億元（額滿即止）"
+      },
       "interest_payout": "both",
       "compound_at_maturity": false,
-      "channels": ["App"],
+      "channels": [
+        "App"
+      ],
       "start_date": "2026-12-11",
       "end_date": "2027-01-31",
       "cutoff_time": null,
@@ -325,14 +700,43 @@
       "headline_rate_pct": 1.88,
       "headline_term_months": 24,
       "rate_tiers": [
-        { "term_months": 24, "term_label": "24 個月", "rate_pct": 1.88, "rate_type": "fixed", "min_amount_twd": 10000, "max_amount_twd": 5000000, "tier_condition": "免新資金，支援月領息" }
+        {
+          "term_months": 24,
+          "term_label": "24 個月",
+          "rate_pct": 1.88,
+          "rate_type": "fixed",
+          "min_amount_twd": 10000,
+          "max_amount_twd": 5000000,
+          "tier_condition": "免新資金，支援月領息"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": true, "summary": "不限新舊戶，長天期鎖利免新資金" },
-      "funding": { "new_fund_required": false, "new_fund_base_date": null, "new_fund_note": "免新資金" },
-      "limits": { "min_amount_twd": 10000, "max_per_cert_twd": 5000000, "max_per_person_twd": 5000000, "max_certs": 50, "total_quota_twd": 1000000000, "quota_note": "總額 10 億元（額滿即止）" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": true,
+        "summary": "不限新舊戶，長天期鎖利免新資金"
+      },
+      "funding": {
+        "new_fund_required": false,
+        "new_fund_base_date": null,
+        "new_fund_note": "免新資金"
+      },
+      "limits": {
+        "min_amount_twd": 10000,
+        "max_per_cert_twd": 5000000,
+        "max_per_person_twd": 5000000,
+        "max_certs": 50,
+        "total_quota_twd": 1000000000,
+        "quota_note": "總額 10 億元（額滿即止）"
+      },
       "interest_payout": "both",
       "compound_at_maturity": false,
-      "channels": ["App"],
+      "channels": [
+        "App"
+      ],
       "start_date": "2026-12-01",
       "end_date": "2027-02-28",
       "cutoff_time": null,
@@ -348,17 +752,47 @@
       "bank_id": "cathay",
       "name": "國泰世華新臺幣優利定存（不限邀請）",
       "status": "active",
-      "headline_rate_pct": 2.50,
+      "headline_rate_pct": 2.5,
       "headline_term_months": 2,
       "rate_tiers": [
-        { "term_months": 2, "term_label": "2 個月", "rate_pct": 2.50, "rate_type": "fixed", "min_amount_twd": 500000, "max_amount_twd": 2000000, "tier_condition": "新資金達 50 萬存 50 萬；達 200 萬共可存 200 萬" }
+        {
+          "term_months": 2,
+          "term_label": "2 個月",
+          "rate_pct": 2.5,
+          "rate_type": "fixed",
+          "min_amount_twd": 500000,
+          "max_amount_twd": 2000000,
+          "tier_condition": "新資金達 50 萬存 50 萬；達 200 萬共可存 200 萬"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "新舊戶皆可，不限邀請名單" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": "2026-11-01", "new_fund_note": "資格認列期間 2026/11/01–12/31 新資金" },
-      "limits": { "min_amount_twd": 500000, "max_per_cert_twd": 2000000, "max_per_person_twd": 2000000, "max_certs": null, "total_quota_twd": 10000000000, "quota_note": "總額 100 億元；承作至 2027/01/15" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "新舊戶皆可，不限邀請名單"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": "2026-11-01",
+        "new_fund_note": "資格認列期間 2026/11/01–12/31 新資金"
+      },
+      "limits": {
+        "min_amount_twd": 500000,
+        "max_per_cert_twd": 2000000,
+        "max_per_person_twd": 2000000,
+        "max_certs": null,
+        "total_quota_twd": 10000000000,
+        "quota_note": "總額 100 億元；承作至 2027/01/15"
+      },
       "interest_payout": "maturity",
       "compound_at_maturity": false,
-      "channels": ["App", "網銀"],
+      "channels": [
+        "App",
+        "網銀"
+      ],
       "start_date": "2026-11-01",
       "end_date": "2027-01-15",
       "cutoff_time": null,
@@ -374,17 +808,46 @@
       "bank_id": "cathay",
       "name": "國泰世華專屬禮遇 3 個月定存（逼近額滿）",
       "status": "near_full",
-      "headline_rate_pct": 2.80,
+      "headline_rate_pct": 2.8,
       "headline_term_months": 3,
       "rate_tiers": [
-        { "term_months": 3, "term_label": "3 個月", "rate_pct": 2.80, "rate_type": "fixed", "min_amount_twd": 1000000, "max_amount_twd": 1000000, "tier_condition": "限 9/30 特定名單，固定承作 100 萬" }
+        {
+          "term_months": 3,
+          "term_label": "3 個月",
+          "rate_pct": 2.8,
+          "rate_type": "fixed",
+          "min_amount_twd": 1000000,
+          "max_amount_twd": 1000000,
+          "tier_condition": "限 9/30 特定名單，固定承作 100 萬"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": "特定邀請名單", "invite_only": true, "age_min": null, "digital_account_only": false, "summary": "限 2026/09/30 特定邀請名單（不限新舊資金）" },
-      "funding": { "new_fund_required": false, "new_fund_base_date": null, "new_fund_note": "不限新舊資金" },
-      "limits": { "min_amount_twd": 1000000, "max_per_cert_twd": 1000000, "max_per_person_twd": 1000000, "max_certs": 1, "total_quota_twd": 1200000000, "quota_note": "總額 12 億元，逼近額滿" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": "特定邀請名單",
+        "invite_only": true,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "限 2026/09/30 特定邀請名單（不限新舊資金）"
+      },
+      "funding": {
+        "new_fund_required": false,
+        "new_fund_base_date": null,
+        "new_fund_note": "不限新舊資金"
+      },
+      "limits": {
+        "min_amount_twd": 1000000,
+        "max_per_cert_twd": 1000000,
+        "max_per_person_twd": 1000000,
+        "max_certs": 1,
+        "total_quota_twd": 1200000000,
+        "quota_note": "總額 12 億元，逼近額滿"
+      },
       "interest_payout": "maturity",
       "compound_at_maturity": false,
-      "channels": ["App"],
+      "channels": [
+        "App"
+      ],
       "start_date": "2026-10-01",
       "end_date": "2026-12-31",
       "cutoff_time": null,
@@ -400,18 +863,57 @@
       "bank_id": "ctbc",
       "name": "中國信託新臺幣新錢定存優利專案",
       "status": "active",
-      "headline_rate_pct": 2.50,
+      "headline_rate_pct": 2.5,
       "headline_term_months": 12,
       "rate_tiers": [
-        { "term_months": 12, "term_label": "12 個月（分 3 級）", "rate_pct": 2.50, "rate_type": "fixed", "min_amount_twd": null, "max_amount_twd": null, "tier_condition": "依客戶身分/金額分級：2.50% / 2.20% / 2.00%（細表待爬）" },
-        { "term_months": 3, "term_label": "3 個月（分 3 級）", "rate_pct": 2.35, "rate_type": "fixed", "min_amount_twd": null, "max_amount_twd": null, "tier_condition": "依客戶身分/金額分級：2.35% / 2.05% / 1.85%（細表待爬）" }
+        {
+          "term_months": 12,
+          "term_label": "12 個月（分 3 級）",
+          "rate_pct": 2.5,
+          "rate_type": "fixed",
+          "min_amount_twd": null,
+          "max_amount_twd": null,
+          "tier_condition": "依客戶身分/金額分級：2.50% / 2.20% / 2.00%（細表待爬）"
+        },
+        {
+          "term_months": 3,
+          "term_label": "3 個月（分 3 級）",
+          "rate_pct": 2.35,
+          "rate_type": "fixed",
+          "min_amount_twd": null,
+          "max_amount_twd": null,
+          "tier_condition": "依客戶身分/金額分級：2.35% / 2.05% / 1.85%（細表待爬）"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "依客戶身分與金額適用三級距利率" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": "2026-12-01", "new_fund_note": "限新錢" },
-      "limits": { "min_amount_twd": null, "max_per_cert_twd": null, "max_per_person_twd": null, "max_certs": null, "total_quota_twd": 100000000000, "quota_note": "總額高達 1,000 億元" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "依客戶身分與金額適用三級距利率"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": "2026-12-01",
+        "new_fund_note": "限新錢"
+      },
+      "limits": {
+        "min_amount_twd": null,
+        "max_per_cert_twd": null,
+        "max_per_person_twd": null,
+        "max_certs": null,
+        "total_quota_twd": 100000000000,
+        "quota_note": "總額高達 1,000 億元"
+      },
       "interest_payout": "maturity",
       "compound_at_maturity": false,
-      "channels": ["臨櫃", "網銀", "App"],
+      "channels": [
+        "臨櫃",
+        "網銀",
+        "App"
+      ],
       "start_date": "2026-12-01",
       "end_date": "2027-02-26",
       "cutoff_time": null,
@@ -430,17 +932,70 @@
       "headline_rate_pct": 2.35,
       "headline_term_months": 12,
       "rate_tiers": [
-        { "term_months": 12, "term_label": "12 個月（1,000 萬起）", "rate_pct": 2.35, "rate_type": "fixed", "min_amount_twd": 10000000, "max_amount_twd": 50000000, "tier_condition": "11/23 起新資金，單筆 1,000 萬+" },
-        { "term_months": 12, "term_label": "12 個月（100 萬起）", "rate_pct": 2.15, "rate_type": "fixed", "min_amount_twd": 1000000, "max_amount_twd": 9999999, "tier_condition": "11/23 起新資金，單筆 100 萬+" },
-        { "term_months": 6, "term_label": "6 個月（1,000 萬起）", "rate_pct": 2.20, "rate_type": "fixed", "min_amount_twd": 10000000, "max_amount_twd": 50000000, "tier_condition": "11/23 起新資金，單筆 1,000 萬+" },
-        { "term_months": 6, "term_label": "6 個月（100 萬起）", "rate_pct": 2.05, "rate_type": "fixed", "min_amount_twd": 1000000, "max_amount_twd": 9999999, "tier_condition": "11/23 起新資金，單筆 100 萬+" }
+        {
+          "term_months": 12,
+          "term_label": "12 個月（1,000 萬起）",
+          "rate_pct": 2.35,
+          "rate_type": "fixed",
+          "min_amount_twd": 10000000,
+          "max_amount_twd": 50000000,
+          "tier_condition": "11/23 起新資金，單筆 1,000 萬+"
+        },
+        {
+          "term_months": 12,
+          "term_label": "12 個月（100 萬起）",
+          "rate_pct": 2.15,
+          "rate_type": "fixed",
+          "min_amount_twd": 1000000,
+          "max_amount_twd": 9999999,
+          "tier_condition": "11/23 起新資金，單筆 100 萬+"
+        },
+        {
+          "term_months": 6,
+          "term_label": "6 個月（1,000 萬起）",
+          "rate_pct": 2.2,
+          "rate_type": "fixed",
+          "min_amount_twd": 10000000,
+          "max_amount_twd": 50000000,
+          "tier_condition": "11/23 起新資金，單筆 1,000 萬+"
+        },
+        {
+          "term_months": 6,
+          "term_label": "6 個月（100 萬起）",
+          "rate_pct": 2.05,
+          "rate_type": "fixed",
+          "min_amount_twd": 1000000,
+          "max_amount_twd": 9999999,
+          "tier_condition": "11/23 起新資金，單筆 100 萬+"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "新舊戶皆可，限臨櫃承作" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": "2026-11-23", "new_fund_note": "11/23 起新資金" },
-      "limits": { "min_amount_twd": 1000000, "max_per_cert_twd": 50000000, "max_per_person_twd": 50000000, "max_certs": null, "total_quota_twd": 32000000000, "quota_note": "總額 320 億元；自然人上限 5,000 萬" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "新舊戶皆可，限臨櫃承作"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": "2026-11-23",
+        "new_fund_note": "11/23 起新資金"
+      },
+      "limits": {
+        "min_amount_twd": 1000000,
+        "max_per_cert_twd": 50000000,
+        "max_per_person_twd": 50000000,
+        "max_certs": null,
+        "total_quota_twd": 32000000000,
+        "quota_note": "總額 320 億元；自然人上限 5,000 萬"
+      },
       "interest_payout": "both",
       "compound_at_maturity": false,
-      "channels": ["臨櫃"],
+      "channels": [
+        "臨櫃"
+      ],
       "start_date": "2026-11-23",
       "end_date": "2026-12-31",
       "cutoff_time": null,
@@ -456,17 +1011,48 @@
       "bank_id": "esun",
       "name": "玉山銀行臨櫃優利＆網銀「台利多多」",
       "status": "active",
-      "headline_rate_pct": 2.30,
+      "headline_rate_pct": 2.3,
       "headline_term_months": 12,
       "rate_tiers": [
-        { "term_months": 12, "term_label": "3–12 個月固定", "rate_pct": 2.30, "rate_type": "fixed", "min_amount_twd": 500000, "max_amount_twd": 10000000, "tier_condition": "12/01 起新資金；網銀須先領序號" }
+        {
+          "term_months": 12,
+          "term_label": "3–12 個月固定",
+          "rate_pct": 2.3,
+          "rate_type": "fixed",
+          "min_amount_twd": 500000,
+          "max_amount_twd": 10000000,
+          "tier_condition": "12/01 起新資金；網銀須先領序號"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "不限新舊戶；網銀須先領券（領券多至 12/30）" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": "2026-12-01", "new_fund_note": "12/01 起新資金" },
-      "limits": { "min_amount_twd": 500000, "max_per_cert_twd": 10000000, "max_per_person_twd": 10000000, "max_certs": null, "total_quota_twd": 3000000000, "quota_note": "網銀月限 1,000 萬／全行歸戶額度 30 億" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "不限新舊戶；網銀須先領券（領券多至 12/30）"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": "2026-12-01",
+        "new_fund_note": "12/01 起新資金"
+      },
+      "limits": {
+        "min_amount_twd": 500000,
+        "max_per_cert_twd": 10000000,
+        "max_per_person_twd": 10000000,
+        "max_certs": null,
+        "total_quota_twd": 3000000000,
+        "quota_note": "網銀月限 1,000 萬／全行歸戶額度 30 億"
+      },
       "interest_payout": "maturity",
       "compound_at_maturity": false,
-      "channels": ["臨櫃", "網銀", "App"],
+      "channels": [
+        "臨櫃",
+        "網銀",
+        "App"
+      ],
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "cutoff_time": null,
@@ -482,17 +1068,46 @@
       "bank_id": "ubot",
       "name": "聯邦 New New Bank 台幣優利定存 13 個月",
       "status": "active",
-      "headline_rate_pct": 2.30,
+      "headline_rate_pct": 2.3,
       "headline_term_months": 13,
       "rate_tiers": [
-        { "term_months": 13, "term_label": "13 個月定儲", "rate_pct": 2.30, "rate_type": "fixed", "min_amount_twd": 5000, "max_amount_twd": 1500000, "tier_condition": "11/19 15:30 基準日新資金，僅限按月領息" }
+        {
+          "term_months": 13,
+          "term_label": "13 個月定儲",
+          "rate_pct": 2.3,
+          "rate_type": "fixed",
+          "min_amount_twd": 5000,
+          "max_amount_twd": 1500000,
+          "tier_condition": "11/19 15:30 基準日新資金，僅限按月領息"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": true, "summary": "不限新舊戶，限 New New Bank App" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": "2026-11-19", "new_fund_note": "11/19 15:30 基準日新資金" },
-      "limits": { "min_amount_twd": 5000, "max_per_cert_twd": 1500000, "max_per_person_twd": 1500000, "max_certs": null, "total_quota_twd": 15000000000, "quota_note": "總額 150 億元；每人上限 150 萬" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": true,
+        "summary": "不限新舊戶，限 New New Bank App"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": "2026-11-19",
+        "new_fund_note": "11/19 15:30 基準日新資金"
+      },
+      "limits": {
+        "min_amount_twd": 5000,
+        "max_per_cert_twd": 1500000,
+        "max_per_person_twd": 1500000,
+        "max_certs": null,
+        "total_quota_twd": 15000000000,
+        "quota_note": "總額 150 億元；每人上限 150 萬"
+      },
       "interest_payout": "monthly",
       "compound_at_maturity": false,
-      "channels": ["App"],
+      "channels": [
+        "App"
+      ],
       "start_date": "2026-11-20",
       "end_date": "2027-06-30",
       "cutoff_time": "16:00",
@@ -508,17 +1123,46 @@
       "bank_id": "feib",
       "name": "遠東商銀 Bankee 12 個月高利定存",
       "status": "active",
-      "headline_rate_pct": 2.30,
+      "headline_rate_pct": 2.3,
       "headline_term_months": 12,
       "rate_tiers": [
-        { "term_months": 12, "term_label": "12 個月", "rate_pct": 2.30, "rate_type": "fixed", "min_amount_twd": 10000, "max_amount_twd": 3000000, "tier_condition": "系統自動核算新資金，不限筆數、按月付息" }
+        {
+          "term_months": 12,
+          "term_label": "12 個月",
+          "rate_pct": 2.3,
+          "rate_type": "fixed",
+          "min_amount_twd": 10000,
+          "max_amount_twd": 3000000,
+          "tier_condition": "系統自動核算新資金，不限筆數、按月付息"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": true, "summary": "不限新舊戶，限 Bankee App（可多筆無總筆數限）" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": null, "new_fund_note": "系統即時核算新資金" },
-      "limits": { "min_amount_twd": 10000, "max_per_cert_twd": 3000000, "max_per_person_twd": null, "max_certs": null, "total_quota_twd": 1000000000, "quota_note": "總額 10 億元；不限筆數" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": true,
+        "summary": "不限新舊戶，限 Bankee App（可多筆無總筆數限）"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": null,
+        "new_fund_note": "系統即時核算新資金"
+      },
+      "limits": {
+        "min_amount_twd": 10000,
+        "max_per_cert_twd": 3000000,
+        "max_per_person_twd": null,
+        "max_certs": null,
+        "total_quota_twd": 1000000000,
+        "quota_note": "總額 10 億元；不限筆數"
+      },
       "interest_payout": "monthly",
       "compound_at_maturity": false,
-      "channels": ["App"],
+      "channels": [
+        "App"
+      ],
       "start_date": "2026-12-17",
       "end_date": "2027-03-31",
       "cutoff_time": null,
@@ -534,17 +1178,49 @@
       "bank_id": "feib",
       "name": "遠東商銀「新優利」12 個月定存",
       "status": "active",
-      "headline_rate_pct": 2.10,
+      "headline_rate_pct": 2.1,
       "headline_term_months": 12,
       "rate_tiers": [
-        { "term_months": 12, "term_label": "12 個月", "rate_pct": 2.10, "rate_type": "fixed", "min_amount_twd": 50000, "max_amount_twd": null, "tier_condition": "自然人無上限，按月付息" }
+        {
+          "term_months": 12,
+          "term_label": "12 個月",
+          "rate_pct": 2.1,
+          "rate_type": "fixed",
+          "min_amount_twd": 50000,
+          "max_amount_twd": null,
+          "tier_condition": "自然人無上限，按月付息"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "自然人無承作上限，全通路皆可" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": "2026-12-01", "new_fund_note": "新資金" },
-      "limits": { "min_amount_twd": 50000, "max_per_cert_twd": null, "max_per_person_twd": null, "max_certs": null, "total_quota_twd": null, "quota_note": "自然人無上限" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "自然人無承作上限，全通路皆可"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": "2026-12-01",
+        "new_fund_note": "新資金"
+      },
+      "limits": {
+        "min_amount_twd": 50000,
+        "max_per_cert_twd": null,
+        "max_per_person_twd": null,
+        "max_certs": null,
+        "total_quota_twd": null,
+        "quota_note": "自然人無上限"
+      },
       "interest_payout": "monthly",
       "compound_at_maturity": false,
-      "channels": ["臨櫃", "網銀", "App", "電話客服"],
+      "channels": [
+        "臨櫃",
+        "網銀",
+        "App",
+        "電話客服"
+      ],
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "cutoff_time": null,
@@ -560,18 +1236,57 @@
       "bank_id": "yuanta",
       "name": "元大銀行優利定存（既有資金版）",
       "status": "active",
-      "headline_rate_pct": 2.20,
+      "headline_rate_pct": 2.2,
       "headline_term_months": 12,
       "rate_tiers": [
-        { "term_months": 12, "term_label": "12 個月（既有資金）", "rate_pct": 2.20, "rate_type": "fixed", "min_amount_twd": null, "max_amount_twd": null, "tier_condition": "一般個人/法人既有資金，個人月領" },
-        { "term_months": 6, "term_label": "6 個月（既有資金）", "rate_pct": 2.10, "rate_type": "fixed", "min_amount_twd": null, "max_amount_twd": null, "tier_condition": "一般個人/法人既有資金，個人月領" }
+        {
+          "term_months": 12,
+          "term_label": "12 個月（既有資金）",
+          "rate_pct": 2.2,
+          "rate_type": "fixed",
+          "min_amount_twd": null,
+          "max_amount_twd": null,
+          "tier_condition": "一般個人/法人既有資金，個人月領"
+        },
+        {
+          "term_months": 6,
+          "term_label": "6 個月（既有資金）",
+          "rate_pct": 2.1,
+          "rate_type": "fixed",
+          "min_amount_twd": null,
+          "max_amount_twd": null,
+          "tier_condition": "一般個人/法人既有資金，個人月領"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "免新資金！一般個人戶按月領息" },
-      "funding": { "new_fund_required": false, "new_fund_base_date": null, "new_fund_note": "既有資金即可承作" },
-      "limits": { "min_amount_twd": null, "max_per_cert_twd": null, "max_per_person_twd": null, "max_certs": null, "total_quota_twd": null, "quota_note": "起存細表待實地爬取確認" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "免新資金！一般個人戶按月領息"
+      },
+      "funding": {
+        "new_fund_required": false,
+        "new_fund_base_date": null,
+        "new_fund_note": "既有資金即可承作"
+      },
+      "limits": {
+        "min_amount_twd": null,
+        "max_per_cert_twd": null,
+        "max_per_person_twd": null,
+        "max_certs": null,
+        "total_quota_twd": null,
+        "quota_note": "起存細表待實地爬取確認"
+      },
       "interest_payout": "monthly",
       "compound_at_maturity": false,
-      "channels": ["網銀", "App", "臨櫃"],
+      "channels": [
+        "網銀",
+        "App",
+        "臨櫃"
+      ],
       "start_date": "2026-11-01",
       "end_date": "2027-03-31",
       "cutoff_time": null,
@@ -587,18 +1302,57 @@
       "bank_id": "yuanta",
       "name": "元大銀行優利定存（新資金版）",
       "status": "active",
-      "headline_rate_pct": 2.30,
+      "headline_rate_pct": 2.3,
       "headline_term_months": 12,
       "rate_tiers": [
-        { "term_months": 12, "term_label": "12 個月（新資金）", "rate_pct": 2.30, "rate_type": "fixed", "min_amount_twd": 1000000, "max_amount_twd": null, "tier_condition": "10/30 基準日新資金，單筆 100 萬起" },
-        { "term_months": 6, "term_label": "6 個月（新資金）", "rate_pct": 2.20, "rate_type": "fixed", "min_amount_twd": 1000000, "max_amount_twd": null, "tier_condition": "10/30 基準日新資金，單筆 100 萬起" }
+        {
+          "term_months": 12,
+          "term_label": "12 個月（新資金）",
+          "rate_pct": 2.3,
+          "rate_type": "fixed",
+          "min_amount_twd": 1000000,
+          "max_amount_twd": null,
+          "tier_condition": "10/30 基準日新資金，單筆 100 萬起"
+        },
+        {
+          "term_months": 6,
+          "term_label": "6 個月（新資金）",
+          "rate_pct": 2.2,
+          "rate_type": "fixed",
+          "min_amount_twd": 1000000,
+          "max_amount_twd": null,
+          "tier_condition": "10/30 基準日新資金，單筆 100 萬起"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "一般個人/法人皆可，個人戶每月領息" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": "2026-10-30", "new_fund_note": "10/30 基準日新資金" },
-      "limits": { "min_amount_twd": 1000000, "max_per_cert_twd": null, "max_per_person_twd": null, "max_certs": null, "total_quota_twd": null, "quota_note": "單筆 100 萬起" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "一般個人/法人皆可，個人戶每月領息"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": "2026-10-30",
+        "new_fund_note": "10/30 基準日新資金"
+      },
+      "limits": {
+        "min_amount_twd": 1000000,
+        "max_per_cert_twd": null,
+        "max_per_person_twd": null,
+        "max_certs": null,
+        "total_quota_twd": null,
+        "quota_note": "單筆 100 萬起"
+      },
       "interest_payout": "monthly",
       "compound_at_maturity": false,
-      "channels": ["網銀", "App", "臨櫃"],
+      "channels": [
+        "網銀",
+        "App",
+        "臨櫃"
+      ],
       "start_date": "2026-11-01",
       "end_date": "2027-03-31",
       "cutoff_time": null,
@@ -617,15 +1371,53 @@
       "headline_rate_pct": 2.85,
       "headline_term_months": 3,
       "rate_tiers": [
-        { "term_months": 3, "term_label": "3 個月", "rate_pct": 2.85, "rate_type": "fixed", "min_amount_twd": 500000, "max_amount_twd": 5000000, "tier_condition": "限理專管理個人戶，10/30 新資金" },
-        { "term_months": 2, "term_label": "2 個月", "rate_pct": 2.55, "rate_type": "fixed", "min_amount_twd": 500000, "max_amount_twd": 5000000, "tier_condition": "限理專管理個人戶，10/30 新資金" }
+        {
+          "term_months": 3,
+          "term_label": "3 個月",
+          "rate_pct": 2.85,
+          "rate_type": "fixed",
+          "min_amount_twd": 500000,
+          "max_amount_twd": 5000000,
+          "tier_condition": "限理專管理個人戶，10/30 新資金"
+        },
+        {
+          "term_months": 2,
+          "term_label": "2 個月",
+          "rate_pct": 2.55,
+          "rate_type": "fixed",
+          "min_amount_twd": 500000,
+          "max_amount_twd": 5000000,
+          "tier_condition": "限理專管理個人戶，10/30 新資金"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": "理專管理戶", "invite_only": true, "age_min": null, "digital_account_only": false, "summary": "限理專管理之個人戶" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": "2026-10-30", "new_fund_note": "10/30 基準日新資金" },
-      "limits": { "min_amount_twd": 500000, "max_per_cert_twd": 5000000, "max_per_person_twd": 5000000, "max_certs": null, "total_quota_twd": null, "quota_note": "50 萬起，上限 500 萬" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": "理專管理戶",
+        "invite_only": true,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "限理專管理之個人戶"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": "2026-10-30",
+        "new_fund_note": "10/30 基準日新資金"
+      },
+      "limits": {
+        "min_amount_twd": 500000,
+        "max_per_cert_twd": 5000000,
+        "max_per_person_twd": 5000000,
+        "max_certs": null,
+        "total_quota_twd": null,
+        "quota_note": "50 萬起，上限 500 萬"
+      },
       "interest_payout": "monthly",
       "compound_at_maturity": false,
-      "channels": ["理專", "臨櫃"],
+      "channels": [
+        "理專",
+        "臨櫃"
+      ],
       "start_date": "2026-11-01",
       "end_date": "2027-03-31",
       "cutoff_time": null,
@@ -641,18 +1433,56 @@
       "bank_id": "kgi",
       "name": "凱基銀行「年終錢進好利」",
       "status": "active",
-      "headline_rate_pct": 2.60,
+      "headline_rate_pct": 2.6,
       "headline_term_months": 3,
       "rate_tiers": [
-        { "term_months": 3, "term_label": "3 個月（300 萬起）", "rate_pct": 2.60, "rate_type": "fixed", "min_amount_twd": 3000000, "max_amount_twd": 30000000, "tier_condition": "往來總資產較前月底淨增新資金" },
-        { "term_months": 3, "term_label": "3 個月（100 萬起）", "rate_pct": 2.00, "rate_type": "fixed", "min_amount_twd": 1000000, "max_amount_twd": 30000000, "tier_condition": "往來總資產較前月底淨增新資金" }
+        {
+          "term_months": 3,
+          "term_label": "3 個月（300 萬起）",
+          "rate_pct": 2.6,
+          "rate_type": "fixed",
+          "min_amount_twd": 3000000,
+          "max_amount_twd": 30000000,
+          "tier_condition": "往來總資產較前月底淨增新資金"
+        },
+        {
+          "term_months": 3,
+          "term_label": "3 個月（100 萬起）",
+          "rate_pct": 2.0,
+          "rate_type": "fixed",
+          "min_amount_twd": 1000000,
+          "max_amount_twd": 30000000,
+          "tier_condition": "往來總資產較前月底淨增新資金"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "不限新舊戶，限臨櫃或電話客服承作" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": null, "new_fund_note": "往來總資產較前月底淨增之新資金" },
-      "limits": { "min_amount_twd": 1000000, "max_per_cert_twd": 30000000, "max_per_person_twd": 30000000, "max_certs": null, "total_quota_twd": null, "quota_note": "歸戶上限 3,000 萬" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "不限新舊戶，限臨櫃或電話客服承作"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": null,
+        "new_fund_note": "往來總資產較前月底淨增之新資金"
+      },
+      "limits": {
+        "min_amount_twd": 1000000,
+        "max_per_cert_twd": 30000000,
+        "max_per_person_twd": 30000000,
+        "max_certs": null,
+        "total_quota_twd": null,
+        "quota_note": "歸戶上限 3,000 萬"
+      },
       "interest_payout": "unknown",
       "compound_at_maturity": false,
-      "channels": ["臨櫃", "電話客服"],
+      "channels": [
+        "臨櫃",
+        "電話客服"
+      ],
       "start_date": "2026-12-01",
       "end_date": "2027-01-31",
       "cutoff_time": null,
@@ -668,17 +1498,46 @@
       "bank_id": "taishin",
       "name": "台新 Richart 最高 2.2% 新臺幣優利定存 II",
       "status": "active",
-      "headline_rate_pct": 2.20,
+      "headline_rate_pct": 2.2,
       "headline_term_months": 6,
       "rate_tiers": [
-        { "term_months": 6, "term_label": "6 個月", "rate_pct": 2.20, "rate_type": "fixed", "min_amount_twd": 10000, "max_amount_twd": 2000000, "tier_condition": "07/31 基準日新資金，可多筆承作、每月付息" }
+        {
+          "term_months": 6,
+          "term_label": "6 個月",
+          "rate_pct": 2.2,
+          "rate_type": "fixed",
+          "min_amount_twd": 10000,
+          "max_amount_twd": 2000000,
+          "tier_condition": "07/31 基準日新資金，可多筆承作、每月付息"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": true, "summary": "不限新舊戶，限 Richart App 09:00–22:00 承作" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": "2026-07-31", "new_fund_note": "07/31 基準日新資金" },
-      "limits": { "min_amount_twd": 10000, "max_per_cert_twd": 2000000, "max_per_person_twd": null, "max_certs": null, "total_quota_twd": null, "quota_note": "單筆 1 萬–200 萬，可多筆承作" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": true,
+        "summary": "不限新舊戶，限 Richart App 09:00–22:00 承作"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": "2026-07-31",
+        "new_fund_note": "07/31 基準日新資金"
+      },
+      "limits": {
+        "min_amount_twd": 10000,
+        "max_per_cert_twd": 2000000,
+        "max_per_person_twd": null,
+        "max_certs": null,
+        "total_quota_twd": null,
+        "quota_note": "單筆 1 萬–200 萬，可多筆承作"
+      },
       "interest_payout": "monthly",
       "compound_at_maturity": false,
-      "channels": ["App"],
+      "channels": [
+        "App"
+      ],
       "start_date": "2026-08-04",
       "end_date": "2027-03-31",
       "cutoff_time": "22:00",
@@ -694,17 +1553,47 @@
       "bank_id": "taishin",
       "name": "台新銀行「金好利 2」階梯式定存",
       "status": "active",
-      "headline_rate_pct": 2.00,
+      "headline_rate_pct": 2.0,
       "headline_term_months": 12,
       "rate_tiers": [
-        { "term_months": 12, "term_label": "12 個月階梯（均約 2.00%）", "rate_pct": 2.00, "rate_type": "stepped", "min_amount_twd": 100000, "max_amount_twd": 2999900, "tier_condition": "前 3 個月 2.30%、後 9 個月 1.90%（臨櫃上限 299.99 萬、網銀 200 萬）" }
+        {
+          "term_months": 12,
+          "term_label": "12 個月階梯（均約 2.00%）",
+          "rate_pct": 2.0,
+          "rate_type": "stepped",
+          "min_amount_twd": 100000,
+          "max_amount_twd": 2999900,
+          "tier_condition": "前 3 個月 2.30%、後 9 個月 1.90%（臨櫃上限 299.99 萬、網銀 200 萬）"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "不限新舊戶，無 AUM 門檻" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": "2026-07-31", "new_fund_note": "07/31 基準日新資金" },
-      "limits": { "min_amount_twd": 100000, "max_per_cert_twd": 2999900, "max_per_person_twd": 2999900, "max_certs": null, "total_quota_twd": null, "quota_note": "臨櫃上限 299.99 萬 / 網銀 200 萬" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "不限新舊戶，無 AUM 門檻"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": "2026-07-31",
+        "new_fund_note": "07/31 基準日新資金"
+      },
+      "limits": {
+        "min_amount_twd": 100000,
+        "max_per_cert_twd": 2999900,
+        "max_per_person_twd": 2999900,
+        "max_certs": null,
+        "total_quota_twd": null,
+        "quota_note": "臨櫃上限 299.99 萬 / 網銀 200 萬"
+      },
       "interest_payout": "monthly",
       "compound_at_maturity": false,
-      "channels": ["臨櫃", "網銀"],
+      "channels": [
+        "臨櫃",
+        "網銀"
+      ],
       "start_date": "2026-08-17",
       "end_date": "2027-03-31",
       "cutoff_time": null,
@@ -723,14 +1612,44 @@
       "headline_rate_pct": 2.35,
       "headline_term_months": 12,
       "rate_tiers": [
-        { "term_months": 12, "term_label": "12 個月", "rate_pct": 2.35, "rate_type": "fixed", "min_amount_twd": null, "max_amount_twd": null, "tier_condition": "限 iSunny 數位帳戶線上新資金（起存上限詳 DM）" }
+        {
+          "term_months": 12,
+          "term_label": "12 個月",
+          "rate_pct": 2.35,
+          "rate_type": "fixed",
+          "min_amount_twd": null,
+          "max_amount_twd": null,
+          "tier_condition": "限 iSunny 數位帳戶線上新資金（起存上限詳 DM）"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": true, "summary": "限陽信 iSunny 數位帳戶線上承作" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": null, "new_fund_note": "線上新資金" },
-      "limits": { "min_amount_twd": null, "max_per_cert_twd": null, "max_per_person_twd": null, "max_certs": null, "total_quota_twd": null, "quota_note": "起存與上限詳官網 DM（待補爬）" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": true,
+        "summary": "限陽信 iSunny 數位帳戶線上承作"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": null,
+        "new_fund_note": "線上新資金"
+      },
+      "limits": {
+        "min_amount_twd": null,
+        "max_per_cert_twd": null,
+        "max_per_person_twd": null,
+        "max_certs": null,
+        "total_quota_twd": null,
+        "quota_note": "起存與上限詳官網 DM（待補爬）"
+      },
       "interest_payout": "unknown",
       "compound_at_maturity": false,
-      "channels": ["App", "網銀"],
+      "channels": [
+        "App",
+        "網銀"
+      ],
       "start_date": "2026-12-15",
       "end_date": "2027-03-31",
       "cutoff_time": null,
@@ -746,17 +1665,46 @@
       "bank_id": "scsb",
       "name": "上海商銀「樂齡安穩存」",
       "status": "active",
-      "headline_rate_pct": 2.20,
+      "headline_rate_pct": 2.2,
       "headline_term_months": 6,
       "rate_tiers": [
-        { "term_months": 6, "term_label": "6 個月", "rate_pct": 2.20, "rate_type": "fixed", "min_amount_twd": 200000, "max_amount_twd": 20000000, "tier_condition": "限 55 歲+ 個人及直系血親，新資金" }
+        {
+          "term_months": 6,
+          "term_label": "6 個月",
+          "rate_pct": 2.2,
+          "rate_type": "fixed",
+          "min_amount_twd": 200000,
+          "max_amount_twd": 20000000,
+          "tier_condition": "限 55 歲+ 個人及直系血親，新資金"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": "55歲+樂齡專屬", "invite_only": false, "age_min": 55, "digital_account_only": false, "summary": "限年滿 55 歲個人及其直系血親" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": null, "new_fund_note": "限新資金" },
-      "limits": { "min_amount_twd": 200000, "max_per_cert_twd": 20000000, "max_per_person_twd": 20000000, "max_certs": null, "total_quota_twd": null, "quota_note": "單筆 20 萬起、每戶上限 2,000 萬" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": "55歲+樂齡專屬",
+        "invite_only": false,
+        "age_min": 55,
+        "digital_account_only": false,
+        "summary": "限年滿 55 歲個人及其直系血親"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": null,
+        "new_fund_note": "限新資金"
+      },
+      "limits": {
+        "min_amount_twd": 200000,
+        "max_per_cert_twd": 20000000,
+        "max_per_person_twd": 20000000,
+        "max_certs": null,
+        "total_quota_twd": null,
+        "quota_note": "單筆 20 萬起、每戶上限 2,000 萬"
+      },
       "interest_payout": "unknown",
       "compound_at_maturity": false,
-      "channels": ["臨櫃"],
+      "channels": [
+        "臨櫃"
+      ],
       "start_date": "2026-08-17",
       "end_date": "2026-12-31",
       "cutoff_time": null,
@@ -772,18 +1720,55 @@
       "bank_id": "fubon",
       "name": "台北富邦「新臺幣便利定存專案」",
       "status": "active",
-      "headline_rate_pct": 2.20,
+      "headline_rate_pct": 2.2,
       "headline_term_months": 12,
       "rate_tiers": [
-        { "term_months": 12, "term_label": "12 個月（理財/薪轉 3,000 萬+）", "rate_pct": 2.20, "rate_type": "fixed", "min_amount_twd": 30000000, "max_amount_twd": null, "tier_condition": "11/20 起他行新資金、理財/薪轉戶" },
-        { "term_months": 12, "term_label": "12 個月（一般 100 萬起）", "rate_pct": 2.05, "rate_type": "fixed", "min_amount_twd": 1000000, "max_amount_twd": null, "tier_condition": "11/20 起他行新資金（另有 30 萬級距待爬）" }
+        {
+          "term_months": 12,
+          "term_label": "12 個月（理財/薪轉 3,000 萬+）",
+          "rate_pct": 2.2,
+          "rate_type": "fixed",
+          "min_amount_twd": 30000000,
+          "max_amount_twd": null,
+          "tier_condition": "11/20 起他行新資金、理財/薪轉戶"
+        },
+        {
+          "term_months": 12,
+          "term_label": "12 個月（一般 100 萬起）",
+          "rate_pct": 2.05,
+          "rate_type": "fixed",
+          "min_amount_twd": 1000000,
+          "max_amount_twd": null,
+          "tier_condition": "11/20 起他行新資金（另有 30 萬級距待爬）"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "不含數位帳戶，限臨櫃承作" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": "2026-11-20", "new_fund_note": "11/20 起他行新資金" },
-      "limits": { "min_amount_twd": 1000000, "max_per_cert_twd": null, "max_per_person_twd": null, "max_certs": null, "total_quota_twd": null, "quota_note": "不含數位帳戶" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "不含數位帳戶，限臨櫃承作"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": "2026-11-20",
+        "new_fund_note": "11/20 起他行新資金"
+      },
+      "limits": {
+        "min_amount_twd": 1000000,
+        "max_per_cert_twd": null,
+        "max_per_person_twd": null,
+        "max_certs": null,
+        "total_quota_twd": null,
+        "quota_note": "不含數位帳戶"
+      },
       "interest_payout": "unknown",
       "compound_at_maturity": false,
-      "channels": ["臨櫃"],
+      "channels": [
+        "臨櫃"
+      ],
       "start_date": "2026-12-09",
       "end_date": "2026-12-31",
       "cutoff_time": null,
@@ -799,17 +1784,46 @@
       "bank_id": "bok",
       "name": "高雄銀行「雄心聚利」12 個月",
       "status": "active",
-      "headline_rate_pct": 2.00,
+      "headline_rate_pct": 2.0,
       "headline_term_months": 12,
       "rate_tiers": [
-        { "term_months": 12, "term_label": "12 個月", "rate_pct": 2.00, "rate_type": "fixed", "min_amount_twd": 500000, "max_amount_twd": 300000000, "tier_condition": "10/31 基準日新資金，按月領息" }
+        {
+          "term_months": 12,
+          "term_label": "12 個月",
+          "rate_pct": 2.0,
+          "rate_type": "fixed",
+          "min_amount_twd": 500000,
+          "max_amount_twd": 300000000,
+          "tier_condition": "10/31 基準日新資金，按月領息"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "不限新舊戶，每人上限 3 億，限臨櫃" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": "2026-10-31", "new_fund_note": "10/31 基準日新資金" },
-      "limits": { "min_amount_twd": 500000, "max_per_cert_twd": 300000000, "max_per_person_twd": 300000000, "max_certs": null, "total_quota_twd": null, "quota_note": "50 萬起，每人上限 3 億" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "不限新舊戶，每人上限 3 億，限臨櫃"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": "2026-10-31",
+        "new_fund_note": "10/31 基準日新資金"
+      },
+      "limits": {
+        "min_amount_twd": 500000,
+        "max_per_cert_twd": 300000000,
+        "max_per_person_twd": 300000000,
+        "max_certs": null,
+        "total_quota_twd": null,
+        "quota_note": "50 萬起，每人上限 3 億"
+      },
       "interest_payout": "monthly",
       "compound_at_maturity": false,
-      "channels": ["臨櫃"],
+      "channels": [
+        "臨櫃"
+      ],
       "start_date": "2026-11-16",
       "end_date": "2027-02-28",
       "cutoff_time": null,
@@ -828,15 +1842,52 @@
       "headline_rate_pct": 1.85,
       "headline_term_months": 6,
       "rate_tiers": [
-        { "term_months": 6, "term_label": "6 個月", "rate_pct": 1.85, "rate_type": "fixed", "min_amount_twd": 1000000, "max_amount_twd": 300000000, "tier_condition": "9/30 基準日新資金，按月領息" },
-        { "term_months": 3, "term_label": "3 個月", "rate_pct": 1.60, "rate_type": "fixed", "min_amount_twd": 1000000, "max_amount_twd": 300000000, "tier_condition": "9/30 基準日新資金，按月領息" }
+        {
+          "term_months": 6,
+          "term_label": "6 個月",
+          "rate_pct": 1.85,
+          "rate_type": "fixed",
+          "min_amount_twd": 1000000,
+          "max_amount_twd": 300000000,
+          "tier_condition": "9/30 基準日新資金，按月領息"
+        },
+        {
+          "term_months": 3,
+          "term_label": "3 個月",
+          "rate_pct": 1.6,
+          "rate_type": "fixed",
+          "min_amount_twd": 1000000,
+          "max_amount_twd": 300000000,
+          "tier_condition": "9/30 基準日新資金，按月領息"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "不限新舊戶，限臨櫃" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": "2026-09-30", "new_fund_note": "09/30 基準日新資金" },
-      "limits": { "min_amount_twd": 1000000, "max_per_cert_twd": 300000000, "max_per_person_twd": 300000000, "max_certs": null, "total_quota_twd": null, "quota_note": "100 萬起，上限 3 億" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "不限新舊戶，限臨櫃"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": "2026-09-30",
+        "new_fund_note": "09/30 基準日新資金"
+      },
+      "limits": {
+        "min_amount_twd": 1000000,
+        "max_per_cert_twd": 300000000,
+        "max_per_person_twd": 300000000,
+        "max_certs": null,
+        "total_quota_twd": null,
+        "quota_note": "100 萬起，上限 3 億"
+      },
       "interest_payout": "monthly",
       "compound_at_maturity": false,
-      "channels": ["臨櫃"],
+      "channels": [
+        "臨櫃"
+      ],
       "start_date": "2026-10-01",
       "end_date": "2027-03-31",
       "cutoff_time": null,
@@ -852,17 +1903,46 @@
       "bank_id": "hwatai",
       "name": "華泰銀行 6 個月優利定存",
       "status": "active",
-      "headline_rate_pct": 2.00,
+      "headline_rate_pct": 2.0,
       "headline_term_months": 6,
       "rate_tiers": [
-        { "term_months": 6, "term_label": "6 個月", "rate_pct": 2.00, "rate_type": "fixed", "min_amount_twd": null, "max_amount_twd": null, "tier_condition": "自然人及法人新資金" }
+        {
+          "term_months": 6,
+          "term_label": "6 個月",
+          "rate_pct": 2.0,
+          "rate_type": "fixed",
+          "min_amount_twd": null,
+          "max_amount_twd": null,
+          "tier_condition": "自然人及法人新資金"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "自然人及法人新資金" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": "2026-12-01", "new_fund_note": "限新資金" },
-      "limits": { "min_amount_twd": null, "max_per_cert_twd": null, "max_per_person_twd": null, "max_certs": null, "total_quota_twd": null, "quota_note": "細則詳分行公告" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "自然人及法人新資金"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": "2026-12-01",
+        "new_fund_note": "限新資金"
+      },
+      "limits": {
+        "min_amount_twd": null,
+        "max_per_cert_twd": null,
+        "max_per_person_twd": null,
+        "max_certs": null,
+        "total_quota_twd": null,
+        "quota_note": "細則詳分行公告"
+      },
       "interest_payout": "unknown",
       "compound_at_maturity": false,
-      "channels": ["臨櫃"],
+      "channels": [
+        "臨櫃"
+      ],
       "start_date": "2026-12-01",
       "end_date": "2027-02-28",
       "cutoff_time": null,
@@ -878,17 +1958,46 @@
       "bank_id": "hwatai",
       "name": "華泰銀行 10 個月限量定存",
       "status": "active",
-      "headline_rate_pct": 1.80,
+      "headline_rate_pct": 1.8,
       "headline_term_months": 10,
       "rate_tiers": [
-        { "term_months": 10, "term_label": "10 個月", "rate_pct": 1.80, "rate_type": "fixed", "min_amount_twd": null, "max_amount_twd": 300000000, "tier_condition": "自然人新資金或續存" }
+        {
+          "term_months": 10,
+          "term_label": "10 個月",
+          "rate_pct": 1.8,
+          "rate_type": "fixed",
+          "min_amount_twd": null,
+          "max_amount_twd": 300000000,
+          "tier_condition": "自然人新資金或續存"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "自然人新資金或到期續存" },
-      "funding": { "new_fund_required": false, "new_fund_base_date": null, "new_fund_note": "新資金或續存皆可" },
-      "limits": { "min_amount_twd": null, "max_per_cert_twd": 300000000, "max_per_person_twd": 300000000, "max_certs": null, "total_quota_twd": 300000000, "quota_note": "總額暨每人上限 3 億元（額滿即止）" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "自然人新資金或到期續存"
+      },
+      "funding": {
+        "new_fund_required": false,
+        "new_fund_base_date": null,
+        "new_fund_note": "新資金或續存皆可"
+      },
+      "limits": {
+        "min_amount_twd": null,
+        "max_per_cert_twd": 300000000,
+        "max_per_person_twd": 300000000,
+        "max_certs": null,
+        "total_quota_twd": 300000000,
+        "quota_note": "總額暨每人上限 3 億元（額滿即止）"
+      },
       "interest_payout": "unknown",
       "compound_at_maturity": false,
-      "channels": ["臨櫃"],
+      "channels": [
+        "臨櫃"
+      ],
       "start_date": "2026-12-01",
       "end_date": null,
       "cutoff_time": null,
@@ -904,20 +2013,74 @@
       "bank_id": "chb",
       "name": "彰化銀行大額定期存款優惠加碼專案",
       "status": "active",
-      "headline_rate_pct": 1.80,
+      "headline_rate_pct": 1.8,
       "headline_term_months": 12,
       "rate_tiers": [
-        { "term_months": 12, "term_label": "12M（8,000 萬+）", "rate_pct": 1.80, "rate_type": "fixed", "min_amount_twd": 80000000, "max_amount_twd": null, "tier_condition": "新資金或到期 10 營業日續存" },
-        { "term_months": 12, "term_label": "12M（3,000 萬–8,000 萬）", "rate_pct": 1.78, "rate_type": "fixed", "min_amount_twd": 30000000, "max_amount_twd": 79999999, "tier_condition": "新資金或到期 10 營業日續存" },
-        { "term_months": 12, "term_label": "12M（300 萬–3,000 萬）", "rate_pct": 1.75, "rate_type": "fixed", "min_amount_twd": 3000000, "max_amount_twd": 29999999, "tier_condition": "解決大額牌告 0.925% 降息痛點" },
-        { "term_months": 6, "term_label": "6M（300 萬+ 分三級）", "rate_pct": 1.77, "rate_type": "fixed", "min_amount_twd": 3000000, "max_amount_twd": null, "tier_condition": "1.72%–1.77%（1M+ 為 1.65%–1.70%）" }
+        {
+          "term_months": 12,
+          "term_label": "12M（8,000 萬+）",
+          "rate_pct": 1.8,
+          "rate_type": "fixed",
+          "min_amount_twd": 80000000,
+          "max_amount_twd": null,
+          "tier_condition": "新資金或到期 10 營業日續存"
+        },
+        {
+          "term_months": 12,
+          "term_label": "12M（3,000 萬–8,000 萬）",
+          "rate_pct": 1.78,
+          "rate_type": "fixed",
+          "min_amount_twd": 30000000,
+          "max_amount_twd": 79999999,
+          "tier_condition": "新資金或到期 10 營業日續存"
+        },
+        {
+          "term_months": 12,
+          "term_label": "12M（300 萬–3,000 萬）",
+          "rate_pct": 1.75,
+          "rate_type": "fixed",
+          "min_amount_twd": 3000000,
+          "max_amount_twd": 29999999,
+          "tier_condition": "解決大額牌告 0.925% 降息痛點"
+        },
+        {
+          "term_months": 6,
+          "term_label": "6M（300 萬+ 分三級）",
+          "rate_pct": 1.77,
+          "rate_type": "fixed",
+          "min_amount_twd": 3000000,
+          "max_amount_twd": null,
+          "tier_condition": "1.72%–1.77%（1M+ 為 1.65%–1.70%）"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": "單筆 300 萬+ 大額", "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "單筆 300 萬起，不得自動轉期" },
-      "funding": { "new_fund_required": false, "new_fund_base_date": null, "new_fund_note": "新資金或到期 10 營業日內續存" },
-      "limits": { "min_amount_twd": 3000000, "max_per_cert_twd": null, "max_per_person_twd": null, "max_certs": null, "total_quota_twd": null, "quota_note": "12/04 利率表基準，待升息後更新確認" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": "單筆 300 萬+ 大額",
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "單筆 300 萬起，不得自動轉期"
+      },
+      "funding": {
+        "new_fund_required": false,
+        "new_fund_base_date": null,
+        "new_fund_note": "新資金或到期 10 營業日內續存"
+      },
+      "limits": {
+        "min_amount_twd": 3000000,
+        "max_per_cert_twd": null,
+        "max_per_person_twd": null,
+        "max_certs": null,
+        "total_quota_twd": null,
+        "quota_note": "12/04 利率表基準，待升息後更新確認"
+      },
       "interest_payout": "both",
       "compound_at_maturity": false,
-      "channels": ["臨櫃", "網銀"],
+      "channels": [
+        "臨櫃",
+        "網銀"
+      ],
       "start_date": "2026-07-13",
       "end_date": "2027-03-31",
       "cutoff_time": null,
@@ -936,14 +2099,43 @@
       "headline_rate_pct": 1.85,
       "headline_term_months": 12,
       "rate_tiers": [
-        { "term_months": 12, "term_label": "內部階梯利率（洽分行）", "rate_pct": 1.85, "rate_type": "stepped", "min_amount_twd": null, "max_amount_twd": null, "tier_condition": "12/01 起新資金，限臨櫃實體存單（實際加碼階梯洽分行）" }
+        {
+          "term_months": 12,
+          "term_label": "內部階梯利率（洽分行）",
+          "rate_pct": 1.85,
+          "rate_type": "stepped",
+          "min_amount_twd": null,
+          "max_amount_twd": null,
+          "tier_condition": "12/01 起新資金，限臨櫃實體存單（實際加碼階梯洽分行）"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "限臨櫃實體存單，不可質借或轉期" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": "2026-12-01", "new_fund_note": "12/01 起新資金" },
-      "limits": { "min_amount_twd": null, "max_per_cert_twd": null, "max_per_person_twd": null, "max_certs": null, "total_quota_twd": null, "quota_note": "限額，額滿提前截止" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "限臨櫃實體存單，不可質借或轉期"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": "2026-12-01",
+        "new_fund_note": "12/01 起新資金"
+      },
+      "limits": {
+        "min_amount_twd": null,
+        "max_per_cert_twd": null,
+        "max_per_person_twd": null,
+        "max_certs": null,
+        "total_quota_twd": null,
+        "quota_note": "限額，額滿提前截止"
+      },
       "interest_payout": "unknown",
       "compound_at_maturity": false,
-      "channels": ["臨櫃"],
+      "channels": [
+        "臨櫃"
+      ],
       "start_date": "2026-12-01",
       "end_date": "2027-01-31",
       "cutoff_time": null,
@@ -959,17 +2151,46 @@
       "bank_id": "cota",
       "name": "三信商銀大額 /「馬利全開」新資金專案",
       "status": "active",
-      "headline_rate_pct": 2.30,
+      "headline_rate_pct": 2.3,
       "headline_term_months": 12,
       "rate_tiers": [
-        { "term_months": 12, "term_label": "12 個月（報導最高 2.30%）", "rate_pct": 2.30, "rate_type": "fixed", "min_amount_twd": 1000000, "max_amount_twd": null, "tier_condition": "媒體報導 100 萬起 1Y 大額可達 2.30%；細則洽分行 DM" }
+        {
+          "term_months": 12,
+          "term_label": "12 個月（報導最高 2.30%）",
+          "rate_pct": 2.3,
+          "rate_type": "fixed",
+          "min_amount_twd": 1000000,
+          "max_amount_twd": null,
+          "tier_condition": "媒體報導 100 萬起 1Y 大額可達 2.30%；細則洽分行 DM"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "細則與現況須查官網 DM 或洽分行確認" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": null, "new_fund_note": "新資金" },
-      "limits": { "min_amount_twd": 1000000, "max_per_cert_twd": null, "max_per_person_twd": null, "max_certs": null, "total_quota_twd": null, "quota_note": "細則待 DM 確認" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "細則與現況須查官網 DM 或洽分行確認"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": null,
+        "new_fund_note": "新資金"
+      },
+      "limits": {
+        "min_amount_twd": 1000000,
+        "max_per_cert_twd": null,
+        "max_per_person_twd": null,
+        "max_certs": null,
+        "total_quota_twd": null,
+        "quota_note": "細則待 DM 確認"
+      },
       "interest_payout": "unknown",
       "compound_at_maturity": false,
-      "channels": ["臨櫃"],
+      "channels": [
+        "臨櫃"
+      ],
       "start_date": "2026-03-10",
       "end_date": null,
       "cutoff_time": null,
@@ -985,18 +2206,56 @@
       "bank_id": "hsbc",
       "name": "滙豐既有尊尚 / 卓越理財 3 個月優利",
       "status": "active",
-      "headline_rate_pct": 4.00,
+      "headline_rate_pct": 4.0,
       "headline_term_months": 3,
       "rate_tiers": [
-        { "term_months": 3, "term_label": "3 個月（既有尊尚 AUM ≥3,000 萬）", "rate_pct": 4.00, "rate_type": "fixed", "min_amount_twd": 1000000, "max_amount_twd": null, "tier_condition": "30 天新資金，AUM ≥3,000 萬" },
-        { "term_months": 3, "term_label": "3 個月（既有卓越 AUM ≥300 萬）", "rate_pct": 3.00, "rate_type": "fixed", "min_amount_twd": 1000000, "max_amount_twd": null, "tier_condition": "30 天新資金，AUM ≥300 萬" }
+        {
+          "term_months": 3,
+          "term_label": "3 個月（既有尊尚 AUM ≥3,000 萬）",
+          "rate_pct": 4.0,
+          "rate_type": "fixed",
+          "min_amount_twd": 1000000,
+          "max_amount_twd": null,
+          "tier_condition": "30 天新資金，AUM ≥3,000 萬"
+        },
+        {
+          "term_months": 3,
+          "term_label": "3 個月（既有卓越 AUM ≥300 萬）",
+          "rate_pct": 3.0,
+          "rate_type": "fixed",
+          "min_amount_twd": 1000000,
+          "max_amount_twd": null,
+          "tier_condition": "30 天新資金，AUM ≥300 萬"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": 3000000, "wealth_label": "卓越 AUM ≥300 萬 / 尊尚 ≥3,000 萬", "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "限滙豐卓越理財或卓越理財尊尚既有貴賓" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": null, "new_fund_note": "30 天內匯入之新資金" },
-      "limits": { "min_amount_twd": 1000000, "max_per_cert_twd": null, "max_per_person_twd": null, "max_certs": null, "total_quota_twd": null, "quota_note": "單筆 ≥100 萬；多至 2026/12/31" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": 3000000,
+        "wealth_label": "卓越 AUM ≥300 萬 / 尊尚 ≥3,000 萬",
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "限滙豐卓越理財或卓越理財尊尚既有貴賓"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": null,
+        "new_fund_note": "30 天內匯入之新資金"
+      },
+      "limits": {
+        "min_amount_twd": 1000000,
+        "max_per_cert_twd": null,
+        "max_per_person_twd": null,
+        "max_certs": null,
+        "total_quota_twd": null,
+        "quota_note": "單筆 ≥100 萬；多至 2026/12/31"
+      },
       "interest_payout": "maturity",
       "compound_at_maturity": false,
-      "channels": ["臨櫃", "電話客服"],
+      "channels": [
+        "臨櫃",
+        "電話客服"
+      ],
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "cutoff_time": null,
@@ -1012,17 +2271,47 @@
       "bank_id": "hsbc",
       "name": "滙豐卓越理財尊尚「新貴賓」3 個月 5.00%",
       "status": "active",
-      "headline_rate_pct": 5.00,
+      "headline_rate_pct": 5.0,
       "headline_term_months": 3,
       "rate_tiers": [
-        { "term_months": 3, "term_label": "3 個月（新貴賓）", "rate_pct": 5.00, "rate_type": "fixed", "min_amount_twd": 1000000, "max_amount_twd": 30000000, "tier_condition": "10/01 後首開＋AUM ≥3,000 萬＋30 天新資金" }
+        {
+          "term_months": 3,
+          "term_label": "3 個月（新貴賓）",
+          "rate_pct": 5.0,
+          "rate_type": "fixed",
+          "min_amount_twd": 1000000,
+          "max_amount_twd": 30000000,
+          "tier_condition": "10/01 後首開＋AUM ≥3,000 萬＋30 天新資金"
+        }
       ],
-      "eligibility": { "new_customer_only": true, "wealth_aum_min_twd": 30000000, "wealth_label": "新貴賓尊尚 AUM ≥3,000 萬", "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "限新戶（10/01 後首開）且 AUM ≥3,000 萬" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": "2026-10-01", "new_fund_note": "30 天新資金" },
-      "limits": { "min_amount_twd": 1000000, "max_per_cert_twd": 30000000, "max_per_person_twd": 30000000, "max_certs": null, "total_quota_twd": 3000000000, "quota_note": "總額 30 億元，單筆 ≥100 萬、上限 3,000 萬" },
+      "eligibility": {
+        "new_customer_only": true,
+        "wealth_aum_min_twd": 30000000,
+        "wealth_label": "新貴賓尊尚 AUM ≥3,000 萬",
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "限新戶（10/01 後首開）且 AUM ≥3,000 萬"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": "2026-10-01",
+        "new_fund_note": "30 天新資金"
+      },
+      "limits": {
+        "min_amount_twd": 1000000,
+        "max_per_cert_twd": 30000000,
+        "max_per_person_twd": 30000000,
+        "max_certs": null,
+        "total_quota_twd": 3000000000,
+        "quota_note": "總額 30 億元，單筆 ≥100 萬、上限 3,000 萬"
+      },
       "interest_payout": "maturity",
       "compound_at_maturity": false,
-      "channels": ["臨櫃", "電話客服"],
+      "channels": [
+        "臨櫃",
+        "電話客服"
+      ],
       "start_date": "2026-12-03",
       "end_date": "2027-02-28",
       "cutoff_time": null,
@@ -1038,20 +2327,74 @@
       "bank_id": "scb",
       "name": "渣打銀行「富利滿滿」3 個月優利",
       "status": "active",
-      "headline_rate_pct": 3.50,
+      "headline_rate_pct": 3.5,
       "headline_term_months": 3,
       "rate_tiers": [
-        { "term_months": 3, "term_label": "3M（AUM ≥1 億）", "rate_pct": 3.50, "rate_type": "fixed", "min_amount_twd": 1000000, "max_amount_twd": 60000000, "tier_condition": "11/30 基準日新資金，上限 6,000 萬" },
-        { "term_months": 3, "term_label": "3M（AUM ≥3,000 萬）", "rate_pct": 2.50, "rate_type": "fixed", "min_amount_twd": 1000000, "max_amount_twd": null, "tier_condition": "11/30 基準日新資金" },
-        { "term_months": 3, "term_label": "3M（AUM ≥1,500 萬）", "rate_pct": 2.30, "rate_type": "fixed", "min_amount_twd": 1000000, "max_amount_twd": null, "tier_condition": "11/30 基準日新資金" },
-        { "term_months": 3, "term_label": "3M（AUM ≥300 萬）", "rate_pct": 2.10, "rate_type": "fixed", "min_amount_twd": 1000000, "max_amount_twd": null, "tier_condition": "11/30 基準日新資金" }
+        {
+          "term_months": 3,
+          "term_label": "3M（AUM ≥1 億）",
+          "rate_pct": 3.5,
+          "rate_type": "fixed",
+          "min_amount_twd": 1000000,
+          "max_amount_twd": 60000000,
+          "tier_condition": "11/30 基準日新資金，上限 6,000 萬"
+        },
+        {
+          "term_months": 3,
+          "term_label": "3M（AUM ≥3,000 萬）",
+          "rate_pct": 2.5,
+          "rate_type": "fixed",
+          "min_amount_twd": 1000000,
+          "max_amount_twd": null,
+          "tier_condition": "11/30 基準日新資金"
+        },
+        {
+          "term_months": 3,
+          "term_label": "3M（AUM ≥1,500 萬）",
+          "rate_pct": 2.3,
+          "rate_type": "fixed",
+          "min_amount_twd": 1000000,
+          "max_amount_twd": null,
+          "tier_condition": "11/30 基準日新資金"
+        },
+        {
+          "term_months": 3,
+          "term_label": "3M（AUM ≥300 萬）",
+          "rate_pct": 2.1,
+          "rate_type": "fixed",
+          "min_amount_twd": 1000000,
+          "max_amount_twd": null,
+          "tier_condition": "11/30 基準日新資金"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": 3000000, "wealth_label": "優先理財 AUM ≥300 萬", "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "依渣打往來總資產（AUM）分 4 級距" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": "2026-11-30", "new_fund_note": "11/30 基準日新資金" },
-      "limits": { "min_amount_twd": 1000000, "max_per_cert_twd": 60000000, "max_per_person_twd": 60000000, "max_certs": null, "total_quota_twd": 5000000000, "quota_note": "總額 50 億元" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": 3000000,
+        "wealth_label": "優先理財 AUM ≥300 萬",
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "依渣打往來總資產（AUM）分 4 級距"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": "2026-11-30",
+        "new_fund_note": "11/30 基準日新資金"
+      },
+      "limits": {
+        "min_amount_twd": 1000000,
+        "max_per_cert_twd": 60000000,
+        "max_per_person_twd": 60000000,
+        "max_certs": null,
+        "total_quota_twd": 5000000000,
+        "quota_note": "總額 50 億元"
+      },
       "interest_payout": "maturity",
       "compound_at_maturity": false,
-      "channels": ["臨櫃", "理專"],
+      "channels": [
+        "臨櫃",
+        "理專"
+      ],
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "cutoff_time": null,
@@ -1067,18 +2410,56 @@
       "bank_id": "scb",
       "name": "渣打銀行「聚存續財」3 個月續存專案",
       "status": "active",
-      "headline_rate_pct": 2.20,
+      "headline_rate_pct": 2.2,
       "headline_term_months": 3,
       "rate_tiers": [
-        { "term_months": 3, "term_label": "3M（AUM ≥3,000 萬）", "rate_pct": 2.20, "rate_type": "fixed", "min_amount_twd": 1000000, "max_amount_twd": null, "tier_condition": "到期續存資金（免新資金）" },
-        { "term_months": 3, "term_label": "3M（AUM ≥300 萬）", "rate_pct": 2.00, "rate_type": "fixed", "min_amount_twd": 1000000, "max_amount_twd": null, "tier_condition": "到期續存資金（免新資金）" }
+        {
+          "term_months": 3,
+          "term_label": "3M（AUM ≥3,000 萬）",
+          "rate_pct": 2.2,
+          "rate_type": "fixed",
+          "min_amount_twd": 1000000,
+          "max_amount_twd": null,
+          "tier_condition": "到期續存資金（免新資金）"
+        },
+        {
+          "term_months": 3,
+          "term_label": "3M（AUM ≥300 萬）",
+          "rate_pct": 2.0,
+          "rate_type": "fixed",
+          "min_amount_twd": 1000000,
+          "max_amount_twd": null,
+          "tier_condition": "到期續存資金（免新資金）"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": 3000000, "wealth_label": "優先理財 AUM ≥300 萬", "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "限臨櫃/myRM 續存資金" },
-      "funding": { "new_fund_required": false, "new_fund_base_date": null, "new_fund_note": "續存資金（免匯入新資金）" },
-      "limits": { "min_amount_twd": 1000000, "max_per_cert_twd": null, "max_per_person_twd": null, "max_certs": null, "total_quota_twd": 9900000000, "quota_note": "總額 99 億元" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": 3000000,
+        "wealth_label": "優先理財 AUM ≥300 萬",
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "限臨櫃/myRM 續存資金"
+      },
+      "funding": {
+        "new_fund_required": false,
+        "new_fund_base_date": null,
+        "new_fund_note": "續存資金（免匯入新資金）"
+      },
+      "limits": {
+        "min_amount_twd": 1000000,
+        "max_per_cert_twd": null,
+        "max_per_person_twd": null,
+        "max_certs": null,
+        "total_quota_twd": 9900000000,
+        "quota_note": "總額 99 億元"
+      },
       "interest_payout": "maturity",
       "compound_at_maturity": false,
-      "channels": ["臨櫃", "理專"],
+      "channels": [
+        "臨櫃",
+        "理專"
+      ],
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "cutoff_time": null,
@@ -1097,14 +2478,44 @@
       "headline_rate_pct": 2.08,
       "headline_term_months": 12,
       "rate_tiers": [
-        { "term_months": 12, "term_label": "12 個月固定", "rate_pct": 2.08, "rate_type": "fixed", "min_amount_twd": 1000000, "max_amount_twd": 500000000, "tier_condition": "限豐盛理財 ≥300 萬以上，10/05 新資金，上限 5 億" }
+        {
+          "term_months": 12,
+          "term_label": "12 個月固定",
+          "rate_pct": 2.08,
+          "rate_type": "fixed",
+          "min_amount_twd": 1000000,
+          "max_amount_twd": 500000000,
+          "tier_condition": "限豐盛理財 ≥300 萬以上，10/05 新資金，上限 5 億"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": 3000000, "wealth_label": "豐盛理財 AUM ≥300 萬", "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "限星展豐盛理財／私人／頂級私人客戶" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": "2026-10-05", "new_fund_note": "10/05 基準日新資金" },
-      "limits": { "min_amount_twd": 1000000, "max_per_cert_twd": 500000000, "max_per_person_twd": 500000000, "max_certs": null, "total_quota_twd": 8000000000, "quota_note": "總額 80 億元；首筆 ≥100 萬、上限 5 億" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": 3000000,
+        "wealth_label": "豐盛理財 AUM ≥300 萬",
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "限星展豐盛理財／私人／頂級私人客戶"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": "2026-10-05",
+        "new_fund_note": "10/05 基準日新資金"
+      },
+      "limits": {
+        "min_amount_twd": 1000000,
+        "max_per_cert_twd": 500000000,
+        "max_per_person_twd": 500000000,
+        "max_certs": null,
+        "total_quota_twd": 8000000000,
+        "quota_note": "總額 80 億元；首筆 ≥100 萬、上限 5 億"
+      },
       "interest_payout": "monthly",
       "compound_at_maturity": false,
-      "channels": ["臨櫃", "理專"],
+      "channels": [
+        "臨櫃",
+        "理專"
+      ],
       "start_date": "2026-10-12",
       "end_date": "2027-01-08",
       "cutoff_time": null,
@@ -1123,17 +2534,70 @@
       "headline_rate_pct": 2.78,
       "headline_term_months": 12,
       "rate_tiers": [
-        { "term_months": 12, "term_label": "12M 定儲（≥5,000 萬）", "rate_pct": 2.78, "rate_type": "fixed", "min_amount_twd": 50000000, "max_amount_twd": null, "tier_condition": "直接適用大額牌告（注意 1,000–4,999 萬僅 0.84%）" },
-        { "term_months": 12, "term_label": "12M 定存（≥5,000 萬）", "rate_pct": 2.70, "rate_type": "fixed", "min_amount_twd": 50000000, "max_amount_twd": null, "tier_condition": "直接適用大額牌告" },
-        { "term_months": 2, "term_label": "2M 定存（≥5,000 萬）", "rate_pct": 2.30, "rate_type": "fixed", "min_amount_twd": 50000000, "max_amount_twd": null, "tier_condition": "直接適用大額牌告" },
-        { "term_months": 6, "term_label": "6M 定存（≥5,000 萬）", "rate_pct": 2.20, "rate_type": "fixed", "min_amount_twd": 50000000, "max_amount_twd": null, "tier_condition": "直接適用大額牌告" }
+        {
+          "term_months": 12,
+          "term_label": "12M 定儲（≥5,000 萬）",
+          "rate_pct": 2.78,
+          "rate_type": "fixed",
+          "min_amount_twd": 50000000,
+          "max_amount_twd": null,
+          "tier_condition": "直接適用大額牌告（注意 1,000–4,999 萬僅 0.84%）"
+        },
+        {
+          "term_months": 12,
+          "term_label": "12M 定存（≥5,000 萬）",
+          "rate_pct": 2.7,
+          "rate_type": "fixed",
+          "min_amount_twd": 50000000,
+          "max_amount_twd": null,
+          "tier_condition": "直接適用大額牌告"
+        },
+        {
+          "term_months": 2,
+          "term_label": "2M 定存（≥5,000 萬）",
+          "rate_pct": 2.3,
+          "rate_type": "fixed",
+          "min_amount_twd": 50000000,
+          "max_amount_twd": null,
+          "tier_condition": "直接適用大額牌告"
+        },
+        {
+          "term_months": 6,
+          "term_label": "6M 定存（≥5,000 萬）",
+          "rate_pct": 2.2,
+          "rate_type": "fixed",
+          "min_amount_twd": 50000000,
+          "max_amount_twd": null,
+          "tier_condition": "直接適用大額牌告"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": 50000000, "wealth_label": "超大額單筆 ≥5,000 萬", "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "常態牌告超大額特例，不限新資金" },
-      "funding": { "new_fund_required": false, "new_fund_base_date": null, "new_fund_note": "常態牌告不限新資金" },
-      "limits": { "min_amount_twd": 50000000, "max_per_cert_twd": null, "max_per_person_twd": null, "max_certs": null, "total_quota_twd": null, "quota_note": "常態牌告無總額上限" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": 50000000,
+        "wealth_label": "超大額單筆 ≥5,000 萬",
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "常態牌告超大額特例，不限新資金"
+      },
+      "funding": {
+        "new_fund_required": false,
+        "new_fund_base_date": null,
+        "new_fund_note": "常態牌告不限新資金"
+      },
+      "limits": {
+        "min_amount_twd": 50000000,
+        "max_per_cert_twd": null,
+        "max_per_person_twd": null,
+        "max_certs": null,
+        "total_quota_twd": null,
+        "quota_note": "常態牌告無總額上限"
+      },
       "interest_payout": "both",
       "compound_at_maturity": false,
-      "channels": ["臨櫃"],
+      "channels": [
+        "臨櫃"
+      ],
       "start_date": "2026-12-23",
       "end_date": null,
       "cutoff_time": null,
@@ -1149,17 +2613,46 @@
       "bank_id": "tcbbank",
       "name": "台中銀行「享吉利 2.0」（已截止）",
       "status": "ended",
-      "headline_rate_pct": 2.00,
+      "headline_rate_pct": 2.0,
       "headline_term_months": 12,
       "rate_tiers": [
-        { "term_months": 12, "term_label": "已截止", "rate_pct": 2.00, "rate_type": "fixed", "min_amount_twd": null, "max_amount_twd": null, "tier_condition": "官網已標示截止" }
+        {
+          "term_months": 12,
+          "term_label": "已截止",
+          "rate_pct": 2.0,
+          "rate_type": "fixed",
+          "min_amount_twd": null,
+          "max_amount_twd": null,
+          "tier_condition": "官網已標示截止"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "已截止停辦（留作追蹤參考）" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": null, "new_fund_note": "已截止" },
-      "limits": { "min_amount_twd": null, "max_per_cert_twd": null, "max_per_person_twd": null, "max_certs": null, "total_quota_twd": null, "quota_note": "官網已標示截止" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "已截止停辦（留作追蹤參考）"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": null,
+        "new_fund_note": "已截止"
+      },
+      "limits": {
+        "min_amount_twd": null,
+        "max_per_cert_twd": null,
+        "max_per_person_twd": null,
+        "max_certs": null,
+        "total_quota_twd": null,
+        "quota_note": "官網已標示截止"
+      },
       "interest_payout": "unknown",
       "compound_at_maturity": false,
-      "channels": ["臨櫃"],
+      "channels": [
+        "臨櫃"
+      ],
       "start_date": null,
       "end_date": "2026-12-20",
       "cutoff_time": null,
@@ -1175,17 +2668,46 @@
       "bank_id": "skbank",
       "name": "新光銀行「新好利 2 / 新優利」（已停辦）",
       "status": "ended",
-      "headline_rate_pct": 2.00,
+      "headline_rate_pct": 2.0,
       "headline_term_months": 12,
       "rate_tiers": [
-        { "term_months": 12, "term_label": "已停辦", "rate_pct": 2.00, "rate_type": "fixed", "min_amount_twd": null, "max_amount_twd": null, "tier_condition": "2027/01/01 併入台新，優利已全數停辦" }
+        {
+          "term_months": 12,
+          "term_label": "已停辦",
+          "rate_pct": 2.0,
+          "rate_type": "fixed",
+          "min_amount_twd": null,
+          "max_amount_twd": null,
+          "tier_condition": "2027/01/01 併入台新，優利已全數停辦"
+        }
       ],
-      "eligibility": { "new_customer_only": false, "wealth_aum_min_twd": null, "wealth_label": null, "invite_only": false, "age_min": null, "digital_account_only": false, "summary": "2026/11/30 截止，2027/01/01 併入台新銀行" },
-      "funding": { "new_fund_required": true, "new_fund_base_date": null, "new_fund_note": "已停辦" },
-      "limits": { "min_amount_twd": null, "max_per_cert_twd": null, "max_per_person_twd": null, "max_certs": null, "total_quota_twd": null, "quota_note": "已停辦" },
+      "eligibility": {
+        "new_customer_only": false,
+        "wealth_aum_min_twd": null,
+        "wealth_label": null,
+        "invite_only": false,
+        "age_min": null,
+        "digital_account_only": false,
+        "summary": "2026/11/30 截止，2027/01/01 併入台新銀行"
+      },
+      "funding": {
+        "new_fund_required": true,
+        "new_fund_base_date": null,
+        "new_fund_note": "已停辦"
+      },
+      "limits": {
+        "min_amount_twd": null,
+        "max_per_cert_twd": null,
+        "max_per_person_twd": null,
+        "max_certs": null,
+        "total_quota_twd": null,
+        "quota_note": "已停辦"
+      },
       "interest_payout": "unknown",
       "compound_at_maturity": false,
-      "channels": ["臨櫃"],
+      "channels": [
+        "臨櫃"
+      ],
       "start_date": null,
       "end_date": "2026-11-30",
       "cutoff_time": null,
