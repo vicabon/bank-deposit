@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "date": "2027-01-01",
+      "scope": "live_only_sweep",
+      "tokens_used": 0,
+      "summary": "rakuten-7d-14d-short: active -> archived(expired; deadline 2026-12-31 23:59)；nextbank-6m-250: active -> archived(expired; deadline 2026-12-31 23:59)；cathay-invite-3m-280: near_full -> archived(expired; deadline 2026-12-31 23:59)；sinopac-harvest-235: active -> archived(expired; deadline 2026-12-31 23:59)；esun-tailiduoduo-230: active -> archived(expired; deadline 2026-12-31 23:59)；feib-newrate-12m-210: active -> archived(expired; deadline 2026-12-31 23:59)；scsb-senior-6m-220: active -> archived(expired; deadline 2026-12-31 23:59)；fubon-convenient-12m: active -> archived(expired; deadline 2026-12-31 23:59)；hsbc-existing-premier-3m: active -> archived(expired; deadline 2026-12-31 23:59)；scb-fuli-3m-350: active -> archived(expired; deadline 2026-12-31 23:59)；scb-jucun-3m-220: active -> archived(expired; deadline 2026-12-31 23:59)"
+    },
+    {
       "date": "2026-12-31",
       "scope": "live_only_sweep",
       "tokens_used": 0,
