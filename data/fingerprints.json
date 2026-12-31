@@ -1,89 +1,89 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-31",
   "banks": {
     "bot": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_hash": "fb5aa416ed8a0beb6e61039cdbd16e56dda27849c0903b1d4da20ee3ad313069",
+      "last_checked": "2026-12-31"
     },
     "landbank": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_hash": "284e293dcb79cd0f3a07a5aa8ad1bd68eff7feb47e84ef481c67c723056d3bd7",
+      "last_checked": "2026-12-31"
     },
     "tcb": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_hash": "be41f8fd130338a9914013886dade22156712f25e2b86f75112abf8e567c6864",
+      "last_checked": "2026-12-31"
     },
     "firstbank": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_hash": "3eef5af7c4d32e7ba1a1b4a09d659accc7cffe084eda04fdb582d1a3a74cee7e",
+      "last_checked": "2026-12-31"
     },
     "hncb": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_hash": "0c35a4f37cceaa56f636859500dd93f8dbec3f40fdf7d62e1d8fd64f1915e10f",
+      "last_checked": "2026-12-31"
     },
     "chb": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_hash": "2a43c8837e1995083fbca20028215464077d3f51778cccba2d37e1e51335110c",
+      "last_checked": "2026-12-31"
     },
     "megabank": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_hash": "fc8b05a709fabe30447deb64f71aaec93379f88906dd249dfb9a6d092274200b",
+      "last_checked": "2026-12-31"
     },
     "tbb": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_hash": "ac5356e9dd86d927b917570f66aaa050c0ff2b16da53c335b0a1bf524bf15745",
+      "last_checked": "2026-12-31"
     },
     "scsb": {
       "board_etag": null,
       "board_hash": null,
-      "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_etag": "W/\"136-1691989792000\"",
+      "promo_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "last_checked": "2026-12-31"
     },
     "fubon": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
       "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "last_checked": "2026-12-31"
     },
     "cathay": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
       "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "last_checked": "2026-12-31"
     },
     "bok": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_hash": "c0357483f88f315aba444ba2c40a1b973377dd368f0613c82c1b65d1229685ac",
+      "last_checked": "2026-12-31"
     },
     "citi": {
       "board_etag": null,
@@ -103,36 +103,36 @@
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_hash": "bb0d6a5daf38c6fbcbe44c2d705a26b47bdcc7d6c7a41be0947bacc0f68b3439",
+      "last_checked": "2026-12-31"
     },
     "hsbc": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_hash": "d6298cca79c0ec279cc571d6e118bad3c850ac346980ef741bd53e8761899537",
+      "last_checked": "2026-12-31"
     },
     "cota": {
       "board_etag": null,
       "board_hash": null,
-      "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_etag": "\"e145ddfa62dd1:0\"",
+      "promo_hash": "59a7266e5b22f0eb3e9fc1c409c6cf5120fe08b69c4fc1fe7d7e3a1ce2d20a80",
+      "last_checked": "2026-12-31"
     },
     "scb": {
       "board_etag": null,
       "board_hash": null,
-      "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_etag": "\"fb2bac49042808700b19a16144634d32\"",
+      "promo_hash": "d9601f426b0184a933ece96e3e86894c67f9415384f98232d24bc4d1955e6227",
+      "last_checked": "2026-12-31"
     },
     "tcbbank": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
       "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "last_checked": "2026-12-31"
     },
     "ktb": {
       "board_etag": null,
@@ -145,15 +145,15 @@
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_hash": "758ee9327da55e9d28bc462ce838c4119cd455998004e6cda5e51b89f90fc4e3",
+      "last_checked": "2026-12-31"
     },
     "hwatai": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_hash": "1f138d150582c9be5ab8e81b5ccb3527c427577b8598a2d96f4fd1f812bb5f73",
+      "last_checked": "2026-12-31"
     },
     "skbank": {
       "board_etag": null,
@@ -166,99 +166,99 @@
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_hash": "6a0e9ab022aaf1b45166c8df442204e6ae4e4761c79dcf70609b702676fb4a31",
+      "last_checked": "2026-12-31"
     },
     "bop": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_hash": "5e12db78443fb762df53a6ad1758dbbe264a7291cdf1a771694e58be28db0bf5",
+      "last_checked": "2026-12-31"
     },
     "ubot": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
       "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "last_checked": "2026-12-31"
     },
     "feib": {
       "board_etag": null,
       "board_hash": null,
-      "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_etag": "\"6f85f310cc6d2cfacfe7d087eef31ed7\"",
+      "promo_hash": "becdac2c6819a031a50d18fe113bc866625b809b49a3ec96313e15187823c075",
+      "last_checked": "2026-12-31"
     },
     "yuanta": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
       "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "last_checked": "2026-12-31"
     },
     "sinopac": {
       "board_etag": null,
       "board_hash": null,
-      "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_etag": "\"34a84095ef4ed31:0\"",
+      "promo_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "last_checked": "2026-12-31"
     },
     "esun": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_hash": "2f59689e34bcf72e1ac68216d9bec8fc66830cc7407f46b39c96fdf860393cf8",
+      "last_checked": "2026-12-31"
     },
     "kgi": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_hash": "f97c16621e64f5dc349ebe9549860635f483e88faa07ed4c8c85267d121499bf",
+      "last_checked": "2026-12-31"
     },
     "dbs": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
       "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "last_checked": "2026-12-31"
     },
     "taishin": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_hash": "0bf845ee6bccc82dc82b45597f271876e6403553722ec8a5a0356c5d3377efcf",
+      "last_checked": "2026-12-31"
     },
     "ctbc": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "last_checked": "2026-12-31"
     },
     "nextbank": {
       "board_etag": null,
       "board_hash": null,
-      "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_etag": "\"3t3xwxw96x23ej\"",
+      "promo_hash": "bbcf43217734620bde25c5e405834d7902af6dd904d3fa61da0faa49758d1dc8",
+      "last_checked": "2026-12-31"
     },
     "linebank": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_hash": "4d3f06c9c6568feef8f724ffc8b1f6866c548aa0e05c6eacd959f04e10c5fa42",
+      "last_checked": "2026-12-31"
     },
     "rakuten": {
       "board_etag": null,
       "board_hash": null,
-      "promo_etag": null,
-      "promo_hash": null,
-      "last_checked": "2026-12-28"
+      "promo_etag": "\"ff8-662cc4b185440\"",
+      "promo_hash": "dc9dbf66363dbafb70e23fa880483a058abe826d628af34f8efdc009de2e0de5",
+      "last_checked": "2026-12-31"
     }
   }
 }
