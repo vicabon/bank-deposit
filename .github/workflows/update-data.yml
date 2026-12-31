@@ -2,8 +2,10 @@ name: Update Deposit Data (Zero-Token First)
 
 on:
   schedule:
-    # 每日 00:15 (UTC+8) 執行 0-Token 過期專案清理
+    # 每日 00:15 (UTC+8) 執行 0-Token 過期／終止／額滿清理
     - cron: "15 16 * * *"
+    # 每日 16:05 (UTC+8) 銀行 15:30/16:00 截單後立即執行 0-Token 清理
+    - cron: "05 8 * * *"
     # 每週一、四 09:30 (UTC+8) 同步牌告 + Tier A1 高頻優利行
     - cron: "30 1 * * 1,4"
     # 每月 1、2 日 10:00 (UTC+8) 月初換檔高峰檢查 Tier A1
@@ -83,7 +85,7 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "scope=${{ inputs.scope }}" >> "$GITHUB_OUTPUT"
             echo "llm_mode=${{ inputs.llm_mode }}" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event.schedule }}" = "15 16 * * *" ]; then
+          elif [ "${{ github.event.schedule }}" = "15 16 * * *" ] || [ "${{ github.event.schedule }}" = "05 8 * * *" ]; then
             echo "scope=expiry_sweep" >> "$GITHUB_OUTPUT"
             echo "llm_mode=deterministic_only" >> "$GITHUB_OUTPUT"
           elif [ "${{ github.event.schedule }}" = "15 2 * * 1" ]; then

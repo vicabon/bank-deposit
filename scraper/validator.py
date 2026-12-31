@@ -1,21 +1,50 @@
-"""Strict schema and TWD-only validator for all data/*.json datasets."""
+"""Strict schema, TWD-only, and live-only validator for all data/*.json datasets."""
 
 from __future__ import annotations
 
 import json
 import re
 import sys
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
-ROOT_DIR = Path(__file__).resolve().parent.parent
+SCRIPT_DIR = Path(__file__).resolve().parent
+ROOT_DIR = SCRIPT_DIR.parent
 DATA_DIR = ROOT_DIR / "data"
 
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
+
+from diff_engine import (  # noqa: E402
+    detect_quota_full,
+    detect_terminated,
+    is_past_deadline,
+    promo_status_text,
+)
+
+TZ_TW = timezone(timedelta(hours=8))
 ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 VALID_TIERS = {"A1", "A2", "B", "C"}
-VALID_PROMO_STATUS = {"active", "upcoming", "near_full", "full", "ended"}
+VALID_LIVE_PROMO_STATUS = {"active", "upcoming", "near_full"}
+VALID_ARCHIVED_PROMO_STATUS = {"ended", "full", "terminated"}
 VALID_PAYOUT = {"monthly", "maturity", "both", "unknown"}
-FORBIDDEN_FX_TERMS = ("USD", "JPY", "EUR", "CNY", "AUD", "GBP", "HKD", "美元", "美金", "日圓", "歐元", "人民幣", "澳幣", "外幣定存")
+FORBIDDEN_FX_TERMS = (
+    "USD",
+    "JPY",
+    "EUR",
+    "CNY",
+    "AUD",
+    "GBP",
+    "HKD",
+    "美元",
+    "美金",
+    "日圓",
+    "歐元",
+    "人民幣",
+    "澳幣",
+    "外幣定存",
+)
 
 
 def _check_date(val: Any, label: str, errors: list[str]) -> None:
@@ -30,14 +59,18 @@ def _check_rate(val: Any, label: str, errors: list[str]) -> None:
         errors.append(f"{label}: rate out of bounds {val!r}")
 
 
-def validate_all(data_dir: Path = DATA_DIR) -> list[str]:
-    """Validate all 7 JSON files under data_dir. Returns list of error messages."""
+def validate_all(data_dir: Path = DATA_DIR, now_tw: datetime | None = None) -> list[str]:
+    """Validate all datasets under data_dir including hard live-only invariant."""
     errors: list[str] = []
+    ref_tw = (now_tw.astimezone(TZ_TW) if now_tw.tzinfo else now_tw.replace(tzinfo=TZ_TW)) if now_tw else datetime.now(TZ_TW)
+    today_str = ref_tw.strftime("%Y-%m-%d")
+
     required_files = [
         "macro_rates.json",
         "banks.json",
         "board_rates.json",
         "promo_deposits.json",
+        "archived_promos.json",
         "fingerprints.json",
         "changelog.json",
         "health.json",
@@ -51,6 +84,7 @@ def validate_all(data_dir: Path = DATA_DIR) -> list[str]:
     banks_doc = json.loads((data_dir / "banks.json").read_text(encoding="utf-8"))
     board_doc = json.loads((data_dir / "board_rates.json").read_text(encoding="utf-8"))
     promo_doc = json.loads((data_dir / "promo_deposits.json").read_text(encoding="utf-8"))
+    archived_doc = json.loads((data_dir / "archived_promos.json").read_text(encoding="utf-8"))
     macro_doc = json.loads((data_dir / "macro_rates.json").read_text(encoding="utf-8"))
 
     # 1. Macro rates check
@@ -62,12 +96,12 @@ def validate_all(data_dir: Path = DATA_DIR) -> list[str]:
     banks = banks_doc.get("banks", [])
     if len(banks) != 37:
         errors.append(f"Expected 37 banks in banks.json, found {len(banks)}")
-    bank_ids: set[str] = set()
+    banks_by_id: dict[str, dict[str, Any]] = {}
     for b in banks:
         bid = b.get("bank_id")
-        if not bid or bid in bank_ids:
+        if not bid or bid in banks_by_id:
             errors.append(f"Duplicate or missing bank_id: {bid!r}")
-        bank_ids.add(str(bid))
+        banks_by_id[str(bid)] = b
         if b.get("tier") not in VALID_TIERS:
             errors.append(f"{bid}: invalid tier {b.get('tier')!r}")
 
@@ -78,7 +112,7 @@ def validate_all(data_dir: Path = DATA_DIR) -> list[str]:
     rate_bank_ids: set[str] = set()
     for entry in rates:
         bid = entry.get("bank_id")
-        if bid not in bank_ids:
+        if bid not in banks_by_id:
             errors.append(f"board_rates.json unknown bank_id: {bid!r}")
         if bid in rate_bank_ids:
             errors.append(f"board_rates.json duplicate bank_id: {bid!r}")
@@ -97,11 +131,11 @@ def validate_all(data_dir: Path = DATA_DIR) -> list[str]:
         for sp in large.get("special_high_tiers", []):
             _check_rate(sp.get("rate"), f"board[{bid}].special_high_tiers.rate", errors)
 
-    missing_in_board = bank_ids - rate_bank_ids
+    missing_in_board = set(banks_by_id) - rate_bank_ids
     if missing_in_board:
         errors.append(f"board_rates.json missing banks: {sorted(missing_in_board)}")
 
-    # 4. Promo deposits check (pure TWD, valid references & bounds)
+    # 4. Live Promo deposits check (pure TWD + HARD live-only invariant)
     if promo_doc.get("currency") != "TWD":
         errors.append("promo_deposits.json currency must be TWD")
     promo_ids: set[str] = set()
@@ -110,19 +144,43 @@ def validate_all(data_dir: Path = DATA_DIR) -> list[str]:
         if not pid or pid in promo_ids:
             errors.append(f"Duplicate or missing promo id: {pid!r}")
         promo_ids.add(str(pid))
-        bid = p.get("bank_id")
-        if bid not in bank_ids:
+        bid = str(p.get("bank_id") or "")
+        if bid not in banks_by_id:
             errors.append(f"promo[{pid}]: unknown bank_id {bid!r}")
-        if p.get("status") not in VALID_PROMO_STATUS:
-            errors.append(f"promo[{pid}]: invalid status {p.get('status')!r}")
+        else:
+            retail_status = banks_by_id[bid].get("retail_status")
+            if retail_status == "exited_retail" or (
+                retail_status == "merging_2027_01_01" and today_str >= "2027-01-01"
+            ):
+                errors.append(f"promo[{pid}]: bank {bid} is exited/merged ({retail_status}) as of {today_str}")
+
+        # HARD RULE 1: status must be live
+        status = p.get("status")
+        if status not in VALID_LIVE_PROMO_STATUS:
+            errors.append(f"promo[{pid}]: non-live status {status!r} forbidden in promo_deposits.json")
+
+        # HARD RULE 2: must not be past deadline
+        end_date = p.get("end_date")
+        cutoff_time = p.get("cutoff_time")
+        if is_past_deadline(end_date, cutoff_time, ref_tw):
+            errors.append(f"promo[{pid}]: expired past deadline {end_date} {cutoff_time or '23:59'} (now {today_str})")
+
+        # HARD RULE 3: own descriptive text must not declare exhausted/terminated
+        own_text = promo_status_text(p)
+        full_kw = detect_quota_full(own_text)
+        if full_kw:
+            errors.append(f"promo[{pid}]: live promo contains quota-full marker {full_kw!r}")
+        term_kw = detect_terminated(own_text)
+        if term_kw:
+            errors.append(f"promo[{pid}]: live promo contains terminated/ended marker {term_kw!r}")
+
         if p.get("interest_payout") not in VALID_PAYOUT:
             errors.append(f"promo[{pid}]: invalid interest_payout {p.get('interest_payout')!r}")
         _check_rate(p.get("headline_rate_pct"), f"promo[{pid}].headline_rate_pct", errors)
         _check_date(p.get("start_date"), f"promo[{pid}].start_date", errors)
-        _check_date(p.get("end_date"), f"promo[{pid}].end_date", errors)
+        _check_date(end_date, f"promo[{pid}].end_date", errors)
         _check_date(p.get("verified_at"), f"promo[{pid}].verified_at", errors)
 
-        # Ensure zero foreign-currency leaks
         haystack = json.dumps(p, ensure_ascii=False)
         for fx in FORBIDDEN_FX_TERMS:
             if fx in haystack:
@@ -130,6 +188,25 @@ def validate_all(data_dir: Path = DATA_DIR) -> list[str]:
 
         for i, tier in enumerate(p.get("rate_tiers", [])):
             _check_rate(tier.get("rate_pct"), f"promo[{pid}].rate_tiers[{i}].rate_pct", errors)
+
+    # 5. Archived promos check (pure TWD, valid references & statuses)
+    if archived_doc.get("currency") != "TWD":
+        errors.append("archived_promos.json currency must be TWD")
+    archived_ids: set[str] = set()
+    for p in archived_doc.get("archived", []):
+        pid = p.get("id")
+        if not pid or pid in archived_ids:
+            errors.append(f"archived duplicate or missing promo id: {pid!r}")
+        archived_ids.add(str(pid))
+        if pid in promo_ids:
+            errors.append(f"promo[{pid}]: appears in both promo_deposits.json and archived_promos.json")
+        if p.get("status") not in VALID_ARCHIVED_PROMO_STATUS:
+            errors.append(f"archived[{pid}]: invalid archived status {p.get('status')!r}")
+        _check_date(p.get("archived_at"), f"archived[{pid}].archived_at", errors)
+        haystack = json.dumps(p, ensure_ascii=False)
+        for fx in FORBIDDEN_FX_TERMS:
+            if fx in haystack:
+                errors.append(f"archived[{pid}]: forbidden foreign-currency marker detected ({fx!r})")
 
     return errors
 
@@ -142,8 +219,12 @@ def main() -> int:
             print(f"  - {err}", file=sys.stderr)
         return 1
     banks_count = len(json.loads((DATA_DIR / "banks.json").read_text(encoding="utf-8"))["banks"])
-    promos_count = len(json.loads((DATA_DIR / "promo_deposits.json").read_text(encoding="utf-8"))["promos"])
-    print(f"VALIDATION PASSED: {banks_count} banks, {banks_count} board rates, {promos_count} TWD promos (0 FX leaks).")
+    live_count = len(json.loads((DATA_DIR / "promo_deposits.json").read_text(encoding="utf-8"))["promos"])
+    arch_count = len(json.loads((DATA_DIR / "archived_promos.json").read_text(encoding="utf-8"))["archived"])
+    print(
+        f"VALIDATION PASSED: {banks_count} banks, {banks_count} board rates, "
+        f"{live_count} LIVE TWD promos (0 expired/terminated/full), {arch_count} archived (0 FX leaks)."
+    )
     return 0
 
 

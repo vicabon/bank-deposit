@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "date": "2026-12-31",
+      "scope": "live_only_sweep",
+      "tokens_used": 0,
+      "summary": "rakuten-6m-250-all: upcoming -> active (launched 2026-12-30)；tcbbank-xiangjili2-ended: ended -> archived(terminated; status=ended)；skbank-xinhaoli2-ended: ended -> archived(terminated; status=ended)"
+    },
+    {
       "date": "2026-12-30",
       "scope": "expiry_sweep",
       "tokens_used": 0,

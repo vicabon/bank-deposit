@@ -1,14 +1,18 @@
 import { useEffect, useMemo, useState } from "react";
 import { Calculator, Database, Landmark, Sparkles, TableProperties } from "lucide-react";
 import {
+  ArchivedPromoDeposit,
+  ArchivedPromosDoc,
   Bank,
   BanksDoc,
   BoardRatesDoc,
   ChangelogDoc,
   HealthDoc,
   MacroRatesDoc,
+  PromoDeposit,
   PromoDepositsDoc,
 } from "./types";
+import { isPromoLiveNow } from "./utils/format";
 import { PromoExplorer } from "./components/PromoExplorer";
 import { BoardRatesMatrix } from "./components/BoardRatesMatrix";
 import { NhiSplitCalculator } from "./components/NhiSplitCalculator";
@@ -21,6 +25,7 @@ interface LoadedData {
   banksDoc: BanksDoc;
   boardDoc: BoardRatesDoc;
   promoDoc: PromoDepositsDoc;
+  archivedDoc: ArchivedPromosDoc;
   changelog: ChangelogDoc;
   health: HealthDoc;
 }
@@ -37,11 +42,14 @@ export default function App() {
       fetch(`${base}banks.json`).then((r) => r.json()),
       fetch(`${base}board_rates.json`).then((r) => r.json()),
       fetch(`${base}promo_deposits.json`).then((r) => r.json()),
+      fetch(`${base}archived_promos.json`)
+        .then((r) => (r.ok ? r.json() : { currency: "TWD", updated_at: "", archived: [] }))
+        .catch(() => ({ currency: "TWD", updated_at: "", archived: [] })),
       fetch(`${base}changelog.json`).then((r) => r.json()),
       fetch(`${base}health.json`).then((r) => r.json()),
     ])
-      .then(([macro, banksDoc, boardDoc, promoDoc, changelog, health]) => {
-        setData({ macro, banksDoc, boardDoc, promoDoc, changelog, health });
+      .then(([macro, banksDoc, boardDoc, promoDoc, archivedDoc, changelog, health]) => {
+        setData({ macro, banksDoc, boardDoc, promoDoc, archivedDoc, changelog, health });
       })
       .catch((err) => {
         setError(`載入定存資料失敗：${String(err)}`);
@@ -53,15 +61,39 @@ export default function App() {
     return Object.fromEntries(data.banksDoc.banks.map((b) => [b.bank_id, b]));
   }, [data]);
 
-  const activePromoCount = useMemo(() => {
-    if (!data) return 0;
-    return data.promoDoc.promos.filter(
-      (p) =>
-        p.status !== "ended" &&
-        p.status !== "full" &&
-        !p.eligibility.new_customer_only
-    ).length;
+  const { livePromos, archivedPromos } = useMemo<{
+    livePromos: PromoDeposit[];
+    archivedPromos: ArchivedPromoDeposit[];
+  }>(() => {
+    if (!data) return { livePromos: [], archivedPromos: [] };
+    const now = new Date();
+    const live: PromoDeposit[] = [];
+    const clientExpired: ArchivedPromoDeposit[] = [];
+    for (const p of data.promoDoc.promos) {
+      if (isPromoLiveNow(p, now)) {
+        live.push(p);
+      } else {
+        clientExpired.push({
+          ...p,
+          status: p.status === "full" ? "full" : "ended",
+          archived_at: data.promoDoc.verified_at,
+          archive_reason: p.status === "full" ? "quota_full" : "expired",
+        });
+      }
+    }
+    const mergedArchivedMap = new Map<string, ArchivedPromoDeposit>();
+    for (const a of [...clientExpired, ...(data.archivedDoc.archived ?? [])]) {
+      if (!mergedArchivedMap.has(a.id)) mergedArchivedMap.set(a.id, a);
+    }
+    return {
+      livePromos: live,
+      archivedPromos: Array.from(mergedArchivedMap.values()),
+    };
   }, [data]);
+
+  const activePromoCount = useMemo(() => {
+    return livePromos.filter((p) => !p.eligibility.new_customer_only).length;
+  }, [livePromos]);
 
   if (error) {
     return (
@@ -158,7 +190,8 @@ export default function App() {
       <main className="mx-auto max-w-7xl px-4 py-5 sm:px-6">
         {activeTab === "promos" && (
           <PromoExplorer
-            promos={data.promoDoc.promos}
+            promos={livePromos}
+            archivedPromos={archivedPromos}
             banksMap={banksMap}
             verifiedAt={data.promoDoc.verified_at}
           />
@@ -172,7 +205,7 @@ export default function App() {
         )}
         {activeTab === "calculator" && (
           <NhiSplitCalculator
-            promos={data.promoDoc.promos}
+            promos={livePromos}
             boardRates={data.boardDoc.rates}
             banksMap={banksMap}
           />

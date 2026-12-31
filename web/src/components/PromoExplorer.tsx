@@ -12,8 +12,9 @@ import {
   ShieldCheck,
   Sparkles,
 } from "lucide-react";
-import { Bank, BankCategory, PromoDeposit } from "../types";
+import { ArchivedPromoDeposit, Bank, BankCategory, PromoDeposit } from "../types";
 import {
+  ARCHIVE_REASON_LABELS,
   CATEGORY_LABELS,
   PAYOUT_LABELS,
   STATUS_LABELS,
@@ -25,13 +26,14 @@ import {
 
 interface Props {
   promos: PromoDeposit[];
+  archivedPromos: ArchivedPromoDeposit[];
   banksMap: Record<string, Bank>;
   verifiedAt: string;
 }
 
 type SortKey = "rate_desc" | "end_asc" | "term_asc" | "term_desc";
 
-export function PromoExplorer({ promos, banksMap, verifiedAt }: Props) {
+export function PromoExplorer({ promos, archivedPromos, banksMap, verifiedAt }: Props) {
   const [search, setSearch] = useState("");
   const [hideNewCustomerOnly, setHideNewCustomerOnly] = useState(true);
   const [hideEndedAndFull, setHideEndedAndFull] = useState(true);
@@ -46,9 +48,17 @@ export function PromoExplorer({ promos, banksMap, verifiedAt }: Props) {
   const [viewMode, setViewMode] = useState<"card" | "table">("card");
   const [expandedId, setExpandedId] = useState<string | null>(null);
 
+  const archiveReasonMap = useMemo(() => {
+    return Object.fromEntries(archivedPromos.map((a) => [a.id, a.archive_reason]));
+  }, [archivedPromos]);
+
+  const pool = useMemo<PromoDeposit[]>(() => {
+    return hideEndedAndFull ? promos : [...promos, ...archivedPromos];
+  }, [promos, archivedPromos, hideEndedAndFull]);
+
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase();
-    return promos
+    return pool
       .filter((p) => {
         if (hideNewCustomerOnly && p.eligibility.new_customer_only) return false;
         if (hideEndedAndFull && (p.status === "ended" || p.status === "full")) return false;
@@ -102,7 +112,7 @@ export function PromoExplorer({ promos, banksMap, verifiedAt }: Props) {
         return aEnd.localeCompare(bEnd);
       });
   }, [
-    promos,
+    pool,
     banksMap,
     search,
     hideNewCustomerOnly,
@@ -119,10 +129,10 @@ export function PromoExplorer({ promos, banksMap, verifiedAt }: Props) {
   const hiddenCounts = useMemo(() => {
     return {
       newCust: promos.filter((p) => p.eligibility.new_customer_only).length,
-      endedFull: promos.filter((p) => p.status === "ended" || p.status === "full").length,
-      special: promos.filter((p) => hasSpecialQualification(p) && !p.eligibility.new_customer_only && p.status !== "ended").length,
+      endedFull: archivedPromos.length,
+      special: promos.filter((p) => hasSpecialQualification(p) && !p.eligibility.new_customer_only).length,
     };
-  }, [promos]);
+  }, [promos, archivedPromos]);
 
   return (
     <div className="space-y-4">
@@ -191,8 +201,11 @@ export function PromoExplorer({ promos, banksMap, verifiedAt }: Props) {
               onChange={(e) => setHideEndedAndFull(e.target.checked)}
               className="rounded border-slate-300 text-emerald-600 focus:ring-emerald-500"
             />
-            隱藏已截止／額滿（{hiddenCounts.endedFull}）
+            隱藏已截止／終止／額滿封存（{hiddenCounts.endedFull}）
           </label>
+          <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-800 ring-1 ring-emerald-200">
+            已驗證：僅顯示未截止、未終止、未限額額滿方案
+          </span>
         </div>
 
         <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-6">
@@ -385,7 +398,7 @@ export function PromoExplorer({ promos, banksMap, verifiedAt }: Props) {
                       )}
                       {(p.status === "ended" || p.status === "full") && (
                         <span className="rounded-md bg-slate-200 px-1.5 py-0.5 font-semibold text-slate-700">
-                          {STATUS_LABELS[p.status]}
+                          {ARCHIVE_REASON_LABELS[archiveReasonMap[p.id]] ?? STATUS_LABELS[p.status]}
                         </span>
                       )}
                       {p.needs_manual_check && (

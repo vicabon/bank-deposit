@@ -165,6 +165,17 @@ export interface PromoDepositsDoc {
   promos: PromoDeposit[];
 }
 
+export interface ArchivedPromoDeposit extends PromoDeposit {
+  archived_at: string;
+  archive_reason: string;
+}
+
+export interface ArchivedPromosDoc {
+  currency: string;
+  updated_at: string;
+  archived: ArchivedPromoDeposit[];
+}
+
 export interface ChangelogDoc {
   entries: {
     date: string;

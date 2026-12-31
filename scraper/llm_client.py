@@ -18,8 +18,8 @@ from typing import Any
 
 PROMPT_TEMPLATE = (
     "你是一位台灣銀行新臺幣定存資料校對員。以下為官網變動的極短純文字片段（僅限新臺幣 TWD，忽略所有外幣）。"
-    "請萃取任何定存年利率(%)、天期(月)、截止日(YYYY-MM-DD)、是否額滿或新資金條件，並以精簡 JSON 回傳："
-    '{"summary": "...", "quota_full": false, "rates": [{"term_months": 12, "rate_pct": 2.5}]}\n\n片段：\n'
+    "請萃取任何定存年利率(%)、天期(月)、截止日(YYYY-MM-DD)、是否已額滿、是否已提前終止、是否已截止，並以精簡 JSON 回傳："
+    '{"summary": "...", "quota_full": false, "terminated": false, "ended": false, "rates": [{"term_months": 12, "rate_pct": 2.5}]}\n\n片段：\n'
 )
 
 

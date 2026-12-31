@@ -57,6 +57,23 @@ export function daysUntil(dateStr: string | null | undefined, refDateStr?: strin
   return Math.ceil(diffMs / (1000 * 60 * 60 * 24));
 }
 
+export const ARCHIVE_REASON_LABELS: Record<string, string> = {
+  expired: "已截止",
+  quota_full: "已額滿",
+  terminated: "已提前終止",
+  bank_merged: "銀行合併停辦",
+};
+
+export function isPromoLiveNow(promo: { status: PromoStatus; end_date: string | null; cutoff_time: string | null }, now = new Date()): boolean {
+  if (promo.status !== "active" && promo.status !== "upcoming" && promo.status !== "near_full") {
+    return false;
+  }
+  if (!promo.end_date) return true;
+  const hhmm = promo.cutoff_time && /^\d{2}:\d{2}$/.test(promo.cutoff_time) ? promo.cutoff_time : "23:59";
+  const deadline = new Date(`${promo.end_date}T${hhmm}:59+08:00`);
+  return now.getTime() <= deadline.getTime();
+}
+
 export function isOnlineOnlyChannel(channels: string[]): boolean {
   return (
     channels.length > 0 &&

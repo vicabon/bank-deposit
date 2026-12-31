@@ -11,7 +11,7 @@ permissions:
 jobs:
   issueops:
     if: |
-      (startsWith(github.event.comment.body, '/update') || startsWith(github.event.comment.body, '/mark-full')) &&
+      (startsWith(github.event.comment.body, '/update') || startsWith(github.event.comment.body, '/mark-full') || startsWith(github.event.comment.body, '/mark-ended')) &&
       contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association)
     runs-on: ubuntu-latest
     steps:
@@ -45,6 +45,12 @@ jobs:
               exit 1
             fi
             ARGS="--mark-full $TARGET"
+          elif [ "$CMD" = "/mark-ended" ]; then
+            if [ -z "$TARGET" ]; then
+              echo "ERROR: please provide a promo_id after /mark-ended"
+              exit 1
+            fi
+            ARGS="--mark-ended $TARGET"
           else
             TOKEN_ARG="auto_free"
             if echo "$COMMENT_BODY" | grep -q -- "--no-llm"; then
@@ -67,6 +73,9 @@ jobs:
             echo "$OUTPUT"
             echo "EOF"
           } >> "$GITHUB_OUTPUT"
+
+      - name: Validate updated JSON datasets (live-only gate)
+        run: python3 scraper/validator.py
 
       - name: Commit updated data if changed
         run: |

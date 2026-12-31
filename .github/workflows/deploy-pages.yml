@@ -8,7 +8,7 @@ on:
       - "data/**"
       - ".github/workflows/deploy-pages.yml"
   workflow_run:
-    workflows: ["Update Deposit Data (Zero-Token First)"]
+    workflows: ["Update Deposit Data (Zero-Token First)", "IssueOps Manual Update"]
     types: [completed]
     branches: ["gemini"]
   workflow_dispatch:
