@@ -103,14 +103,14 @@
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": "bb0d6a5daf38c6fbcbe44c2d705a26b47bdcc7d6c7a41be0947bacc0f68b3439",
+      "promo_hash": "486e2b464f4e5a7e427aa9bb2650dcf08b94380c65398895f47a972ffd8694a5",
       "last_checked": "2026-12-31"
     },
     "hsbc": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": "d6298cca79c0ec279cc571d6e118bad3c850ac346980ef741bd53e8761899537",
+      "promo_hash": "82d5c9b0078ee5337358f46f4ec3f1cbd95dc55d399b479aabe0c5ab1b929d58",
       "last_checked": "2026-12-31"
     },
     "cota": {
@@ -186,8 +186,8 @@
     "feib": {
       "board_etag": null,
       "board_hash": null,
-      "promo_etag": "\"6f85f310cc6d2cfacfe7d087eef31ed7\"",
-      "promo_hash": "becdac2c6819a031a50d18fe113bc866625b809b49a3ec96313e15187823c075",
+      "promo_etag": "\"b6900b3b7510e3a22986347423078afc\"",
+      "promo_hash": "591e37e5fbf2729f7ac0fb529d10547e25d40ca959864113f92b94664feec617",
       "last_checked": "2026-12-31"
     },
     "yuanta": {
@@ -208,7 +208,7 @@
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": "2f59689e34bcf72e1ac68216d9bec8fc66830cc7407f46b39c96fdf860393cf8",
+      "promo_hash": "ee70c45bfd885f682795aa114d3412c659fdfc9e46a4f05dcd80182abfe7d457",
       "last_checked": "2026-12-31"
     },
     "kgi": {
@@ -242,7 +242,7 @@
     "nextbank": {
       "board_etag": null,
       "board_hash": null,
-      "promo_etag": "\"3t3xwxw96x23ej\"",
+      "promo_etag": "\"3eyhg9gv7w23ej\"",
       "promo_hash": "bbcf43217734620bde25c5e405834d7902af6dd904d3fa61da0faa49758d1dc8",
       "last_checked": "2026-12-31"
     },

@@ -351,62 +351,6 @@
       "needs_manual_check": false
     },
     {
-      "id": "obank-2m-240",
-      "bank_id": "obank",
-      "name": "王道 2 個月優利定存（免新資金）",
-      "status": "active",
-      "headline_rate_pct": 2.4,
-      "headline_term_months": 2,
-      "rate_tiers": [
-        {
-          "term_months": 2,
-          "term_label": "2 個月",
-          "rate_pct": 2.4,
-          "rate_type": "fixed",
-          "min_amount_twd": 20000,
-          "max_amount_twd": 10000000,
-          "tier_condition": "不限新舊資金，最多 99 筆"
-        }
-      ],
-      "eligibility": {
-        "new_customer_only": false,
-        "wealth_aum_min_twd": null,
-        "wealth_label": null,
-        "invite_only": false,
-        "age_min": null,
-        "digital_account_only": true,
-        "summary": "不限新舊戶，適合年底短期免新資金停泊"
-      },
-      "funding": {
-        "new_fund_required": false,
-        "new_fund_base_date": null,
-        "new_fund_note": "不限新舊資金"
-      },
-      "limits": {
-        "min_amount_twd": 20000,
-        "max_per_cert_twd": 10000000,
-        "max_per_person_twd": null,
-        "max_certs": 99,
-        "total_quota_twd": null,
-        "quota_note": "單筆 2 萬–1,000 萬，最多 99 筆"
-      },
-      "interest_payout": "maturity",
-      "compound_at_maturity": true,
-      "channels": [
-        "App",
-        "網銀"
-      ],
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "cutoff_time": "15:30",
-      "early_termination_rule": "到期一次複利給付；未滿期解約依王道提前解約規定打折",
-      "auto_renew_allowed": false,
-      "pledge_allowed": false,
-      "source_url": "https://www.o-bank.com/",
-      "verified_at": "2026-12-28",
-      "needs_manual_check": false
-    },
-    {
       "id": "obank-taichung-3m-300",
       "bank_id": "obank",
       "name": "王道台中分行開幕慶 3 個月 3.00%",
