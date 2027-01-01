@@ -1,22 +1,22 @@
 {
   "updated_at": "2027-01-01",
   "total_banks": 37,
-  "zero_token_runs": 4,
+  "zero_token_runs": 5,
   "total_llm_tokens_used": 0,
   "banks": {
     "bot": {
       "status": "ok",
       "tier": "B",
-      "last_checked": "2026-12-31",
-      "zero_token_runs": 2,
+      "last_checked": "2027-01-01",
+      "zero_token_runs": 3,
       "llm_tokens_used": 0,
       "note": "目前無常態台幣優利定存專案（數位帳戶活動為活存）。"
     },
     "landbank": {
       "status": "ok",
       "tier": "B",
-      "last_checked": "2026-12-31",
-      "zero_token_runs": 2,
+      "last_checked": "2027-01-01",
+      "zero_token_runs": 3,
       "llm_tokens_used": 0,
       "note": "無一般散戶台幣優利定存；大額門檻公告於 2027/02/15 起由 ≥300 萬調升至 ≥500 萬。"
     },
@@ -31,16 +31,16 @@
     "firstbank": {
       "status": "ok",
       "tier": "B",
-      "last_checked": "2026-12-31",
-      "zero_token_runs": 2,
+      "last_checked": "2027-01-01",
+      "zero_token_runs": 3,
       "llm_tokens_used": 0,
       "note": "1Y 定儲固定 1.890% 為公股最高；無常態台幣優利定存（iLEO 為活存）。"
     },
     "hncb": {
       "status": "ok",
       "tier": "B",
-      "last_checked": "2026-12-31",
-      "zero_token_runs": 2,
+      "last_checked": "2027-01-01",
+      "zero_token_runs": 3,
       "llm_tokens_used": 0,
       "note": "2026/12/21 足額升息 0.125%，1Y 定儲固定 1.885%（公股第 2）；無優利定存（SnY 為活儲）。"
     },
@@ -55,16 +55,16 @@
     "megabank": {
       "status": "ok",
       "tier": "B",
-      "last_checked": "2026-12-31",
-      "zero_token_runs": 2,
+      "last_checked": "2027-01-01",
+      "zero_token_runs": 3,
       "llm_tokens_used": 0,
       "note": "無常態台幣優利定存專案（MegaLite 為活存）。"
     },
     "tbb": {
       "status": "ok",
       "tier": "B",
-      "last_checked": "2026-12-31",
-      "zero_token_runs": 2,
+      "last_checked": "2027-01-01",
+      "zero_token_runs": 3,
       "llm_tokens_used": 0,
       "note": "無一般散戶台幣優利定存（僅大額議價與 Hokii 活存）。"
     },
@@ -197,12 +197,12 @@
       "note": "≥3,000 萬降息至 0.88%，但 ≥1 億固定逆勢 2.10%；數位 iSunny 推出「羊年享優利」1Y 2.35%。"
     },
     "bop": {
-      "status": "ok",
+      "status": "blocked_manual_required",
       "tier": "B",
-      "last_checked": "2026-12-31",
-      "zero_token_runs": 2,
+      "last_checked": "2027-01-01",
+      "zero_token_runs": 3,
       "llm_tokens_used": 0,
-      "note": "1Y–3Y 定儲固定 1.890% 居前段班；無台幣優利定存專案（祿寶 i 存 3% 為新戶活存）。"
+      "note": "HTTP 403 (WAF/rate-limit); manual review required."
     },
     "ubot": {
       "status": "fetch_error",

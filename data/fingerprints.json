@@ -6,14 +6,14 @@
       "board_hash": null,
       "promo_etag": null,
       "promo_hash": "fb5aa416ed8a0beb6e61039cdbd16e56dda27849c0903b1d4da20ee3ad313069",
-      "last_checked": "2026-12-31"
+      "last_checked": "2027-01-01"
     },
     "landbank": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": "284e293dcb79cd0f3a07a5aa8ad1bd68eff7feb47e84ef481c67c723056d3bd7",
-      "last_checked": "2026-12-31"
+      "promo_hash": "cfbefe179254b689ce7bdb7d0b59fd9328232293d3616ed4615c3af64b9180e4",
+      "last_checked": "2027-01-01"
     },
     "tcb": {
       "board_etag": null,
@@ -26,15 +26,15 @@
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": "3eef5af7c4d32e7ba1a1b4a09d659accc7cffe084eda04fdb582d1a3a74cee7e",
-      "last_checked": "2026-12-31"
+      "promo_hash": "a7d15964d81b1b48d3de3d17ccc135d484044f628ec2a473baff2b1a5e878146",
+      "last_checked": "2027-01-01"
     },
     "hncb": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": "0c35a4f37cceaa56f636859500dd93f8dbec3f40fdf7d62e1d8fd64f1915e10f",
-      "last_checked": "2026-12-31"
+      "promo_hash": "cf77fb0cc4357d2e4fb311c11e6ebcfef8a63439d79233455ed1f592396ab287",
+      "last_checked": "2027-01-01"
     },
     "chb": {
       "board_etag": null,
@@ -47,15 +47,15 @@
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": "fc8b05a709fabe30447deb64f71aaec93379f88906dd249dfb9a6d092274200b",
-      "last_checked": "2026-12-31"
+      "promo_hash": "e08679fdd23cc40f35355ba233f633bdc063c9ea102b4f1bbac1a4d07d2c232a",
+      "last_checked": "2027-01-01"
     },
     "tbb": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": "ac5356e9dd86d927b917570f66aaa050c0ff2b16da53c335b0a1bf524bf15745",
-      "last_checked": "2026-12-31"
+      "promo_hash": "c5e357ae26368c9d3bed56c612466d4e8539866be6416c4fa49a5a786f37eb75",
+      "last_checked": "2027-01-01"
     },
     "scsb": {
       "board_etag": null,
@@ -174,7 +174,7 @@
       "board_hash": null,
       "promo_etag": null,
       "promo_hash": "5e12db78443fb762df53a6ad1758dbbe264a7291cdf1a771694e58be28db0bf5",
-      "last_checked": "2026-12-31"
+      "last_checked": "2027-01-01"
     },
     "ubot": {
       "board_etag": null,
