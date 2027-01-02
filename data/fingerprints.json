@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "banks": {
     "bot": {
       "board_etag": null,
@@ -76,7 +76,7 @@
       "board_hash": null,
       "promo_etag": null,
       "promo_hash": null,
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     "bok": {
       "board_etag": null,
@@ -103,15 +103,15 @@
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": "45eaeb0577806325b7d6dbd65982b94ed1c07ba408628a7946d0214ab18cc9a7",
-      "last_checked": "2027-01-01"
+      "promo_hash": "346eecbd8aaede9b5ef0dca742bc360bba052b37d4301d3c34f69e4efb91a744",
+      "last_checked": "2027-01-02"
     },
     "hsbc": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
       "promo_hash": "82d5c9b0078ee5337358f46f4ec3f1cbd95dc55d399b479aabe0c5ab1b929d58",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     "cota": {
       "board_etag": null,
@@ -125,7 +125,7 @@
       "board_hash": null,
       "promo_etag": "\"fb2bac49042808700b19a16144634d32\"",
       "promo_hash": "d9601f426b0184a933ece96e3e86894c67f9415384f98232d24bc4d1955e6227",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     "tcbbank": {
       "board_etag": null,
@@ -181,84 +181,84 @@
       "board_hash": null,
       "promo_etag": null,
       "promo_hash": null,
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     "feib": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": "\"b6900b3b7510e3a22986347423078afc\"",
       "promo_hash": "591e37e5fbf2729f7ac0fb529d10547e25d40ca959864113f92b94664feec617",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     "yuanta": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
       "promo_hash": null,
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     "sinopac": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": "\"34a84095ef4ed31:0\"",
       "promo_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     "esun": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": "1340a641e0e645124517ee457802ece25df9384787fe63fc3745d13ea1182b04",
-      "last_checked": "2027-01-01"
+      "promo_hash": "7e4ecdb4aab284d7bb6d8f6f5632be2f18c3879cbbe4b5c7bd51557289ffe3ee",
+      "last_checked": "2027-01-02"
     },
     "kgi": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
       "promo_hash": "e87fdd736f271628918bde90f08f576485312f62e7dab1f4f578b56c157554aa",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     "dbs": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
       "promo_hash": null,
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     "taishin": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
-      "promo_hash": "0ca9ee427e605a831ca47942f4e0e073acb670aae6c8624ed299d46e0904727f",
-      "last_checked": "2027-01-01"
+      "promo_hash": "0bf845ee6bccc82dc82b45597f271876e6403553722ec8a5a0356c5d3377efcf",
+      "last_checked": "2027-01-02"
     },
     "ctbc": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
       "promo_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     "nextbank": {
       "board_etag": null,
       "board_hash": null,
-      "promo_etag": "\"17gfe8vett01zqi\"",
+      "promo_etag": "\"yyfb21boq11zqi\"",
       "promo_hash": "9cdd9647309dc591f2dae5b23c2cc1939dc0d31c1a78603a0307155e117781c8",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     "linebank": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": null,
       "promo_hash": "4d3f06c9c6568feef8f724ffc8b1f6866c548aa0e05c6eacd959f04e10c5fa42",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     "rakuten": {
       "board_etag": null,
       "board_hash": null,
       "promo_etag": "\"ff8-662cc4b185440\"",
       "promo_hash": "dc9dbf66363dbafb70e23fa880483a058abe826d628af34f8efdc009de2e0de5",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     }
   }
 }

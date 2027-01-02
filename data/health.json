@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "total_banks": 37,
-  "zero_token_runs": 5,
+  "zero_token_runs": 6,
   "total_llm_tokens_used": 0,
   "banks": {
     "bot": {
@@ -87,8 +87,8 @@
     "cathay": {
       "status": "blocked_manual_required",
       "tier": "A1",
-      "last_checked": "2027-01-01",
-      "zero_token_runs": 4,
+      "last_checked": "2027-01-02",
+      "zero_token_runs": 5,
       "llm_tokens_used": 0,
       "note": "HTTP 403 (WAF/rate-limit); manual review required."
     },
@@ -119,16 +119,16 @@
     "obank": {
       "status": "ok",
       "tier": "A1",
-      "last_checked": "2027-01-01",
-      "zero_token_runs": 4,
+      "last_checked": "2027-01-02",
+      "zero_token_runs": 5,
       "llm_tokens_used": 0,
       "note": "優利主力皆採到期一次複利；提供 3M 3.00%（台中開幕慶）、6M/12M 2.55%（最多 99 筆利於拆單）及 2M 2.40% 免新資金。"
     },
     "hsbc": {
       "status": "ok",
       "tier": "A1",
-      "last_checked": "2027-01-01",
-      "zero_token_runs": 4,
+      "last_checked": "2027-01-02",
+      "zero_token_runs": 5,
       "llm_tokens_used": 0,
       "note": "無新承作一般定儲；主打卓越/尊尚財管 3M 3.0%–5.0% 新資金優利。"
     },
@@ -143,8 +143,8 @@
     "scb": {
       "status": "ok",
       "tier": "A1",
-      "last_checked": "2027-01-01",
-      "zero_token_runs": 4,
+      "last_checked": "2027-01-02",
+      "zero_token_runs": 5,
       "llm_tokens_used": 0,
       "note": "個人戶牌告僅提供固定利率；財管主打「富利滿滿」與「聚存續財」（3M 2.0%–3.5%）。"
     },
@@ -207,96 +207,96 @@
     "ubot": {
       "status": "fetch_error",
       "tier": "A1",
-      "last_checked": "2027-01-01",
-      "zero_token_runs": 4,
+      "last_checked": "2027-01-02",
+      "zero_token_runs": 5,
       "llm_tokens_used": 0,
       "note": "Fetch error: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.newnewbank.com.tw'. (_ssl.c:1011)>"
     },
     "feib": {
       "status": "ok",
       "tier": "A1",
-      "last_checked": "2027-01-01",
-      "zero_token_runs": 4,
+      "last_checked": "2027-01-02",
+      "zero_token_runs": 5,
       "llm_tokens_used": 0,
       "note": "Bankee 12M 2.30% 不限筆數且按月領息；另有遠銀「新優利」12M 2.10%（12/31 截止）。"
     },
     "yuanta": {
       "status": "blocked_manual_required",
       "tier": "A1",
-      "last_checked": "2027-01-01",
-      "zero_token_runs": 4,
+      "last_checked": "2027-01-02",
+      "zero_token_runs": 5,
       "llm_tokens_used": 0,
       "note": "HTTP 403 (WAF/rate-limit); manual review required."
     },
     "sinopac": {
-      "status": "ok",
+      "status": "fetch_error",
       "tier": "A1",
-      "last_checked": "2027-01-01",
-      "zero_token_runs": 4,
+      "last_checked": "2027-01-02",
+      "zero_token_runs": 5,
       "llm_tokens_used": 0,
-      "note": "2027/01/01 存續合併京城銀行；臨櫃「立馬豐收」12M 最高 2.35%（至 12/31）。"
+      "note": "Fetch error: <urlopen error timed out>"
     },
     "esun": {
       "status": "ok",
       "tier": "A1",
-      "last_checked": "2027-01-01",
-      "zero_token_runs": 4,
+      "last_checked": "2027-01-02",
+      "zero_token_runs": 5,
       "llm_tokens_used": 0,
       "note": "臨櫃優利與網銀「台利多多」3–12M 固定 2.30%（至 12/31，網銀須先領序號）。"
     },
     "kgi": {
       "status": "ok",
       "tier": "A1",
-      "last_checked": "2027-01-01",
-      "zero_token_runs": 4,
+      "last_checked": "2027-01-02",
+      "zero_token_runs": 5,
       "llm_tokens_used": 0,
       "note": "「年終錢進好利」3M 最高 2.60%（300 萬起，限臨櫃或電話客服，至 2027/01/31）。"
     },
     "dbs": {
       "status": "blocked_manual_required",
       "tier": "A1",
-      "last_checked": "2027-01-01",
-      "zero_token_runs": 4,
+      "last_checked": "2027-01-02",
+      "zero_token_runs": 5,
       "llm_tokens_used": 0,
       "note": "HTTP 403 (WAF/rate-limit); manual review required."
     },
     "taishin": {
       "status": "ok",
       "tier": "A1",
-      "last_checked": "2027-01-01",
-      "zero_token_runs": 4,
+      "last_checked": "2027-01-02",
+      "zero_token_runs": 5,
       "llm_tokens_used": 0,
       "note": "2027/01/01 存續合併新光銀行；Richart 6M 2.20% 與「金好利 2」皆採每月付息。"
     },
     "ctbc": {
       "status": "fetch_error",
       "tier": "A1",
-      "last_checked": "2027-01-01",
-      "zero_token_runs": 4,
+      "last_checked": "2027-01-02",
+      "zero_token_runs": 5,
       "llm_tokens_used": 0,
       "note": "Fetch error: <urlopen error timed out>"
     },
     "nextbank": {
       "status": "ok",
       "tier": "A1",
-      "last_checked": "2027-01-01",
-      "zero_token_runs": 4,
+      "last_checked": "2027-01-02",
+      "zero_token_runs": 5,
       "llm_tokens_used": 0,
       "note": "純網銀；多天期優利（3M 2.60% / 6M 2.50% / 12M 2.33% / 24M 1.88% 免新資金），全行定存總開立限 50 筆。"
     },
     "linebank": {
       "status": "blocked_manual_required",
       "tier": "A1",
-      "last_checked": "2027-01-01",
-      "zero_token_runs": 4,
+      "last_checked": "2027-01-02",
+      "zero_token_runs": 5,
       "llm_tokens_used": 0,
       "note": "HTTP 403 (WAF/rate-limit); manual review required."
     },
     "rakuten": {
       "status": "blocked_manual_required",
       "tier": "A1",
-      "last_checked": "2027-01-01",
-      "zero_token_runs": 4,
+      "last_checked": "2027-01-02",
+      "zero_token_runs": 5,
       "llm_tokens_used": 0,
       "note": "HTTP 403 (WAF/rate-limit); manual review required."
     }
